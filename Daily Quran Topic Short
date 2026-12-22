@@ -1,0 +1,83 @@
+name: Daily Quran Topic Short
+
+on:
+  schedule:
+    - cron: '0 1 * * *'   # Runs daily at 06:00 AM PKT (01:00 UTC)
+  workflow_dispatch:
+    inputs:
+      topic_id:
+        description: 'Optional specific Topic ID (leave blank for next pending)'
+        required: false
+        default: ''
+      lang:
+        description: 'Translation language: en (English default) or ur (Urdu)'
+        required: false
+        default: 'en'
+      reciter:
+        description: 'EveryAyah reciter folder (Hudhaify_128kbps, Muhammad_Ayyoub_128kbps, Ayman_Sowaid_64kbps)'
+        required: false
+        default: 'Hudhaify_128kbps'
+
+permissions:
+  contents: write
+
+jobs:
+  render-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python & FFmpeg
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install system & Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libcairo2-dev libraqm0 pkg-config python3-dev
+          pip install -r requirements.txt
+
+      - name: Render next topic Short
+        id: render
+        env:
+          TOPIC_ID: ${{ github.event.inputs.topic_id }}
+          LANG: ${{ github.event.inputs.lang || 'en' }}
+          RECITER: ${{ github.event.inputs.reciter || 'Hudhaify_128kbps' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          TAG="daily-$(date -u +%Y%m%d-%H%M%S)"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          if [ -n "$TOPIC_ID" ]; then
+            python3 scripts/render_short.py --id "$TOPIC_ID" --lang "$LANG" --reciter "$RECITER" --repo-slug "${{ github.repository }}" --release-tag "$TAG"
+          else
+            python3 scripts/render_short.py --lang "$LANG" --reciter "$RECITER" --repo-slug "${{ github.repository }}" --release-tag "$TAG"
+          fi
+
+      - name: Upload MP4 to GitHub Releases ($0 permanent hosting)
+        if: hashFiles('dist/*.mp4') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${{ steps.render.outputs.tag }}" dist/*.mp4 --title "Daily Short ${{ steps.render.outputs.tag }}" --notes "Automated topic Short ready for manual upload."
+
+      - name: Commit updated queue state & GitHub Pages manifest
+        if: hashFiles('dist/*.mp4') != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add topics_queue.json docs/queue.json
+          git commit -m "chore: mark new daily Short ready"
+          git pull --rebase origin main
+          git push
+
+      - name: Optional Phase 2 YouTube Shorts Auto-Upload
+        if: vars.ENABLE_YOUTUBE_AUTOPOST == 'true' && hashFiles('dist/*.mp4') != ''
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_PRIVACY_STATUS: ${{ vars.YOUTUBE_PRIVACY_STATUS || 'unlisted' }}
+        run: python3 scripts/upload_youtube.py
