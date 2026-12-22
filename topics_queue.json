@@ -6,7 +6,8 @@
     "surah": 110,
     "start_ayah": 1,
     "end_ayah": 3,
-    "status": "pending"
+    "status": "ready",
+    "rendered_at": "2026-12-22 13:47 UTC"
   },
   {
     "id": "002",
@@ -181,7 +182,7 @@
   },
   {
     "id": "021",
-    "topic": "Light Upon Light — Divine Guidance",
+    "topic": "Light Upon Light \u2014 Divine Guidance",
     "category": "Wisdom",
     "surah": 24,
     "start_ayah": 35,
@@ -190,7 +191,7 @@
   },
   {
     "id": "022",
-    "topic": "Pure Monotheism — Surah Al-Ikhlas",
+    "topic": "Pure Monotheism \u2014 Surah Al-Ikhlas",
     "category": "Wisdom",
     "surah": 112,
     "start_ayah": 1,
@@ -271,7 +272,7 @@
   },
   {
     "id": "031",
-    "topic": "Patience & Perseverance in Trial · Al-Baqara",
+    "topic": "Patience & Perseverance in Trial \u00b7 Al-Baqara",
     "category": "Patience",
     "surah": 2,
     "start_ayah": 45,
@@ -280,7 +281,7 @@
   },
   {
     "id": "032",
-    "topic": "The Vast Mercy of Your Lord · Al-Faatiha",
+    "topic": "The Vast Mercy of Your Lord \u00b7 Al-Faatiha",
     "category": "Mercy",
     "surah": 1,
     "start_ayah": 2,
@@ -289,7 +290,7 @@
   },
   {
     "id": "033",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 3,
@@ -298,7 +299,7 @@
   },
   {
     "id": "034",
-    "topic": "Recognizing the Blessings of Allah · Al-Faatiha",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Faatiha",
     "category": "Gratitude",
     "surah": 1,
     "start_ayah": 5,
@@ -307,7 +308,7 @@
   },
   {
     "id": "035",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 23,
@@ -316,7 +317,7 @@
   },
   {
     "id": "036",
-    "topic": "Upholding Justice & Fair Witness · Al-Baqara",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Al-Baqara",
     "category": "Justice",
     "surah": 2,
     "start_ayah": 204,
@@ -325,7 +326,7 @@
   },
   {
     "id": "037",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Baqara",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Baqara",
     "category": "Family",
     "surah": 2,
     "start_ayah": 63,
@@ -334,7 +335,7 @@
   },
   {
     "id": "038",
-    "topic": "Pardoning Others & Making Peace · Al-Baqara",
+    "topic": "Pardoning Others & Making Peace \u00b7 Al-Baqara",
     "category": "Ethics",
     "surah": 2,
     "start_ayah": 109,
@@ -343,7 +344,7 @@
   },
   {
     "id": "039",
-    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 5,
@@ -352,7 +353,7 @@
   },
   {
     "id": "040",
-    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "topic": "Preparing for the Eternal Home \u00b7 Al-Baqara",
     "category": "Reflection",
     "surah": 2,
     "start_ayah": 86,
@@ -361,7 +362,7 @@
   },
   {
     "id": "041",
-    "topic": "Patience & Perseverance in Trial · Al-Baqara",
+    "topic": "Patience & Perseverance in Trial \u00b7 Al-Baqara",
     "category": "Patience",
     "surah": 2,
     "start_ayah": 175,
@@ -370,7 +371,7 @@
   },
   {
     "id": "042",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 53,
@@ -379,7 +380,7 @@
   },
   {
     "id": "043",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 21,
@@ -388,7 +389,7 @@
   },
   {
     "id": "044",
-    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 39,
@@ -397,7 +398,7 @@
   },
   {
     "id": "045",
-    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 34,
@@ -406,7 +407,7 @@
   },
   {
     "id": "046",
-    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Aal-i-Imraan",
     "category": "Justice",
     "surah": 3,
     "start_ayah": 18,
@@ -415,7 +416,7 @@
   },
   {
     "id": "047",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Baqara",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Baqara",
     "category": "Family",
     "surah": 2,
     "start_ayah": 87,
@@ -424,7 +425,7 @@
   },
   {
     "id": "048",
-    "topic": "Humility & Gentle Speech · Aal-i-Imraan",
+    "topic": "Humility & Gentle Speech \u00b7 Aal-i-Imraan",
     "category": "Ethics",
     "surah": 3,
     "start_ayah": 26,
@@ -433,7 +434,7 @@
   },
   {
     "id": "049",
-    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 15,
@@ -442,7 +443,7 @@
   },
   {
     "id": "050",
-    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "topic": "Preparing for the Eternal Home \u00b7 Al-Baqara",
     "category": "Reflection",
     "surah": 2,
     "start_ayah": 94,
@@ -451,7 +452,7 @@
   },
   {
     "id": "051",
-    "topic": "Patience & Perseverance in Trial · Aal-i-Imraan",
+    "topic": "Patience & Perseverance in Trial \u00b7 Aal-i-Imraan",
     "category": "Patience",
     "surah": 3,
     "start_ayah": 16,
@@ -460,7 +461,7 @@
   },
   {
     "id": "052",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 58,
@@ -469,7 +470,7 @@
   },
   {
     "id": "053",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 25,
@@ -478,7 +479,7 @@
   },
   {
     "id": "054",
-    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 47,
@@ -487,7 +488,7 @@
   },
   {
     "id": "055",
-    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 42,
@@ -496,7 +497,7 @@
   },
   {
     "id": "056",
-    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Aal-i-Imraan",
     "category": "Justice",
     "surah": 3,
     "start_ayah": 21,
@@ -505,7 +506,7 @@
   },
   {
     "id": "057",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Baqara",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Baqara",
     "category": "Family",
     "surah": 2,
     "start_ayah": 179,
@@ -514,7 +515,7 @@
   },
   {
     "id": "058",
-    "topic": "Humility & Gentle Speech · Aal-i-Imraan",
+    "topic": "Humility & Gentle Speech \u00b7 Aal-i-Imraan",
     "category": "Ethics",
     "surah": 3,
     "start_ayah": 199,
@@ -523,7 +524,7 @@
   },
   {
     "id": "059",
-    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 17,
@@ -532,7 +533,7 @@
   },
   {
     "id": "060",
-    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "topic": "Preparing for the Eternal Home \u00b7 Al-Baqara",
     "category": "Reflection",
     "surah": 2,
     "start_ayah": 113,
@@ -541,7 +542,7 @@
   },
   {
     "id": "061",
-    "topic": "Patience & Perseverance in Trial · Aal-i-Imraan",
+    "topic": "Patience & Perseverance in Trial \u00b7 Aal-i-Imraan",
     "category": "Patience",
     "surah": 3,
     "start_ayah": 120,
@@ -550,7 +551,7 @@
   },
   {
     "id": "062",
-    "topic": "The Vast Mercy of Your Lord · Al-Baqara",
+    "topic": "The Vast Mercy of Your Lord \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 105,
@@ -559,7 +560,7 @@
   },
   {
     "id": "063",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 36,
@@ -568,7 +569,7 @@
   },
   {
     "id": "064",
-    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 90,
@@ -577,7 +578,7 @@
   },
   {
     "id": "065",
-    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 83,
@@ -586,7 +587,7 @@
   },
   {
     "id": "066",
-    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Aal-i-Imraan",
     "category": "Justice",
     "surah": 3,
     "start_ayah": 63,
@@ -595,7 +596,7 @@
   },
   {
     "id": "067",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Baqara",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Baqara",
     "category": "Family",
     "surah": 2,
     "start_ayah": 215,
@@ -604,7 +605,7 @@
   },
   {
     "id": "068",
-    "topic": "Pardoning Others & Making Peace · An-Nisaa",
+    "topic": "Pardoning Others & Making Peace \u00b7 An-Nisaa",
     "category": "Ethics",
     "surah": 4,
     "start_ayah": 35,
@@ -613,7 +614,7 @@
   },
   {
     "id": "069",
-    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 38,
@@ -622,7 +623,7 @@
   },
   {
     "id": "070",
-    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "topic": "Preparing for the Eternal Home \u00b7 Al-Baqara",
     "category": "Reflection",
     "surah": 2,
     "start_ayah": 114,
@@ -631,7 +632,7 @@
   },
   {
     "id": "071",
-    "topic": "Remaining Steadfast Upon Faith · Aal-i-Imraan",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 Aal-i-Imraan",
     "category": "Patience",
     "surah": 3,
     "start_ayah": 141,
@@ -640,7 +641,7 @@
   },
   {
     "id": "072",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 128,
@@ -649,7 +650,7 @@
   },
   {
     "id": "073",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 57,
@@ -658,7 +659,7 @@
   },
   {
     "id": "074",
-    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 122,
@@ -667,7 +668,7 @@
   },
   {
     "id": "075",
-    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 110,
@@ -676,7 +677,7 @@
   },
   {
     "id": "076",
-    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Aal-i-Imraan",
     "category": "Justice",
     "surah": 3,
     "start_ayah": 70,
@@ -685,7 +686,7 @@
   },
   {
     "id": "077",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Baqara",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Baqara",
     "category": "Family",
     "surah": 2,
     "start_ayah": 220,
@@ -694,7 +695,7 @@
   },
   {
     "id": "078",
-    "topic": "Humility & Gentle Speech · An-Nisaa",
+    "topic": "Humility & Gentle Speech \u00b7 An-Nisaa",
     "category": "Ethics",
     "surah": 4,
     "start_ayah": 154,
@@ -703,7 +704,7 @@
   },
   {
     "id": "079",
-    "topic": "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    "topic": "Reflecting Upon Quranic Wisdom \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 72,
@@ -712,7 +713,7 @@
   },
   {
     "id": "080",
-    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "topic": "Preparing for the Eternal Home \u00b7 Al-Baqara",
     "category": "Reflection",
     "surah": 2,
     "start_ayah": 130,
@@ -721,7 +722,7 @@
   },
   {
     "id": "081",
-    "topic": "Remaining Steadfast Upon Faith · Aal-i-Imraan",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 Aal-i-Imraan",
     "category": "Patience",
     "surah": 3,
     "start_ayah": 146,
@@ -730,7 +731,7 @@
   },
   {
     "id": "082",
-    "topic": "The Vast Mercy of Your Lord · Al-Baqara",
+    "topic": "The Vast Mercy of Your Lord \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 162,
@@ -739,7 +740,7 @@
   },
   {
     "id": "083",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 60,
@@ -748,7 +749,7 @@
   },
   {
     "id": "084",
-    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 150,
@@ -757,7 +758,7 @@
   },
   {
     "id": "085",
-    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 125,
@@ -766,7 +767,7 @@
   },
   {
     "id": "086",
-    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Aal-i-Imraan",
     "category": "Justice",
     "surah": 3,
     "start_ayah": 81,
@@ -775,7 +776,7 @@
   },
   {
     "id": "087",
-    "topic": "Kindness to Family, Parents & Orphans · Aal-i-Imraan",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Aal-i-Imraan",
     "category": "Family",
     "surah": 3,
     "start_ayah": 10,
@@ -784,7 +785,7 @@
   },
   {
     "id": "088",
-    "topic": "Warning Against Arrogance & Pride · An-Nisaa",
+    "topic": "Warning Against Arrogance & Pride \u00b7 An-Nisaa",
     "category": "Ethics",
     "surah": 4,
     "start_ayah": 172,
@@ -793,7 +794,7 @@
   },
   {
     "id": "089",
-    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 97,
@@ -802,7 +803,7 @@
   },
   {
     "id": "090",
-    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "topic": "Preparing for the Eternal Home \u00b7 Al-Baqara",
     "category": "Reflection",
     "surah": 2,
     "start_ayah": 174,
@@ -811,7 +812,7 @@
   },
   {
     "id": "091",
-    "topic": "Patience & Perseverance in Trial · Aal-i-Imraan",
+    "topic": "Patience & Perseverance in Trial \u00b7 Aal-i-Imraan",
     "category": "Patience",
     "surah": 3,
     "start_ayah": 186,
@@ -820,7 +821,7 @@
   },
   {
     "id": "092",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 173,
@@ -829,7 +830,7 @@
   },
   {
     "id": "093",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 126,
@@ -838,7 +839,7 @@
   },
   {
     "id": "094",
-    "topic": "Generosity & Spending for Good · Al-Baqara",
+    "topic": "Generosity & Spending for Good \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 195,
@@ -847,7 +848,7 @@
   },
   {
     "id": "095",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 127,
@@ -856,7 +857,7 @@
   },
   {
     "id": "096",
-    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Aal-i-Imraan",
     "category": "Justice",
     "surah": 3,
     "start_ayah": 98,
@@ -865,7 +866,7 @@
   },
   {
     "id": "097",
-    "topic": "Kindness to Family, Parents & Orphans · Aal-i-Imraan",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Aal-i-Imraan",
     "category": "Family",
     "surah": 3,
     "start_ayah": 93,
@@ -874,7 +875,7 @@
   },
   {
     "id": "098",
-    "topic": "Pardoning Others & Making Peace · Al-Maaida",
+    "topic": "Pardoning Others & Making Peace \u00b7 Al-Maaida",
     "category": "Ethics",
     "surah": 5,
     "start_ayah": 13,
@@ -883,7 +884,7 @@
   },
   {
     "id": "099",
-    "topic": "Signs of Allah in Creation · Al-Baqara",
+    "topic": "Signs of Allah in Creation \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 107,
@@ -892,7 +893,7 @@
   },
   {
     "id": "100",
-    "topic": "Every Soul Meets the Good It Earned · Al-Baqara",
+    "topic": "Every Soul Meets the Good It Earned \u00b7 Al-Baqara",
     "category": "Reflection",
     "surah": 2,
     "start_ayah": 190,
@@ -901,7 +902,7 @@
   },
   {
     "id": "101",
-    "topic": "Remaining Steadfast Upon Faith · An-Nisaa",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 An-Nisaa",
     "category": "Patience",
     "surah": 4,
     "start_ayah": 67,
@@ -910,7 +911,7 @@
   },
   {
     "id": "102",
-    "topic": "The Vast Mercy of Your Lord · Al-Baqara",
+    "topic": "The Vast Mercy of Your Lord \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 178,
@@ -919,7 +920,7 @@
   },
   {
     "id": "103",
-    "topic": "Placing Complete Trust in Allah · Al-Baqara",
+    "topic": "Placing Complete Trust in Allah \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 137,
@@ -928,7 +929,7 @@
   },
   {
     "id": "104",
-    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 198,
@@ -937,7 +938,7 @@
   },
   {
     "id": "105",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 129,
@@ -946,7 +947,7 @@
   },
   {
     "id": "106",
-    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "topic": "Upholding Justice & Fair Witness \u00b7 An-Nisaa",
     "category": "Justice",
     "surah": 4,
     "start_ayah": 3,
@@ -955,7 +956,7 @@
   },
   {
     "id": "107",
-    "topic": "Kindness to Family, Parents & Orphans · Aal-i-Imraan",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Aal-i-Imraan",
     "category": "Family",
     "surah": 3,
     "start_ayah": 115,
@@ -964,7 +965,7 @@
   },
   {
     "id": "108",
-    "topic": "Humility & Gentle Speech · Al-An'aam",
+    "topic": "Humility & Gentle Speech \u00b7 Al-An'aam",
     "category": "Ethics",
     "surah": 6,
     "start_ayah": 42,
@@ -973,7 +974,7 @@
   },
   {
     "id": "109",
-    "topic": "Signs of Allah in Creation · Al-Baqara",
+    "topic": "Signs of Allah in Creation \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 117,
@@ -982,7 +983,7 @@
   },
   {
     "id": "110",
-    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "topic": "Preparing for the Eternal Home \u00b7 Al-Baqara",
     "category": "Reflection",
     "surah": 2,
     "start_ayah": 266,
@@ -991,7 +992,7 @@
   },
   {
     "id": "111",
-    "topic": "Remaining Steadfast Upon Faith · An-Nisaa",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 An-Nisaa",
     "category": "Patience",
     "surah": 4,
     "start_ayah": 162,
@@ -1000,7 +1001,7 @@
   },
   {
     "id": "112",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 182,
@@ -1009,7 +1010,7 @@
   },
   {
     "id": "113",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 172,
@@ -1018,7 +1019,7 @@
   },
   {
     "id": "114",
-    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 211,
@@ -1027,7 +1028,7 @@
   },
   {
     "id": "115",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 138,
@@ -1036,7 +1037,7 @@
   },
   {
     "id": "116",
-    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "topic": "Upholding Justice & Fair Witness \u00b7 An-Nisaa",
     "category": "Justice",
     "surah": 4,
     "start_ayah": 9,
@@ -1045,7 +1046,7 @@
   },
   {
     "id": "117",
-    "topic": "Kindness to Family, Parents & Orphans · An-Nisaa",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 An-Nisaa",
     "category": "Family",
     "surah": 4,
     "start_ayah": 2,
@@ -1054,7 +1055,7 @@
   },
   {
     "id": "118",
-    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-A'raaf",
     "category": "Ethics",
     "surah": 7,
     "start_ayah": 13,
@@ -1063,7 +1064,7 @@
   },
   {
     "id": "119",
-    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 120,
@@ -1072,7 +1073,7 @@
   },
   {
     "id": "120",
-    "topic": "Every Soul Meets the Good It Earned · Al-Baqara",
+    "topic": "Every Soul Meets the Good It Earned \u00b7 Al-Baqara",
     "category": "Reflection",
     "surah": 2,
     "start_ayah": 281,
@@ -1081,7 +1082,7 @@
   },
   {
     "id": "121",
-    "topic": "Remaining Steadfast Upon Faith · Al-Maaida",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 Al-Maaida",
     "category": "Patience",
     "surah": 5,
     "start_ayah": 8,
@@ -1090,7 +1091,7 @@
   },
   {
     "id": "122",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 192,
@@ -1099,7 +1100,7 @@
   },
   {
     "id": "123",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 197,
@@ -1108,7 +1109,7 @@
   },
   {
     "id": "124",
-    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 243,
@@ -1117,7 +1118,7 @@
   },
   {
     "id": "125",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 200,
@@ -1126,7 +1127,7 @@
   },
   {
     "id": "126",
-    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "topic": "Upholding Justice & Fair Witness \u00b7 An-Nisaa",
     "category": "Justice",
     "surah": 4,
     "start_ayah": 15,
@@ -1135,7 +1136,7 @@
   },
   {
     "id": "127",
-    "topic": "Kindness to Family, Parents & Orphans · An-Nisaa",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 An-Nisaa",
     "category": "Family",
     "surah": 4,
     "start_ayah": 7,
@@ -1144,7 +1145,7 @@
   },
   {
     "id": "128",
-    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-A'raaf",
     "category": "Ethics",
     "surah": 7,
     "start_ayah": 36,
@@ -1153,7 +1154,7 @@
   },
   {
     "id": "129",
-    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 142,
@@ -1162,7 +1163,7 @@
   },
   {
     "id": "130",
-    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "topic": "Preparing for the Eternal Home \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 22,
@@ -1171,7 +1172,7 @@
   },
   {
     "id": "131",
-    "topic": "Patience & Perseverance in Trial · Al-An'aam",
+    "topic": "Patience & Perseverance in Trial \u00b7 Al-An'aam",
     "category": "Patience",
     "surah": 6,
     "start_ayah": 34,
@@ -1180,7 +1181,7 @@
   },
   {
     "id": "132",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 218,
@@ -1189,7 +1190,7 @@
   },
   {
     "id": "133",
-    "topic": "Placing Complete Trust in Allah · Al-Baqara",
+    "topic": "Placing Complete Trust in Allah \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 206,
@@ -1198,7 +1199,7 @@
   },
   {
     "id": "134",
-    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 247,
@@ -1207,7 +1208,7 @@
   },
   {
     "id": "135",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 201,
@@ -1216,7 +1217,7 @@
   },
   {
     "id": "136",
-    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "topic": "Upholding Justice & Fair Witness \u00b7 An-Nisaa",
     "category": "Justice",
     "surah": 4,
     "start_ayah": 33,
@@ -1225,7 +1226,7 @@
   },
   {
     "id": "137",
-    "topic": "Kindness to Family, Parents & Orphans · An-Nisaa",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 An-Nisaa",
     "category": "Family",
     "surah": 4,
     "start_ayah": 10,
@@ -1234,7 +1235,7 @@
   },
   {
     "id": "138",
-    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-A'raaf",
     "category": "Ethics",
     "surah": 7,
     "start_ayah": 40,
@@ -1243,7 +1244,7 @@
   },
   {
     "id": "139",
-    "topic": "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    "topic": "Reflecting Upon Quranic Wisdom \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 151,
@@ -1252,7 +1253,7 @@
   },
   {
     "id": "140",
-    "topic": "Every Soul Meets the Good It Earned · Aal-i-Imraan",
+    "topic": "Every Soul Meets the Good It Earned \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 25,
@@ -1261,7 +1262,7 @@
   },
   {
     "id": "141",
-    "topic": "Patience & Perseverance in Trial · Al-A'raaf",
+    "topic": "Patience & Perseverance in Trial \u00b7 Al-A'raaf",
     "category": "Patience",
     "surah": 7,
     "start_ayah": 87,
@@ -1270,7 +1271,7 @@
   },
   {
     "id": "142",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 225,
@@ -1279,7 +1280,7 @@
   },
   {
     "id": "143",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 212,
@@ -1288,7 +1289,7 @@
   },
   {
     "id": "144",
-    "topic": "Generosity & Spending for Good · Al-Baqara",
+    "topic": "Generosity & Spending for Good \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 262,
@@ -1297,7 +1298,7 @@
   },
   {
     "id": "145",
-    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 202,
@@ -1306,7 +1307,7 @@
   },
   {
     "id": "146",
-    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "topic": "Upholding Justice & Fair Witness \u00b7 An-Nisaa",
     "category": "Justice",
     "surah": 4,
     "start_ayah": 41,
@@ -1315,7 +1316,7 @@
   },
   {
     "id": "147",
-    "topic": "Kindness to Family, Parents & Orphans · An-Nisaa",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 An-Nisaa",
     "category": "Family",
     "surah": 4,
     "start_ayah": 36,
@@ -1324,7 +1325,7 @@
   },
   {
     "id": "148",
-    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-A'raaf",
     "category": "Ethics",
     "surah": 7,
     "start_ayah": 48,
@@ -1333,7 +1334,7 @@
   },
   {
     "id": "149",
-    "topic": "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    "topic": "Reflecting Upon Quranic Wisdom \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 171,
@@ -1342,7 +1343,7 @@
   },
   {
     "id": "150",
-    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "topic": "Preparing for the Eternal Home \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 45,
@@ -1351,7 +1352,7 @@
   },
   {
     "id": "151",
-    "topic": "Patience & Perseverance in Trial · Al-A'raaf",
+    "topic": "Patience & Perseverance in Trial \u00b7 Al-A'raaf",
     "category": "Patience",
     "surah": 7,
     "start_ayah": 126,
@@ -1360,7 +1361,7 @@
   },
   {
     "id": "152",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 226,
@@ -1369,7 +1370,7 @@
   },
   {
     "id": "153",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 236,
@@ -1378,7 +1379,7 @@
   },
   {
     "id": "154",
-    "topic": "Generosity & Spending for Good · Al-Baqara",
+    "topic": "Generosity & Spending for Good \u00b7 Al-Baqara",
     "category": "Gratitude",
     "surah": 2,
     "start_ayah": 280,
@@ -1387,7 +1388,7 @@
   },
   {
     "id": "155",
-    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 238,
@@ -1396,7 +1397,7 @@
   },
   {
     "id": "156",
-    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "topic": "Upholding Justice & Fair Witness \u00b7 An-Nisaa",
     "category": "Justice",
     "surah": 4,
     "start_ayah": 58,
@@ -1405,7 +1406,7 @@
   },
   {
     "id": "157",
-    "topic": "Tranquility, Affection & Mercy in Family · An-Nisaa",
+    "topic": "Tranquility, Affection & Mercy in Family \u00b7 An-Nisaa",
     "category": "Family",
     "surah": 4,
     "start_ayah": 57,
@@ -1414,7 +1415,7 @@
   },
   {
     "id": "158",
-    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-A'raaf",
     "category": "Ethics",
     "surah": 7,
     "start_ayah": 75,
@@ -1423,7 +1424,7 @@
   },
   {
     "id": "159",
-    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 257,
@@ -1432,7 +1433,7 @@
   },
   {
     "id": "160",
-    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "topic": "Preparing for the Eternal Home \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 55,
@@ -1441,7 +1442,7 @@
   },
   {
     "id": "161",
-    "topic": "Patience & Perseverance in Trial · Al-A'raaf",
+    "topic": "Patience & Perseverance in Trial \u00b7 Al-A'raaf",
     "category": "Patience",
     "surah": 7,
     "start_ayah": 128,
@@ -1450,7 +1451,7 @@
   },
   {
     "id": "162",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 268,
@@ -1459,7 +1460,7 @@
   },
   {
     "id": "163",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 241,
@@ -1468,7 +1469,7 @@
   },
   {
     "id": "164",
-    "topic": "Generosity & Spending for Good · Aal-i-Imraan",
+    "topic": "Generosity & Spending for Good \u00b7 Aal-i-Imraan",
     "category": "Gratitude",
     "surah": 3,
     "start_ayah": 92,
@@ -1477,7 +1478,7 @@
   },
   {
     "id": "165",
-    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Al-Baqara",
     "category": "Prayer",
     "surah": 2,
     "start_ayah": 276,
@@ -1486,7 +1487,7 @@
   },
   {
     "id": "166",
-    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "topic": "Upholding Justice & Fair Witness \u00b7 An-Nisaa",
     "category": "Justice",
     "surah": 4,
     "start_ayah": 158,
@@ -1495,7 +1496,7 @@
   },
   {
     "id": "167",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Maaida",
     "category": "Family",
     "surah": 5,
     "start_ayah": 17,
@@ -1504,7 +1505,7 @@
   },
   {
     "id": "168",
-    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-A'raaf",
     "category": "Ethics",
     "surah": 7,
     "start_ayah": 76,
@@ -1513,7 +1514,7 @@
   },
   {
     "id": "169",
-    "topic": "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    "topic": "Reflecting Upon Quranic Wisdom \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 269,
@@ -1522,7 +1523,7 @@
   },
   {
     "id": "170",
-    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "topic": "Preparing for the Eternal Home \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 56,
@@ -1531,7 +1532,7 @@
   },
   {
     "id": "171",
-    "topic": "Remaining Steadfast Upon Faith · Al-A'raaf",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 Al-A'raaf",
     "category": "Patience",
     "surah": 7,
     "start_ayah": 183,
@@ -1540,7 +1541,7 @@
   },
   {
     "id": "172",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 278,
@@ -1549,7 +1550,7 @@
   },
   {
     "id": "173",
-    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 254,
@@ -1558,7 +1559,7 @@
   },
   {
     "id": "174",
-    "topic": "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Aal-i-Imraan",
     "category": "Gratitude",
     "surah": 3,
     "start_ayah": 103,
@@ -1567,7 +1568,7 @@
   },
   {
     "id": "175",
-    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Aal-i-Imraan",
     "category": "Prayer",
     "surah": 3,
     "start_ayah": 9,
@@ -1576,7 +1577,7 @@
   },
   {
     "id": "176",
-    "topic": "Upholding Justice & Fair Witness · Al-Maaida",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Al-Maaida",
     "category": "Justice",
     "surah": 5,
     "start_ayah": 42,
@@ -1585,7 +1586,7 @@
   },
   {
     "id": "177",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Maaida",
     "category": "Family",
     "surah": 5,
     "start_ayah": 18,
@@ -1594,7 +1595,7 @@
   },
   {
     "id": "178",
-    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-A'raaf",
     "category": "Ethics",
     "surah": 7,
     "start_ayah": 88,
@@ -1603,7 +1604,7 @@
   },
   {
     "id": "179",
-    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Baqara",
     "category": "Wisdom",
     "surah": 2,
     "start_ayah": 272,
@@ -1612,7 +1613,7 @@
   },
   {
     "id": "180",
-    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "topic": "Preparing for the Eternal Home \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 76,
@@ -1621,7 +1622,7 @@
   },
   {
     "id": "181",
-    "topic": "Remaining Steadfast Upon Faith · Al-Anfaal",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 Al-Anfaal",
     "category": "Patience",
     "surah": 8,
     "start_ayah": 11,
@@ -1630,7 +1631,7 @@
   },
   {
     "id": "182",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 284,
@@ -1639,7 +1640,7 @@
   },
   {
     "id": "183",
-    "topic": "Placing Complete Trust in Allah · Al-Baqara",
+    "topic": "Placing Complete Trust in Allah \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 265,
@@ -1648,7 +1649,7 @@
   },
   {
     "id": "184",
-    "topic": "Gratitude for Allah's Countless Favors · Aal-i-Imraan",
+    "topic": "Gratitude for Allah's Countless Favors \u00b7 Aal-i-Imraan",
     "category": "Gratitude",
     "surah": 3,
     "start_ayah": 144,
@@ -1657,7 +1658,7 @@
   },
   {
     "id": "185",
-    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Aal-i-Imraan",
     "category": "Prayer",
     "surah": 3,
     "start_ayah": 38,
@@ -1666,7 +1667,7 @@
   },
   {
     "id": "186",
-    "topic": "Upholding Justice & Fair Witness · Al-Maaida",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Al-Maaida",
     "category": "Justice",
     "surah": 5,
     "start_ayah": 111,
@@ -1675,7 +1676,7 @@
   },
   {
     "id": "187",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Maaida",
     "category": "Family",
     "surah": 5,
     "start_ayah": 32,
@@ -1684,7 +1685,7 @@
   },
   {
     "id": "188",
-    "topic": "Humility & Gentle Speech · Al-A'raaf",
+    "topic": "Humility & Gentle Speech \u00b7 Al-A'raaf",
     "category": "Ethics",
     "surah": 7,
     "start_ayah": 94,
@@ -1693,7 +1694,7 @@
   },
   {
     "id": "189",
-    "topic": "Walking in the Light of Guidance · Aal-i-Imraan",
+    "topic": "Walking in the Light of Guidance \u00b7 Aal-i-Imraan",
     "category": "Wisdom",
     "surah": 3,
     "start_ayah": 4,
@@ -1702,7 +1703,7 @@
   },
   {
     "id": "190",
-    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "topic": "Preparing for the Eternal Home \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 85,
@@ -1711,7 +1712,7 @@
   },
   {
     "id": "191",
-    "topic": "Remaining Steadfast Upon Faith · Al-Anfaal",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 Al-Anfaal",
     "category": "Patience",
     "surah": 8,
     "start_ayah": 45,
@@ -1720,7 +1721,7 @@
   },
   {
     "id": "192",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Al-Baqara",
     "category": "Mercy",
     "surah": 2,
     "start_ayah": 285,
@@ -1729,7 +1730,7 @@
   },
   {
     "id": "193",
-    "topic": "Placing Complete Trust in Allah · Al-Baqara",
+    "topic": "Placing Complete Trust in Allah \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 273,
@@ -1738,7 +1739,7 @@
   },
   {
     "id": "194",
-    "topic": "Gratitude for Allah's Countless Favors · Aal-i-Imraan",
+    "topic": "Gratitude for Allah's Countless Favors \u00b7 Aal-i-Imraan",
     "category": "Gratitude",
     "surah": 3,
     "start_ayah": 145,
@@ -1747,7 +1748,7 @@
   },
   {
     "id": "195",
-    "topic": "Devotion, Prayer & Remembrance · Aal-i-Imraan",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Aal-i-Imraan",
     "category": "Prayer",
     "surah": 3,
     "start_ayah": 43,
@@ -1756,7 +1757,7 @@
   },
   {
     "id": "196",
-    "topic": "Upholding Justice & Fair Witness · Al-Maaida",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Al-Maaida",
     "category": "Justice",
     "surah": 5,
     "start_ayah": 117,
@@ -1765,7 +1766,7 @@
   },
   {
     "id": "197",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Maaida",
     "category": "Family",
     "surah": 5,
     "start_ayah": 70,
@@ -1774,7 +1775,7 @@
   },
   {
     "id": "198",
-    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-A'raaf",
     "category": "Ethics",
     "surah": 7,
     "start_ayah": 132,
@@ -1783,7 +1784,7 @@
   },
   {
     "id": "199",
-    "topic": "Walking in the Light of Guidance · Aal-i-Imraan",
+    "topic": "Walking in the Light of Guidance \u00b7 Aal-i-Imraan",
     "category": "Wisdom",
     "surah": 3,
     "start_ayah": 51,
@@ -1792,7 +1793,7 @@
   },
   {
     "id": "200",
-    "topic": "Every Soul Meets the Good It Earned · Aal-i-Imraan",
+    "topic": "Every Soul Meets the Good It Earned \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 87,
@@ -1801,7 +1802,7 @@
   },
   {
     "id": "201",
-    "topic": "Remaining Steadfast Upon Faith · Al-Anfaal",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 Al-Anfaal",
     "category": "Patience",
     "surah": 8,
     "start_ayah": 64,
@@ -1810,7 +1811,7 @@
   },
   {
     "id": "202",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 31,
@@ -1819,7 +1820,7 @@
   },
   {
     "id": "203",
-    "topic": "Placing Complete Trust in Allah · Al-Baqara",
+    "topic": "Placing Complete Trust in Allah \u00b7 Al-Baqara",
     "category": "Hope",
     "surah": 2,
     "start_ayah": 283,
@@ -1828,7 +1829,7 @@
   },
   {
     "id": "204",
-    "topic": "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Aal-i-Imraan",
     "category": "Gratitude",
     "surah": 3,
     "start_ayah": 163,
@@ -1837,7 +1838,7 @@
   },
   {
     "id": "205",
-    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Aal-i-Imraan",
     "category": "Prayer",
     "surah": 3,
     "start_ayah": 53,
@@ -1846,7 +1847,7 @@
   },
   {
     "id": "206",
-    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Al-An'aam",
     "category": "Justice",
     "surah": 6,
     "start_ayah": 19,
@@ -1855,7 +1856,7 @@
   },
   {
     "id": "207",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Maaida",
     "category": "Family",
     "surah": 5,
     "start_ayah": 72,
@@ -1864,7 +1865,7 @@
   },
   {
     "id": "208",
-    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-A'raaf",
     "category": "Ethics",
     "surah": 7,
     "start_ayah": 146,
@@ -1873,7 +1874,7 @@
   },
   {
     "id": "209",
-    "topic": "Reflecting Upon Quranic Wisdom · Aal-i-Imraan",
+    "topic": "Reflecting Upon Quranic Wisdom \u00b7 Aal-i-Imraan",
     "category": "Wisdom",
     "surah": 3,
     "start_ayah": 65,
@@ -1882,7 +1883,7 @@
   },
   {
     "id": "210",
-    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "topic": "Preparing for the Eternal Home \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 148,
@@ -1891,7 +1892,7 @@
   },
   {
     "id": "211",
-    "topic": "Remaining Steadfast Upon Faith · Al-Anfaal",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 Al-Anfaal",
     "category": "Patience",
     "surah": 8,
     "start_ayah": 66,
@@ -1900,7 +1901,7 @@
   },
   {
     "id": "212",
-    "topic": "The Vast Mercy of Your Lord · Aal-i-Imraan",
+    "topic": "The Vast Mercy of Your Lord \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 36,
@@ -1909,7 +1910,7 @@
   },
   {
     "id": "213",
-    "topic": "Allah's Provision from Unexpected Sources · Aal-i-Imraan",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Aal-i-Imraan",
     "category": "Hope",
     "surah": 3,
     "start_ayah": 27,
@@ -1918,7 +1919,7 @@
   },
   {
     "id": "214",
-    "topic": "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Aal-i-Imraan",
     "category": "Gratitude",
     "surah": 3,
     "start_ayah": 170,
@@ -1927,7 +1928,7 @@
   },
   {
     "id": "215",
-    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Aal-i-Imraan",
     "category": "Prayer",
     "surah": 3,
     "start_ayah": 60,
@@ -1936,7 +1937,7 @@
   },
   {
     "id": "216",
-    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Al-An'aam",
     "category": "Justice",
     "surah": 6,
     "start_ayah": 115,
@@ -1945,7 +1946,7 @@
   },
   {
     "id": "217",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Maaida",
     "category": "Family",
     "surah": 5,
     "start_ayah": 78,
@@ -1954,7 +1955,7 @@
   },
   {
     "id": "218",
-    "topic": "Humility & Gentle Speech · At-Tawba",
+    "topic": "Humility & Gentle Speech \u00b7 At-Tawba",
     "category": "Ethics",
     "surah": 9,
     "start_ayah": 29,
@@ -1963,7 +1964,7 @@
   },
   {
     "id": "219",
-    "topic": "Walking in the Light of Guidance · Aal-i-Imraan",
+    "topic": "Walking in the Light of Guidance \u00b7 Aal-i-Imraan",
     "category": "Wisdom",
     "surah": 3,
     "start_ayah": 95,
@@ -1972,7 +1973,7 @@
   },
   {
     "id": "220",
-    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "topic": "Preparing for the Eternal Home \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 161,
@@ -1981,7 +1982,7 @@
   },
   {
     "id": "221",
-    "topic": "Patience & Perseverance in Trial · At-Tawba",
+    "topic": "Patience & Perseverance in Trial \u00b7 At-Tawba",
     "category": "Patience",
     "surah": 9,
     "start_ayah": 114,
@@ -1990,7 +1991,7 @@
   },
   {
     "id": "222",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 90,
@@ -1999,7 +2000,7 @@
   },
   {
     "id": "223",
-    "topic": "Allah's Provision from Unexpected Sources · Aal-i-Imraan",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 Aal-i-Imraan",
     "category": "Hope",
     "surah": 3,
     "start_ayah": 37,
@@ -2008,7 +2009,7 @@
   },
   {
     "id": "224",
-    "topic": "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Aal-i-Imraan",
     "category": "Gratitude",
     "surah": 3,
     "start_ayah": 180,
@@ -2017,7 +2018,7 @@
   },
   {
     "id": "225",
-    "topic": "Devotion, Prayer & Remembrance · Aal-i-Imraan",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Aal-i-Imraan",
     "category": "Prayer",
     "surah": 3,
     "start_ayah": 113,
@@ -2026,7 +2027,7 @@
   },
   {
     "id": "226",
-    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Al-An'aam",
     "category": "Justice",
     "surah": 6,
     "start_ayah": 129,
@@ -2035,7 +2036,7 @@
   },
   {
     "id": "227",
-    "topic": "Tranquility, Affection & Mercy in Family · Al-Maaida",
+    "topic": "Tranquility, Affection & Mercy in Family \u00b7 Al-Maaida",
     "category": "Family",
     "surah": 5,
     "start_ayah": 82,
@@ -2044,7 +2045,7 @@
   },
   {
     "id": "228",
-    "topic": "Pardoning Others & Making Peace · At-Tawba",
+    "topic": "Pardoning Others & Making Peace \u00b7 At-Tawba",
     "category": "Ethics",
     "surah": 9,
     "start_ayah": 43,
@@ -2053,7 +2054,7 @@
   },
   {
     "id": "229",
-    "topic": "Walking in the Light of Guidance · Aal-i-Imraan",
+    "topic": "Walking in the Light of Guidance \u00b7 Aal-i-Imraan",
     "category": "Wisdom",
     "surah": 3,
     "start_ayah": 101,
@@ -2062,7 +2063,7 @@
   },
   {
     "id": "230",
-    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "topic": "Preparing for the Eternal Home \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 175,
@@ -2071,7 +2072,7 @@
   },
   {
     "id": "231",
-    "topic": "Remaining Steadfast Upon Faith · Yunus",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 Yunus",
     "category": "Patience",
     "surah": 10,
     "start_ayah": 1,
@@ -2080,7 +2081,7 @@
   },
   {
     "id": "232",
-    "topic": "The Vast Mercy of Your Lord · Aal-i-Imraan",
+    "topic": "The Vast Mercy of Your Lord \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 107,
@@ -2089,7 +2090,7 @@
   },
   {
     "id": "233",
-    "topic": "Placing Complete Trust in Allah · Aal-i-Imraan",
+    "topic": "Placing Complete Trust in Allah \u00b7 Aal-i-Imraan",
     "category": "Hope",
     "surah": 3,
     "start_ayah": 73,
@@ -2098,7 +2099,7 @@
   },
   {
     "id": "234",
-    "topic": "Recognizing the Blessings of Allah · An-Nisaa",
+    "topic": "Recognizing the Blessings of Allah \u00b7 An-Nisaa",
     "category": "Gratitude",
     "surah": 4,
     "start_ayah": 32,
@@ -2107,7 +2108,7 @@
   },
   {
     "id": "235",
-    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Aal-i-Imraan",
     "category": "Prayer",
     "surah": 3,
     "start_ayah": 191,
@@ -2116,7 +2117,7 @@
   },
   {
     "id": "236",
-    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Al-An'aam",
     "category": "Justice",
     "surah": 6,
     "start_ayah": 144,
@@ -2125,7 +2126,7 @@
   },
   {
     "id": "237",
-    "topic": "Kindness to Family, Parents & Orphans · Al-An'aam",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-An'aam",
     "category": "Family",
     "surah": 6,
     "start_ayah": 92,
@@ -2134,7 +2135,7 @@
   },
   {
     "id": "238",
-    "topic": "Pardoning Others & Making Peace · At-Tawba",
+    "topic": "Pardoning Others & Making Peace \u00b7 At-Tawba",
     "category": "Ethics",
     "surah": 9,
     "start_ayah": 66,
@@ -2143,7 +2144,7 @@
   },
   {
     "id": "239",
-    "topic": "Reflecting Upon Quranic Wisdom · Aal-i-Imraan",
+    "topic": "Reflecting Upon Quranic Wisdom \u00b7 Aal-i-Imraan",
     "category": "Wisdom",
     "surah": 3,
     "start_ayah": 118,
@@ -2152,7 +2153,7 @@
   },
   {
     "id": "240",
-    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "topic": "Preparing for the Eternal Home \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 185,
@@ -2161,7 +2162,7 @@
   },
   {
     "id": "241",
-    "topic": "Patience & Perseverance in Trial · Yunus",
+    "topic": "Patience & Perseverance in Trial \u00b7 Yunus",
     "category": "Patience",
     "surah": 10,
     "start_ayah": 109,
@@ -2170,7 +2171,7 @@
   },
   {
     "id": "242",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 127,
@@ -2179,7 +2180,7 @@
   },
   {
     "id": "243",
-    "topic": "Placing Complete Trust in Allah · Aal-i-Imraan",
+    "topic": "Placing Complete Trust in Allah \u00b7 Aal-i-Imraan",
     "category": "Hope",
     "surah": 3,
     "start_ayah": 122,
@@ -2188,7 +2189,7 @@
   },
   {
     "id": "244",
-    "topic": "Recognizing the Blessings of Allah · An-Nisaa",
+    "topic": "Recognizing the Blessings of Allah \u00b7 An-Nisaa",
     "category": "Gratitude",
     "surah": 4,
     "start_ayah": 73,
@@ -2197,7 +2198,7 @@
   },
   {
     "id": "245",
-    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Aal-i-Imraan",
     "category": "Prayer",
     "surah": 3,
     "start_ayah": 194,
@@ -2206,7 +2207,7 @@
   },
   {
     "id": "246",
-    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Al-An'aam",
     "category": "Justice",
     "surah": 6,
     "start_ayah": 149,
@@ -2215,7 +2216,7 @@
   },
   {
     "id": "247",
-    "topic": "Kindness to Family, Parents & Orphans · Al-An'aam",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-An'aam",
     "category": "Family",
     "surah": 6,
     "start_ayah": 137,
@@ -2224,7 +2225,7 @@
   },
   {
     "id": "248",
-    "topic": "Humility & Gentle Speech · Hud",
+    "topic": "Humility & Gentle Speech \u00b7 Hud",
     "category": "Ethics",
     "surah": 11,
     "start_ayah": 23,
@@ -2233,7 +2234,7 @@
   },
   {
     "id": "249",
-    "topic": "Signs of Allah in Creation · Aal-i-Imraan",
+    "topic": "Signs of Allah in Creation \u00b7 Aal-i-Imraan",
     "category": "Wisdom",
     "surah": 3,
     "start_ayah": 189,
@@ -2242,7 +2243,7 @@
   },
   {
     "id": "250",
-    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "topic": "Preparing for the Eternal Home \u00b7 Aal-i-Imraan",
     "category": "Reflection",
     "surah": 3,
     "start_ayah": 197,
@@ -2251,7 +2252,7 @@
   },
   {
     "id": "251",
-    "topic": "Patience & Perseverance in Trial · Hud",
+    "topic": "Patience & Perseverance in Trial \u00b7 Hud",
     "category": "Patience",
     "surah": 11,
     "start_ayah": 49,
@@ -2260,7 +2261,7 @@
   },
   {
     "id": "252",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 129,
@@ -2269,7 +2270,7 @@
   },
   {
     "id": "253",
-    "topic": "Placing Complete Trust in Allah · Aal-i-Imraan",
+    "topic": "Placing Complete Trust in Allah \u00b7 Aal-i-Imraan",
     "category": "Hope",
     "surah": 3,
     "start_ayah": 124,
@@ -2278,7 +2279,7 @@
   },
   {
     "id": "254",
-    "topic": "Recognizing the Blessings of Allah · An-Nisaa",
+    "topic": "Recognizing the Blessings of Allah \u00b7 An-Nisaa",
     "category": "Gratitude",
     "surah": 4,
     "start_ayah": 94,
@@ -2287,7 +2288,7 @@
   },
   {
     "id": "255",
-    "topic": "Calling Upon Your Lord in Sincerity · An-Nisaa",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 An-Nisaa",
     "category": "Prayer",
     "surah": 4,
     "start_ayah": 75,
@@ -2296,7 +2297,7 @@
   },
   {
     "id": "256",
-    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Al-An'aam",
     "category": "Justice",
     "surah": 6,
     "start_ayah": 152,
@@ -2305,7 +2306,7 @@
   },
   {
     "id": "257",
-    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-A'raaf",
     "category": "Family",
     "surah": 7,
     "start_ayah": 26,
@@ -2314,7 +2315,7 @@
   },
   {
     "id": "258",
-    "topic": "Humility & Gentle Speech · Ibrahim",
+    "topic": "Humility & Gentle Speech \u00b7 Ibrahim",
     "category": "Ethics",
     "surah": 14,
     "start_ayah": 24,
@@ -2323,7 +2324,7 @@
   },
   {
     "id": "259",
-    "topic": "Reflecting Upon Quranic Wisdom · An-Nisaa",
+    "topic": "Reflecting Upon Quranic Wisdom \u00b7 An-Nisaa",
     "category": "Wisdom",
     "surah": 4,
     "start_ayah": 46,
@@ -2332,7 +2333,7 @@
   },
   {
     "id": "260",
-    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "topic": "Preparing for the Eternal Home \u00b7 An-Nisaa",
     "category": "Reflection",
     "surah": 4,
     "start_ayah": 13,
@@ -2341,7 +2342,7 @@
   },
   {
     "id": "261",
-    "topic": "Patience & Perseverance in Trial · Hud",
+    "topic": "Patience & Perseverance in Trial \u00b7 Hud",
     "category": "Patience",
     "surah": 11,
     "start_ayah": 106,
@@ -2350,7 +2351,7 @@
   },
   {
     "id": "262",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 135,
@@ -2359,7 +2360,7 @@
   },
   {
     "id": "263",
-    "topic": "Comfort, Courage & Freedom from Grief · Aal-i-Imraan",
+    "topic": "Comfort, Courage & Freedom from Grief \u00b7 Aal-i-Imraan",
     "category": "Hope",
     "surah": 3,
     "start_ayah": 138,
@@ -2368,7 +2369,7 @@
   },
   {
     "id": "264",
-    "topic": "Generosity & Spending for Good · An-Nisaa",
+    "topic": "Generosity & Spending for Good \u00b7 An-Nisaa",
     "category": "Gratitude",
     "surah": 4,
     "start_ayah": 114,
@@ -2377,7 +2378,7 @@
   },
   {
     "id": "265",
-    "topic": "Devotion, Prayer & Remembrance · An-Nisaa",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 An-Nisaa",
     "category": "Prayer",
     "surah": 4,
     "start_ayah": 103,
@@ -2386,7 +2387,7 @@
   },
   {
     "id": "266",
-    "topic": "Honesty in Trusts, Weights & Dealings · Al-A'raaf",
+    "topic": "Honesty in Trusts, Weights & Dealings \u00b7 Al-A'raaf",
     "category": "Justice",
     "surah": 7,
     "start_ayah": 85,
@@ -2395,7 +2396,7 @@
   },
   {
     "id": "267",
-    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-A'raaf",
     "category": "Family",
     "surah": 7,
     "start_ayah": 27,
@@ -2404,7 +2405,7 @@
   },
   {
     "id": "268",
-    "topic": "Warning Against Arrogance & Pride · An-Nahl",
+    "topic": "Warning Against Arrogance & Pride \u00b7 An-Nahl",
     "category": "Ethics",
     "surah": 16,
     "start_ayah": 22,
@@ -2413,7 +2414,7 @@
   },
   {
     "id": "269",
-    "topic": "Reflecting Upon Quranic Wisdom · An-Nisaa",
+    "topic": "Reflecting Upon Quranic Wisdom \u00b7 An-Nisaa",
     "category": "Wisdom",
     "surah": 4,
     "start_ayah": 78,
@@ -2422,7 +2423,7 @@
   },
   {
     "id": "270",
-    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "topic": "Preparing for the Eternal Home \u00b7 An-Nisaa",
     "category": "Reflection",
     "surah": 4,
     "start_ayah": 74,
@@ -2431,7 +2432,7 @@
   },
   {
     "id": "271",
-    "topic": "Patience & Perseverance in Trial · Hud",
+    "topic": "Patience & Perseverance in Trial \u00b7 Hud",
     "category": "Patience",
     "surah": 11,
     "start_ayah": 108,
@@ -2440,7 +2441,7 @@
   },
   {
     "id": "272",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 136,
@@ -2449,7 +2450,7 @@
   },
   {
     "id": "273",
-    "topic": "Placing Complete Trust in Allah · Aal-i-Imraan",
+    "topic": "Placing Complete Trust in Allah \u00b7 Aal-i-Imraan",
     "category": "Hope",
     "surah": 3,
     "start_ayah": 160,
@@ -2458,7 +2459,7 @@
   },
   {
     "id": "274",
-    "topic": "Gratitude for Allah's Countless Favors · An-Nisaa",
+    "topic": "Gratitude for Allah's Countless Favors \u00b7 An-Nisaa",
     "category": "Gratitude",
     "surah": 4,
     "start_ayah": 147,
@@ -2467,7 +2468,7 @@
   },
   {
     "id": "275",
-    "topic": "Calling Upon Your Lord in Sincerity · An-Nisaa",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 An-Nisaa",
     "category": "Prayer",
     "surah": 4,
     "start_ayah": 117,
@@ -2476,7 +2477,7 @@
   },
   {
     "id": "276",
-    "topic": "Upholding Justice & Fair Witness · Al-A'raaf",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Al-A'raaf",
     "category": "Justice",
     "surah": 7,
     "start_ayah": 181,
@@ -2485,7 +2486,7 @@
   },
   {
     "id": "277",
-    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-A'raaf",
     "category": "Family",
     "surah": 7,
     "start_ayah": 31,
@@ -2494,7 +2495,7 @@
   },
   {
     "id": "278",
-    "topic": "Humility & Gentle Speech · Taa-Haa",
+    "topic": "Humility & Gentle Speech \u00b7 Taa-Haa",
     "category": "Ethics",
     "surah": 20,
     "start_ayah": 43,
@@ -2503,7 +2504,7 @@
   },
   {
     "id": "279",
-    "topic": "Walking in the Light of Guidance · An-Nisaa",
+    "topic": "Walking in the Light of Guidance \u00b7 An-Nisaa",
     "category": "Wisdom",
     "surah": 4,
     "start_ayah": 88,
@@ -2512,7 +2513,7 @@
   },
   {
     "id": "280",
-    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "topic": "Preparing for the Eternal Home \u00b7 An-Nisaa",
     "category": "Reflection",
     "surah": 4,
     "start_ayah": 87,
@@ -2521,7 +2522,7 @@
   },
   {
     "id": "281",
-    "topic": "Patience & Perseverance in Trial · Hud",
+    "topic": "Patience & Perseverance in Trial \u00b7 Hud",
     "category": "Patience",
     "surah": 11,
     "start_ayah": 115,
@@ -2530,7 +2531,7 @@
   },
   {
     "id": "282",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 147,
@@ -2539,7 +2540,7 @@
   },
   {
     "id": "283",
-    "topic": "Placing Complete Trust in Allah · Aal-i-Imraan",
+    "topic": "Placing Complete Trust in Allah \u00b7 Aal-i-Imraan",
     "category": "Hope",
     "surah": 3,
     "start_ayah": 173,
@@ -2548,7 +2549,7 @@
   },
   {
     "id": "284",
-    "topic": "Recognizing the Blessings of Allah · An-Nisaa",
+    "topic": "Recognizing the Blessings of Allah \u00b7 An-Nisaa",
     "category": "Gratitude",
     "surah": 4,
     "start_ayah": 173,
@@ -2557,7 +2558,7 @@
   },
   {
     "id": "285",
-    "topic": "Devotion, Prayer & Remembrance · Al-Maaida",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Al-Maaida",
     "category": "Prayer",
     "surah": 5,
     "start_ayah": 12,
@@ -2566,7 +2567,7 @@
   },
   {
     "id": "286",
-    "topic": "Honesty in Trusts, Weights & Dealings · Al-Anfaal",
+    "topic": "Honesty in Trusts, Weights & Dealings \u00b7 Al-Anfaal",
     "category": "Justice",
     "surah": 8,
     "start_ayah": 27,
@@ -2575,7 +2576,7 @@
   },
   {
     "id": "287",
-    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-A'raaf",
     "category": "Family",
     "surah": 7,
     "start_ayah": 35,
@@ -2584,7 +2585,7 @@
   },
   {
     "id": "288",
-    "topic": "Humility & Gentle Speech · Taa-Haa",
+    "topic": "Humility & Gentle Speech \u00b7 Taa-Haa",
     "category": "Ethics",
     "surah": 20,
     "start_ayah": 111,
@@ -2593,7 +2594,7 @@
   },
   {
     "id": "289",
-    "topic": "Walking in the Light of Guidance · An-Nisaa",
+    "topic": "Walking in the Light of Guidance \u00b7 An-Nisaa",
     "category": "Wisdom",
     "surah": 4,
     "start_ayah": 115,
@@ -2602,7 +2603,7 @@
   },
   {
     "id": "290",
-    "topic": "Every Soul Meets the Good It Earned · An-Nisaa",
+    "topic": "Every Soul Meets the Good It Earned \u00b7 An-Nisaa",
     "category": "Reflection",
     "surah": 4,
     "start_ayah": 93,
@@ -2611,7 +2612,7 @@
   },
   {
     "id": "291",
-    "topic": "Remaining Steadfast Upon Faith · Hud",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 Hud",
     "category": "Patience",
     "surah": 11,
     "start_ayah": 120,
@@ -2620,7 +2621,7 @@
   },
   {
     "id": "292",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 155,
@@ -2629,7 +2630,7 @@
   },
   {
     "id": "293",
-    "topic": "Allah's Provision from Unexpected Sources · An-Nisaa",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 An-Nisaa",
     "category": "Hope",
     "surah": 4,
     "start_ayah": 5,
@@ -2638,7 +2639,7 @@
   },
   {
     "id": "294",
-    "topic": "Recognizing the Blessings of Allah · Al-Maaida",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Maaida",
     "category": "Gratitude",
     "surah": 5,
     "start_ayah": 7,
@@ -2647,7 +2648,7 @@
   },
   {
     "id": "295",
-    "topic": "Devotion, Prayer & Remembrance · Al-Maaida",
+    "topic": "Devotion, Prayer & Remembrance \u00b7 Al-Maaida",
     "category": "Prayer",
     "surah": 5,
     "start_ayah": 55,
@@ -2656,7 +2657,7 @@
   },
   {
     "id": "296",
-    "topic": "Upholding Justice & Fair Witness · Yunus",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Yunus",
     "category": "Justice",
     "surah": 10,
     "start_ayah": 4,
@@ -2665,7 +2666,7 @@
   },
   {
     "id": "297",
-    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-A'raaf",
     "category": "Family",
     "surah": 7,
     "start_ayah": 104,
@@ -2674,7 +2675,7 @@
   },
   {
     "id": "298",
-    "topic": "Humility & Gentle Speech · Al-Hajj",
+    "topic": "Humility & Gentle Speech \u00b7 Al-Hajj",
     "category": "Ethics",
     "surah": 22,
     "start_ayah": 54,
@@ -2683,7 +2684,7 @@
   },
   {
     "id": "299",
-    "topic": "Walking in the Light of Guidance · Al-Maaida",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Maaida",
     "category": "Wisdom",
     "surah": 5,
     "start_ayah": 15,
@@ -2692,7 +2693,7 @@
   },
   {
     "id": "300",
-    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "topic": "Preparing for the Eternal Home \u00b7 An-Nisaa",
     "category": "Reflection",
     "surah": 4,
     "start_ayah": 109,
@@ -2701,7 +2702,7 @@
   },
   {
     "id": "301",
-    "topic": "Patience & Perseverance in Trial · Yusuf",
+    "topic": "Patience & Perseverance in Trial \u00b7 Yusuf",
     "category": "Patience",
     "surah": 12,
     "start_ayah": 18,
@@ -2710,7 +2711,7 @@
   },
   {
     "id": "302",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 157,
@@ -2719,7 +2720,7 @@
   },
   {
     "id": "303",
-    "topic": "Allah's Provision from Unexpected Sources · An-Nisaa",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 An-Nisaa",
     "category": "Hope",
     "surah": 4,
     "start_ayah": 8,
@@ -2728,7 +2729,7 @@
   },
   {
     "id": "304",
-    "topic": "Recognizing the Blessings of Allah · Al-Maaida",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Maaida",
     "category": "Gratitude",
     "surah": 5,
     "start_ayah": 20,
@@ -2737,7 +2738,7 @@
   },
   {
     "id": "305",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-Maaida",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-Maaida",
     "category": "Prayer",
     "surah": 5,
     "start_ayah": 84,
@@ -2746,7 +2747,7 @@
   },
   {
     "id": "306",
-    "topic": "Upholding Justice & Fair Witness · Yunus",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Yunus",
     "category": "Justice",
     "surah": 10,
     "start_ayah": 61,
@@ -2755,7 +2756,7 @@
   },
   {
     "id": "307",
-    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-A'raaf",
     "category": "Family",
     "surah": 7,
     "start_ayah": 137,
@@ -2764,7 +2765,7 @@
   },
   {
     "id": "308",
-    "topic": "Warning Against Arrogance & Pride · Al-Muminoon",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-Muminoon",
     "category": "Ethics",
     "surah": 23,
     "start_ayah": 46,
@@ -2773,7 +2774,7 @@
   },
   {
     "id": "309",
-    "topic": "Walking in the Light of Guidance · Al-Maaida",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Maaida",
     "category": "Wisdom",
     "surah": 5,
     "start_ayah": 16,
@@ -2782,7 +2783,7 @@
   },
   {
     "id": "310",
-    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "topic": "Preparing for the Eternal Home \u00b7 An-Nisaa",
     "category": "Reflection",
     "surah": 4,
     "start_ayah": 121,
@@ -2791,7 +2792,7 @@
   },
   {
     "id": "311",
-    "topic": "Patience & Perseverance in Trial · Yusuf",
+    "topic": "Patience & Perseverance in Trial \u00b7 Yusuf",
     "category": "Patience",
     "surah": 12,
     "start_ayah": 82,
@@ -2800,7 +2801,7 @@
   },
   {
     "id": "312",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 158,
@@ -2809,7 +2810,7 @@
   },
   {
     "id": "313",
-    "topic": "Allah's Provision from Unexpected Sources · An-Nisaa",
+    "topic": "Allah's Provision from Unexpected Sources \u00b7 An-Nisaa",
     "category": "Hope",
     "surah": 4,
     "start_ayah": 39,
@@ -2818,7 +2819,7 @@
   },
   {
     "id": "314",
-    "topic": "Generosity & Spending for Good · Al-Maaida",
+    "topic": "Generosity & Spending for Good \u00b7 Al-Maaida",
     "category": "Gratitude",
     "surah": 5,
     "start_ayah": 45,
@@ -2827,7 +2828,7 @@
   },
   {
     "id": "315",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-An'aam",
     "category": "Prayer",
     "surah": 6,
     "start_ayah": 27,
@@ -2836,7 +2837,7 @@
   },
   {
     "id": "316",
-    "topic": "Upholding Justice & Fair Witness · Hud",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Hud",
     "category": "Justice",
     "surah": 11,
     "start_ayah": 18,
@@ -2845,7 +2846,7 @@
   },
   {
     "id": "317",
-    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-A'raaf",
     "category": "Family",
     "surah": 7,
     "start_ayah": 138,
@@ -2854,7 +2855,7 @@
   },
   {
     "id": "318",
-    "topic": "Humility & Gentle Speech · Ash-Shu'araa",
+    "topic": "Humility & Gentle Speech \u00b7 Ash-Shu'araa",
     "category": "Ethics",
     "surah": 26,
     "start_ayah": 2,
@@ -2863,7 +2864,7 @@
   },
   {
     "id": "319",
-    "topic": "Walking in the Light of Guidance · Al-Maaida",
+    "topic": "Walking in the Light of Guidance \u00b7 Al-Maaida",
     "category": "Wisdom",
     "surah": 5,
     "start_ayah": 46,
@@ -2872,7 +2873,7 @@
   },
   {
     "id": "320",
-    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "topic": "Preparing for the Eternal Home \u00b7 An-Nisaa",
     "category": "Reflection",
     "surah": 4,
     "start_ayah": 134,
@@ -2881,7 +2882,7 @@
   },
   {
     "id": "321",
-    "topic": "Patience & Perseverance in Trial · Ibrahim",
+    "topic": "Patience & Perseverance in Trial \u00b7 Ibrahim",
     "category": "Patience",
     "surah": 14,
     "start_ayah": 5,
@@ -2890,7 +2891,7 @@
   },
   {
     "id": "322",
-    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 Aal-i-Imraan",
     "category": "Mercy",
     "surah": 3,
     "start_ayah": 192,
@@ -2899,7 +2900,7 @@
   },
   {
     "id": "323",
-    "topic": "Placing Complete Trust in Allah · An-Nisaa",
+    "topic": "Placing Complete Trust in Allah \u00b7 An-Nisaa",
     "category": "Hope",
     "surah": 4,
     "start_ayah": 50,
@@ -2908,7 +2909,7 @@
   },
   {
     "id": "324",
-    "topic": "Recognizing the Blessings of Allah · Al-Maaida",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-Maaida",
     "category": "Gratitude",
     "surah": 5,
     "start_ayah": 54,
@@ -2917,7 +2918,7 @@
   },
   {
     "id": "325",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-An'aam",
     "category": "Prayer",
     "surah": 6,
     "start_ayah": 29,
@@ -2926,7 +2927,7 @@
   },
   {
     "id": "326",
-    "topic": "Honesty in Trusts, Weights & Dealings · Hud",
+    "topic": "Honesty in Trusts, Weights & Dealings \u00b7 Hud",
     "category": "Justice",
     "surah": 11,
     "start_ayah": 83,
@@ -2935,7 +2936,7 @@
   },
   {
     "id": "327",
-    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-A'raaf",
     "category": "Family",
     "surah": 7,
     "start_ayah": 141,
@@ -2944,7 +2945,7 @@
   },
   {
     "id": "328",
-    "topic": "Humility & Gentle Speech · An-Naml",
+    "topic": "Humility & Gentle Speech \u00b7 An-Naml",
     "category": "Ethics",
     "surah": 27,
     "start_ayah": 87,
@@ -2953,7 +2954,7 @@
   },
   {
     "id": "329",
-    "topic": "Reflecting Upon Quranic Wisdom · Al-Maaida",
+    "topic": "Reflecting Upon Quranic Wisdom \u00b7 Al-Maaida",
     "category": "Wisdom",
     "surah": 5,
     "start_ayah": 58,
@@ -2962,7 +2963,7 @@
   },
   {
     "id": "330",
-    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "topic": "Preparing for the Eternal Home \u00b7 An-Nisaa",
     "category": "Reflection",
     "surah": 4,
     "start_ayah": 141,
@@ -2971,7 +2972,7 @@
   },
   {
     "id": "331",
-    "topic": "Patience & Perseverance in Trial · Ibrahim",
+    "topic": "Patience & Perseverance in Trial \u00b7 Ibrahim",
     "category": "Patience",
     "surah": 14,
     "start_ayah": 12,
@@ -2980,7 +2981,7 @@
   },
   {
     "id": "332",
-    "topic": "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 An-Nisaa",
     "category": "Mercy",
     "surah": 4,
     "start_ayah": 16,
@@ -2989,7 +2990,7 @@
   },
   {
     "id": "333",
-    "topic": "Placing Complete Trust in Allah · An-Nisaa",
+    "topic": "Placing Complete Trust in Allah \u00b7 An-Nisaa",
     "category": "Hope",
     "surah": 4,
     "start_ayah": 55,
@@ -2998,7 +2999,7 @@
   },
   {
     "id": "334",
-    "topic": "Gratitude for Allah's Countless Favors · Al-An'aam",
+    "topic": "Gratitude for Allah's Countless Favors \u00b7 Al-An'aam",
     "category": "Gratitude",
     "surah": 6,
     "start_ayah": 53,
@@ -3007,7 +3008,7 @@
   },
   {
     "id": "335",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-An'aam",
     "category": "Prayer",
     "surah": 6,
     "start_ayah": 40,
@@ -3016,7 +3017,7 @@
   },
   {
     "id": "336",
-    "topic": "Upholding Justice & Fair Witness · Hud",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Hud",
     "category": "Justice",
     "surah": 11,
     "start_ayah": 85,
@@ -3025,7 +3026,7 @@
   },
   {
     "id": "337",
-    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-A'raaf",
     "category": "Family",
     "surah": 7,
     "start_ayah": 172,
@@ -3034,7 +3035,7 @@
   },
   {
     "id": "338",
-    "topic": "Warning Against Arrogance & Pride · Al-Qasas",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-Qasas",
     "category": "Ethics",
     "surah": 28,
     "start_ayah": 39,
@@ -3043,7 +3044,7 @@
   },
   {
     "id": "339",
-    "topic": "Reflecting Upon Quranic Wisdom · Al-Maaida",
+    "topic": "Reflecting Upon Quranic Wisdom \u00b7 Al-Maaida",
     "category": "Wisdom",
     "surah": 5,
     "start_ayah": 102,
@@ -3052,7 +3053,7 @@
   },
   {
     "id": "340",
-    "topic": "Preparing for the Eternal Home · Al-Maaida",
+    "topic": "Preparing for the Eternal Home \u00b7 Al-Maaida",
     "category": "Reflection",
     "surah": 5,
     "start_ayah": 14,
@@ -3061,7 +3062,7 @@
   },
   {
     "id": "341",
-    "topic": "Patience & Perseverance in Trial · Ibrahim",
+    "topic": "Patience & Perseverance in Trial \u00b7 Ibrahim",
     "category": "Patience",
     "surah": 14,
     "start_ayah": 20,
@@ -3070,7 +3071,7 @@
   },
   {
     "id": "342",
-    "topic": "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 An-Nisaa",
     "category": "Mercy",
     "surah": 4,
     "start_ayah": 17,
@@ -3079,7 +3080,7 @@
   },
   {
     "id": "343",
-    "topic": "Placing Complete Trust in Allah · An-Nisaa",
+    "topic": "Placing Complete Trust in Allah \u00b7 An-Nisaa",
     "category": "Hope",
     "surah": 4,
     "start_ayah": 70,
@@ -3088,7 +3089,7 @@
   },
   {
     "id": "344",
-    "topic": "Gratitude for Allah's Countless Favors · Al-An'aam",
+    "topic": "Gratitude for Allah's Countless Favors \u00b7 Al-An'aam",
     "category": "Gratitude",
     "surah": 6,
     "start_ayah": 63,
@@ -3097,7 +3098,7 @@
   },
   {
     "id": "345",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-An'aam",
     "category": "Prayer",
     "surah": 6,
     "start_ayah": 41,
@@ -3106,7 +3107,7 @@
   },
   {
     "id": "346",
-    "topic": "Upholding Justice & Fair Witness · Yusuf",
+    "topic": "Upholding Justice & Fair Witness \u00b7 Yusuf",
     "category": "Justice",
     "surah": 12,
     "start_ayah": 26,
@@ -3115,7 +3116,7 @@
   },
   {
     "id": "347",
-    "topic": "Kindness to Family, Parents & Orphans · Al-Anfaal",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 Al-Anfaal",
     "category": "Family",
     "surah": 8,
     "start_ayah": 41,
@@ -3124,7 +3125,7 @@
   },
   {
     "id": "348",
-    "topic": "Warning Against Arrogance & Pride · Al-Ankaboot",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Al-Ankaboot",
     "category": "Ethics",
     "surah": 29,
     "start_ayah": 39,
@@ -3133,7 +3134,7 @@
   },
   {
     "id": "349",
-    "topic": "Signs of Allah in Creation · Al-Maaida",
+    "topic": "Signs of Allah in Creation \u00b7 Al-Maaida",
     "category": "Wisdom",
     "surah": 5,
     "start_ayah": 120,
@@ -3142,7 +3143,7 @@
   },
   {
     "id": "350",
-    "topic": "Every Soul Meets the Good It Earned · Al-Maaida",
+    "topic": "Every Soul Meets the Good It Earned \u00b7 Al-Maaida",
     "category": "Reflection",
     "surah": 5,
     "start_ayah": 29,
@@ -3151,7 +3152,7 @@
   },
   {
     "id": "351",
-    "topic": "Remaining Steadfast Upon Faith · Ibrahim",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 Ibrahim",
     "category": "Patience",
     "surah": 14,
     "start_ayah": 26,
@@ -3160,7 +3161,7 @@
   },
   {
     "id": "352",
-    "topic": "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 An-Nisaa",
     "category": "Mercy",
     "surah": 4,
     "start_ayah": 18,
@@ -3169,7 +3170,7 @@
   },
   {
     "id": "353",
-    "topic": "Placing Complete Trust in Allah · An-Nisaa",
+    "topic": "Placing Complete Trust in Allah \u00b7 An-Nisaa",
     "category": "Hope",
     "surah": 4,
     "start_ayah": 79,
@@ -3178,7 +3179,7 @@
   },
   {
     "id": "354",
-    "topic": "Gratitude for Allah's Countless Favors · Al-A'raaf",
+    "topic": "Gratitude for Allah's Countless Favors \u00b7 Al-A'raaf",
     "category": "Gratitude",
     "surah": 7,
     "start_ayah": 10,
@@ -3187,7 +3188,7 @@
   },
   {
     "id": "355",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-An'aam",
     "category": "Prayer",
     "surah": 6,
     "start_ayah": 52,
@@ -3196,7 +3197,7 @@
   },
   {
     "id": "356",
-    "topic": "Honesty in Trusts, Weights & Dealings · Yusuf",
+    "topic": "Honesty in Trusts, Weights & Dealings \u00b7 Yusuf",
     "category": "Justice",
     "surah": 12,
     "start_ayah": 59,
@@ -3205,7 +3206,7 @@
   },
   {
     "id": "357",
-    "topic": "Kindness to Family, Parents & Orphans · At-Tawba",
+    "topic": "Kindness to Family, Parents & Orphans \u00b7 At-Tawba",
     "category": "Family",
     "surah": 9,
     "start_ayah": 24,
@@ -3214,7 +3215,7 @@
   },
   {
     "id": "358",
-    "topic": "Warning Against Arrogance & Pride · Luqman",
+    "topic": "Warning Against Arrogance & Pride \u00b7 Luqman",
     "category": "Ethics",
     "surah": 31,
     "start_ayah": 18,
@@ -3223,7 +3224,7 @@
   },
   {
     "id": "359",
-    "topic": "Signs of Allah in Creation · Al-An'aam",
+    "topic": "Signs of Allah in Creation \u00b7 Al-An'aam",
     "category": "Wisdom",
     "surah": 6,
     "start_ayah": 1,
@@ -3232,7 +3233,7 @@
   },
   {
     "id": "360",
-    "topic": "Every Soul Meets the Good It Earned · Al-Maaida",
+    "topic": "Every Soul Meets the Good It Earned \u00b7 Al-Maaida",
     "category": "Reflection",
     "surah": 5,
     "start_ayah": 37,
@@ -3241,7 +3242,7 @@
   },
   {
     "id": "361",
-    "topic": "Remaining Steadfast Upon Faith · An-Nahl",
+    "topic": "Remaining Steadfast Upon Faith \u00b7 An-Nahl",
     "category": "Patience",
     "surah": 16,
     "start_ayah": 94,
@@ -3250,7 +3251,7 @@
   },
   {
     "id": "362",
-    "topic": "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    "topic": "Divine Forgiveness & Turning Back to Allah \u00b7 An-Nisaa",
     "category": "Mercy",
     "surah": 4,
     "start_ayah": 26,
@@ -3259,7 +3260,7 @@
   },
   {
     "id": "363",
-    "topic": "Placing Complete Trust in Allah · An-Nisaa",
+    "topic": "Placing Complete Trust in Allah \u00b7 An-Nisaa",
     "category": "Hope",
     "surah": 4,
     "start_ayah": 81,
@@ -3268,7 +3269,7 @@
   },
   {
     "id": "364",
-    "topic": "Recognizing the Blessings of Allah · Al-A'raaf",
+    "topic": "Recognizing the Blessings of Allah \u00b7 Al-A'raaf",
     "category": "Gratitude",
     "surah": 7,
     "start_ayah": 39,
@@ -3277,7 +3278,7 @@
   },
   {
     "id": "365",
-    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "topic": "Calling Upon Your Lord in Sincerity \u00b7 Al-An'aam",
     "category": "Prayer",
     "surah": 6,
     "start_ayah": 55,
