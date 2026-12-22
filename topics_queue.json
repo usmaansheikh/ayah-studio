@@ -1,0 +1,3287 @@
+[
+  {
+    "id": "001",
+    "topic": "Victory, Gratitude & Repentance",
+    "category": "Gratitude",
+    "surah": 110,
+    "start_ayah": 1,
+    "end_ayah": 3,
+    "status": "pending"
+  },
+  {
+    "id": "002",
+    "topic": "Ease After Every Hardship",
+    "category": "Hope",
+    "surah": 94,
+    "start_ayah": 5,
+    "end_ayah": 8,
+    "status": "pending"
+  },
+  {
+    "id": "003",
+    "topic": "Strength Through Patience & Prayer",
+    "category": "Patience",
+    "surah": 2,
+    "start_ayah": 153,
+    "end_ayah": 153,
+    "status": "pending"
+  },
+  {
+    "id": "004",
+    "topic": "Good Tidings for the Patient",
+    "category": "Patience",
+    "surah": 2,
+    "start_ayah": 155,
+    "end_ayah": 157,
+    "status": "pending"
+  },
+  {
+    "id": "005",
+    "topic": "The Value of Time, Faith & Truth",
+    "category": "Wisdom",
+    "surah": 103,
+    "start_ayah": 1,
+    "end_ayah": 3,
+    "status": "pending"
+  },
+  {
+    "id": "006",
+    "topic": "Never Despair of Allah's Mercy",
+    "category": "Mercy",
+    "surah": 39,
+    "start_ayah": 53,
+    "end_ayah": 53,
+    "status": "pending"
+  },
+  {
+    "id": "007",
+    "topic": "Allah Does Not Burden a Soul Beyond Capacity",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 286,
+    "end_ayah": 286,
+    "status": "pending"
+  },
+  {
+    "id": "008",
+    "topic": "Allah Is Near & Answers the Caller",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 186,
+    "end_ayah": 186,
+    "status": "pending"
+  },
+  {
+    "id": "009",
+    "topic": "Peace of Heart in Remembrance of Allah",
+    "category": "Prayer",
+    "surah": 13,
+    "start_ayah": 28,
+    "end_ayah": 29,
+    "status": "pending"
+  },
+  {
+    "id": "010",
+    "topic": "Gratitude Multiplies Blessings",
+    "category": "Gratitude",
+    "surah": 14,
+    "start_ayah": 7,
+    "end_ayah": 7,
+    "status": "pending"
+  },
+  {
+    "id": "011",
+    "topic": "Trust in Allah Opens Every Way Out",
+    "category": "Hope",
+    "surah": 65,
+    "start_ayah": 2,
+    "end_ayah": 3,
+    "status": "pending"
+  },
+  {
+    "id": "012",
+    "topic": "Your Lord Has Not Forsaken You",
+    "category": "Hope",
+    "surah": 93,
+    "start_ayah": 1,
+    "end_ayah": 5,
+    "status": "pending"
+  },
+  {
+    "id": "013",
+    "topic": "Mercy & Humility Toward Parents",
+    "category": "Family",
+    "surah": 17,
+    "start_ayah": 23,
+    "end_ayah": 24,
+    "status": "pending"
+  },
+  {
+    "id": "014",
+    "topic": "Repelling Evil with What Is Better",
+    "category": "Ethics",
+    "surah": 41,
+    "start_ayah": 34,
+    "end_ayah": 35,
+    "status": "pending"
+  },
+  {
+    "id": "015",
+    "topic": "Walking Humbly & Speaking Peace",
+    "category": "Ethics",
+    "surah": 25,
+    "start_ayah": 63,
+    "end_ayah": 63,
+    "status": "pending"
+  },
+  {
+    "id": "016",
+    "topic": "Forgiveness & Overlooking Faults",
+    "category": "Mercy",
+    "surah": 24,
+    "start_ayah": 22,
+    "end_ayah": 22,
+    "status": "pending"
+  },
+  {
+    "id": "017",
+    "topic": "Standing Firm for Justice",
+    "category": "Justice",
+    "surah": 4,
+    "start_ayah": 135,
+    "end_ayah": 135,
+    "status": "pending"
+  },
+  {
+    "id": "018",
+    "topic": "Avoiding Suspicion & Backbiting",
+    "category": "Ethics",
+    "surah": 49,
+    "start_ayah": 12,
+    "end_ayah": 12,
+    "status": "pending"
+  },
+  {
+    "id": "019",
+    "topic": "Humanity Created to Know One Another",
+    "category": "Wisdom",
+    "surah": 49,
+    "start_ayah": 13,
+    "end_ayah": 13,
+    "status": "pending"
+  },
+  {
+    "id": "020",
+    "topic": "Sincere Repentance & Good Deeds",
+    "category": "Mercy",
+    "surah": 25,
+    "start_ayah": 70,
+    "end_ayah": 71,
+    "status": "pending"
+  },
+  {
+    "id": "021",
+    "topic": "Light Upon Light — Divine Guidance",
+    "category": "Wisdom",
+    "surah": 24,
+    "start_ayah": 35,
+    "end_ayah": 35,
+    "status": "pending"
+  },
+  {
+    "id": "022",
+    "topic": "Pure Monotheism — Surah Al-Ikhlas",
+    "category": "Wisdom",
+    "surah": 112,
+    "start_ayah": 1,
+    "end_ayah": 4,
+    "status": "pending"
+  },
+  {
+    "id": "023",
+    "topic": "Refuge in the Lord of Daybreak",
+    "category": "Prayer",
+    "surah": 113,
+    "start_ayah": 1,
+    "end_ayah": 5,
+    "status": "pending"
+  },
+  {
+    "id": "024",
+    "topic": "Refuge in the Lord of Mankind",
+    "category": "Prayer",
+    "surah": 114,
+    "start_ayah": 1,
+    "end_ayah": 6,
+    "status": "pending"
+  },
+  {
+    "id": "025",
+    "topic": "Multiplier of Charity & Generosity",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 261,
+    "end_ayah": 261,
+    "status": "pending"
+  },
+  {
+    "id": "026",
+    "topic": "Kind Words & Forgiveness",
+    "category": "Ethics",
+    "surah": 2,
+    "start_ayah": 263,
+    "end_ayah": 263,
+    "status": "pending"
+  },
+  {
+    "id": "027",
+    "topic": "Prayer Restrains Wrongdoing",
+    "category": "Prayer",
+    "surah": 29,
+    "start_ayah": 45,
+    "end_ayah": 45,
+    "status": "pending"
+  },
+  {
+    "id": "028",
+    "topic": "Steadfastness & Patience",
+    "category": "Patience",
+    "surah": 8,
+    "start_ayah": 46,
+    "end_ayah": 46,
+    "status": "pending"
+  },
+  {
+    "id": "029",
+    "topic": "Is the Reward for Good Anything but Good?",
+    "category": "Gratitude",
+    "surah": 55,
+    "start_ayah": 60,
+    "end_ayah": 61,
+    "status": "pending"
+  },
+  {
+    "id": "030",
+    "topic": "Supplication for Steadfast Hearts",
+    "category": "Prayer",
+    "surah": 3,
+    "start_ayah": 8,
+    "end_ayah": 8,
+    "status": "pending"
+  },
+  {
+    "id": "031",
+    "topic": "Patience & Perseverance in Trial · Al-Baqara",
+    "category": "Patience",
+    "surah": 2,
+    "start_ayah": 45,
+    "end_ayah": 46,
+    "status": "pending"
+  },
+  {
+    "id": "032",
+    "topic": "The Vast Mercy of Your Lord · Al-Faatiha",
+    "category": "Mercy",
+    "surah": 1,
+    "start_ayah": 2,
+    "end_ayah": 4,
+    "status": "pending"
+  },
+  {
+    "id": "033",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 3,
+    "end_ayah": 4,
+    "status": "pending"
+  },
+  {
+    "id": "034",
+    "topic": "Recognizing the Blessings of Allah · Al-Faatiha",
+    "category": "Gratitude",
+    "surah": 1,
+    "start_ayah": 5,
+    "end_ayah": 7,
+    "status": "pending"
+  },
+  {
+    "id": "035",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 23,
+    "end_ayah": 23,
+    "status": "pending"
+  },
+  {
+    "id": "036",
+    "topic": "Upholding Justice & Fair Witness · Al-Baqara",
+    "category": "Justice",
+    "surah": 2,
+    "start_ayah": 204,
+    "end_ayah": 204,
+    "status": "pending"
+  },
+  {
+    "id": "037",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Baqara",
+    "category": "Family",
+    "surah": 2,
+    "start_ayah": 63,
+    "end_ayah": 63,
+    "status": "pending"
+  },
+  {
+    "id": "038",
+    "topic": "Pardoning Others & Making Peace · Al-Baqara",
+    "category": "Ethics",
+    "surah": 2,
+    "start_ayah": 109,
+    "end_ayah": 109,
+    "status": "pending"
+  },
+  {
+    "id": "039",
+    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 5,
+    "end_ayah": 6,
+    "status": "pending"
+  },
+  {
+    "id": "040",
+    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "category": "Reflection",
+    "surah": 2,
+    "start_ayah": 86,
+    "end_ayah": 86,
+    "status": "pending"
+  },
+  {
+    "id": "041",
+    "topic": "Patience & Perseverance in Trial · Al-Baqara",
+    "category": "Patience",
+    "surah": 2,
+    "start_ayah": 175,
+    "end_ayah": 176,
+    "status": "pending"
+  },
+  {
+    "id": "042",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 53,
+    "end_ayah": 54,
+    "status": "pending"
+  },
+  {
+    "id": "043",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 21,
+    "end_ayah": 22,
+    "status": "pending"
+  },
+  {
+    "id": "044",
+    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 39,
+    "end_ayah": 40,
+    "status": "pending"
+  },
+  {
+    "id": "045",
+    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 34,
+    "end_ayah": 34,
+    "status": "pending"
+  },
+  {
+    "id": "046",
+    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "category": "Justice",
+    "surah": 3,
+    "start_ayah": 18,
+    "end_ayah": 18,
+    "status": "pending"
+  },
+  {
+    "id": "047",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Baqara",
+    "category": "Family",
+    "surah": 2,
+    "start_ayah": 87,
+    "end_ayah": 87,
+    "status": "pending"
+  },
+  {
+    "id": "048",
+    "topic": "Humility & Gentle Speech · Aal-i-Imraan",
+    "category": "Ethics",
+    "surah": 3,
+    "start_ayah": 26,
+    "end_ayah": 26,
+    "status": "pending"
+  },
+  {
+    "id": "049",
+    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 15,
+    "end_ayah": 16,
+    "status": "pending"
+  },
+  {
+    "id": "050",
+    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "category": "Reflection",
+    "surah": 2,
+    "start_ayah": 94,
+    "end_ayah": 94,
+    "status": "pending"
+  },
+  {
+    "id": "051",
+    "topic": "Patience & Perseverance in Trial · Aal-i-Imraan",
+    "category": "Patience",
+    "surah": 3,
+    "start_ayah": 16,
+    "end_ayah": 17,
+    "status": "pending"
+  },
+  {
+    "id": "052",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 58,
+    "end_ayah": 58,
+    "status": "pending"
+  },
+  {
+    "id": "053",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 25,
+    "end_ayah": 25,
+    "status": "pending"
+  },
+  {
+    "id": "054",
+    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 47,
+    "end_ayah": 48,
+    "status": "pending"
+  },
+  {
+    "id": "055",
+    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 42,
+    "end_ayah": 43,
+    "status": "pending"
+  },
+  {
+    "id": "056",
+    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "category": "Justice",
+    "surah": 3,
+    "start_ayah": 21,
+    "end_ayah": 21,
+    "status": "pending"
+  },
+  {
+    "id": "057",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Baqara",
+    "category": "Family",
+    "surah": 2,
+    "start_ayah": 179,
+    "end_ayah": 180,
+    "status": "pending"
+  },
+  {
+    "id": "058",
+    "topic": "Humility & Gentle Speech · Aal-i-Imraan",
+    "category": "Ethics",
+    "surah": 3,
+    "start_ayah": 199,
+    "end_ayah": 199,
+    "status": "pending"
+  },
+  {
+    "id": "059",
+    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 17,
+    "end_ayah": 17,
+    "status": "pending"
+  },
+  {
+    "id": "060",
+    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "category": "Reflection",
+    "surah": 2,
+    "start_ayah": 113,
+    "end_ayah": 113,
+    "status": "pending"
+  },
+  {
+    "id": "061",
+    "topic": "Patience & Perseverance in Trial · Aal-i-Imraan",
+    "category": "Patience",
+    "surah": 3,
+    "start_ayah": 120,
+    "end_ayah": 120,
+    "status": "pending"
+  },
+  {
+    "id": "062",
+    "topic": "The Vast Mercy of Your Lord · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 105,
+    "end_ayah": 105,
+    "status": "pending"
+  },
+  {
+    "id": "063",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 36,
+    "end_ayah": 36,
+    "status": "pending"
+  },
+  {
+    "id": "064",
+    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 90,
+    "end_ayah": 90,
+    "status": "pending"
+  },
+  {
+    "id": "065",
+    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 83,
+    "end_ayah": 83,
+    "status": "pending"
+  },
+  {
+    "id": "066",
+    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "category": "Justice",
+    "surah": 3,
+    "start_ayah": 63,
+    "end_ayah": 64,
+    "status": "pending"
+  },
+  {
+    "id": "067",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Baqara",
+    "category": "Family",
+    "surah": 2,
+    "start_ayah": 215,
+    "end_ayah": 215,
+    "status": "pending"
+  },
+  {
+    "id": "068",
+    "topic": "Pardoning Others & Making Peace · An-Nisaa",
+    "category": "Ethics",
+    "surah": 4,
+    "start_ayah": 35,
+    "end_ayah": 35,
+    "status": "pending"
+  },
+  {
+    "id": "069",
+    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 38,
+    "end_ayah": 38,
+    "status": "pending"
+  },
+  {
+    "id": "070",
+    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "category": "Reflection",
+    "surah": 2,
+    "start_ayah": 114,
+    "end_ayah": 114,
+    "status": "pending"
+  },
+  {
+    "id": "071",
+    "topic": "Remaining Steadfast Upon Faith · Aal-i-Imraan",
+    "category": "Patience",
+    "surah": 3,
+    "start_ayah": 141,
+    "end_ayah": 142,
+    "status": "pending"
+  },
+  {
+    "id": "072",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 128,
+    "end_ayah": 128,
+    "status": "pending"
+  },
+  {
+    "id": "073",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 57,
+    "end_ayah": 57,
+    "status": "pending"
+  },
+  {
+    "id": "074",
+    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 122,
+    "end_ayah": 123,
+    "status": "pending"
+  },
+  {
+    "id": "075",
+    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 110,
+    "end_ayah": 110,
+    "status": "pending"
+  },
+  {
+    "id": "076",
+    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "category": "Justice",
+    "surah": 3,
+    "start_ayah": 70,
+    "end_ayah": 71,
+    "status": "pending"
+  },
+  {
+    "id": "077",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Baqara",
+    "category": "Family",
+    "surah": 2,
+    "start_ayah": 220,
+    "end_ayah": 220,
+    "status": "pending"
+  },
+  {
+    "id": "078",
+    "topic": "Humility & Gentle Speech · An-Nisaa",
+    "category": "Ethics",
+    "surah": 4,
+    "start_ayah": 154,
+    "end_ayah": 154,
+    "status": "pending"
+  },
+  {
+    "id": "079",
+    "topic": "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 72,
+    "end_ayah": 73,
+    "status": "pending"
+  },
+  {
+    "id": "080",
+    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "category": "Reflection",
+    "surah": 2,
+    "start_ayah": 130,
+    "end_ayah": 130,
+    "status": "pending"
+  },
+  {
+    "id": "081",
+    "topic": "Remaining Steadfast Upon Faith · Aal-i-Imraan",
+    "category": "Patience",
+    "surah": 3,
+    "start_ayah": 146,
+    "end_ayah": 146,
+    "status": "pending"
+  },
+  {
+    "id": "082",
+    "topic": "The Vast Mercy of Your Lord · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 162,
+    "end_ayah": 163,
+    "status": "pending"
+  },
+  {
+    "id": "083",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 60,
+    "end_ayah": 60,
+    "status": "pending"
+  },
+  {
+    "id": "084",
+    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 150,
+    "end_ayah": 150,
+    "status": "pending"
+  },
+  {
+    "id": "085",
+    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 125,
+    "end_ayah": 125,
+    "status": "pending"
+  },
+  {
+    "id": "086",
+    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "category": "Justice",
+    "surah": 3,
+    "start_ayah": 81,
+    "end_ayah": 81,
+    "status": "pending"
+  },
+  {
+    "id": "087",
+    "topic": "Kindness to Family, Parents & Orphans · Aal-i-Imraan",
+    "category": "Family",
+    "surah": 3,
+    "start_ayah": 10,
+    "end_ayah": 10,
+    "status": "pending"
+  },
+  {
+    "id": "088",
+    "topic": "Warning Against Arrogance & Pride · An-Nisaa",
+    "category": "Ethics",
+    "surah": 4,
+    "start_ayah": 172,
+    "end_ayah": 172,
+    "status": "pending"
+  },
+  {
+    "id": "089",
+    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 97,
+    "end_ayah": 97,
+    "status": "pending"
+  },
+  {
+    "id": "090",
+    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "category": "Reflection",
+    "surah": 2,
+    "start_ayah": 174,
+    "end_ayah": 174,
+    "status": "pending"
+  },
+  {
+    "id": "091",
+    "topic": "Patience & Perseverance in Trial · Aal-i-Imraan",
+    "category": "Patience",
+    "surah": 3,
+    "start_ayah": 186,
+    "end_ayah": 186,
+    "status": "pending"
+  },
+  {
+    "id": "092",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 173,
+    "end_ayah": 173,
+    "status": "pending"
+  },
+  {
+    "id": "093",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 126,
+    "end_ayah": 126,
+    "status": "pending"
+  },
+  {
+    "id": "094",
+    "topic": "Generosity & Spending for Good · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 195,
+    "end_ayah": 195,
+    "status": "pending"
+  },
+  {
+    "id": "095",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 127,
+    "end_ayah": 127,
+    "status": "pending"
+  },
+  {
+    "id": "096",
+    "topic": "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    "category": "Justice",
+    "surah": 3,
+    "start_ayah": 98,
+    "end_ayah": 99,
+    "status": "pending"
+  },
+  {
+    "id": "097",
+    "topic": "Kindness to Family, Parents & Orphans · Aal-i-Imraan",
+    "category": "Family",
+    "surah": 3,
+    "start_ayah": 93,
+    "end_ayah": 93,
+    "status": "pending"
+  },
+  {
+    "id": "098",
+    "topic": "Pardoning Others & Making Peace · Al-Maaida",
+    "category": "Ethics",
+    "surah": 5,
+    "start_ayah": 13,
+    "end_ayah": 13,
+    "status": "pending"
+  },
+  {
+    "id": "099",
+    "topic": "Signs of Allah in Creation · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 107,
+    "end_ayah": 107,
+    "status": "pending"
+  },
+  {
+    "id": "100",
+    "topic": "Every Soul Meets the Good It Earned · Al-Baqara",
+    "category": "Reflection",
+    "surah": 2,
+    "start_ayah": 190,
+    "end_ayah": 191,
+    "status": "pending"
+  },
+  {
+    "id": "101",
+    "topic": "Remaining Steadfast Upon Faith · An-Nisaa",
+    "category": "Patience",
+    "surah": 4,
+    "start_ayah": 67,
+    "end_ayah": 69,
+    "status": "pending"
+  },
+  {
+    "id": "102",
+    "topic": "The Vast Mercy of Your Lord · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 178,
+    "end_ayah": 178,
+    "status": "pending"
+  },
+  {
+    "id": "103",
+    "topic": "Placing Complete Trust in Allah · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 137,
+    "end_ayah": 137,
+    "status": "pending"
+  },
+  {
+    "id": "104",
+    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 198,
+    "end_ayah": 198,
+    "status": "pending"
+  },
+  {
+    "id": "105",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 129,
+    "end_ayah": 129,
+    "status": "pending"
+  },
+  {
+    "id": "106",
+    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "category": "Justice",
+    "surah": 4,
+    "start_ayah": 3,
+    "end_ayah": 3,
+    "status": "pending"
+  },
+  {
+    "id": "107",
+    "topic": "Kindness to Family, Parents & Orphans · Aal-i-Imraan",
+    "category": "Family",
+    "surah": 3,
+    "start_ayah": 115,
+    "end_ayah": 116,
+    "status": "pending"
+  },
+  {
+    "id": "108",
+    "topic": "Humility & Gentle Speech · Al-An'aam",
+    "category": "Ethics",
+    "surah": 6,
+    "start_ayah": 42,
+    "end_ayah": 42,
+    "status": "pending"
+  },
+  {
+    "id": "109",
+    "topic": "Signs of Allah in Creation · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 117,
+    "end_ayah": 118,
+    "status": "pending"
+  },
+  {
+    "id": "110",
+    "topic": "Preparing for the Eternal Home · Al-Baqara",
+    "category": "Reflection",
+    "surah": 2,
+    "start_ayah": 266,
+    "end_ayah": 266,
+    "status": "pending"
+  },
+  {
+    "id": "111",
+    "topic": "Remaining Steadfast Upon Faith · An-Nisaa",
+    "category": "Patience",
+    "surah": 4,
+    "start_ayah": 162,
+    "end_ayah": 162,
+    "status": "pending"
+  },
+  {
+    "id": "112",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 182,
+    "end_ayah": 182,
+    "status": "pending"
+  },
+  {
+    "id": "113",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 172,
+    "end_ayah": 172,
+    "status": "pending"
+  },
+  {
+    "id": "114",
+    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 211,
+    "end_ayah": 211,
+    "status": "pending"
+  },
+  {
+    "id": "115",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 138,
+    "end_ayah": 139,
+    "status": "pending"
+  },
+  {
+    "id": "116",
+    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "category": "Justice",
+    "surah": 4,
+    "start_ayah": 9,
+    "end_ayah": 9,
+    "status": "pending"
+  },
+  {
+    "id": "117",
+    "topic": "Kindness to Family, Parents & Orphans · An-Nisaa",
+    "category": "Family",
+    "surah": 4,
+    "start_ayah": 2,
+    "end_ayah": 2,
+    "status": "pending"
+  },
+  {
+    "id": "118",
+    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "category": "Ethics",
+    "surah": 7,
+    "start_ayah": 13,
+    "end_ayah": 13,
+    "status": "pending"
+  },
+  {
+    "id": "119",
+    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 120,
+    "end_ayah": 120,
+    "status": "pending"
+  },
+  {
+    "id": "120",
+    "topic": "Every Soul Meets the Good It Earned · Al-Baqara",
+    "category": "Reflection",
+    "surah": 2,
+    "start_ayah": 281,
+    "end_ayah": 281,
+    "status": "pending"
+  },
+  {
+    "id": "121",
+    "topic": "Remaining Steadfast Upon Faith · Al-Maaida",
+    "category": "Patience",
+    "surah": 5,
+    "start_ayah": 8,
+    "end_ayah": 8,
+    "status": "pending"
+  },
+  {
+    "id": "122",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 192,
+    "end_ayah": 193,
+    "status": "pending"
+  },
+  {
+    "id": "123",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 197,
+    "end_ayah": 197,
+    "status": "pending"
+  },
+  {
+    "id": "124",
+    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 243,
+    "end_ayah": 243,
+    "status": "pending"
+  },
+  {
+    "id": "125",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 200,
+    "end_ayah": 200,
+    "status": "pending"
+  },
+  {
+    "id": "126",
+    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "category": "Justice",
+    "surah": 4,
+    "start_ayah": 15,
+    "end_ayah": 15,
+    "status": "pending"
+  },
+  {
+    "id": "127",
+    "topic": "Kindness to Family, Parents & Orphans · An-Nisaa",
+    "category": "Family",
+    "surah": 4,
+    "start_ayah": 7,
+    "end_ayah": 7,
+    "status": "pending"
+  },
+  {
+    "id": "128",
+    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "category": "Ethics",
+    "surah": 7,
+    "start_ayah": 36,
+    "end_ayah": 36,
+    "status": "pending"
+  },
+  {
+    "id": "129",
+    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 142,
+    "end_ayah": 142,
+    "status": "pending"
+  },
+  {
+    "id": "130",
+    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 22,
+    "end_ayah": 23,
+    "status": "pending"
+  },
+  {
+    "id": "131",
+    "topic": "Patience & Perseverance in Trial · Al-An'aam",
+    "category": "Patience",
+    "surah": 6,
+    "start_ayah": 34,
+    "end_ayah": 34,
+    "status": "pending"
+  },
+  {
+    "id": "132",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 218,
+    "end_ayah": 218,
+    "status": "pending"
+  },
+  {
+    "id": "133",
+    "topic": "Placing Complete Trust in Allah · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 206,
+    "end_ayah": 206,
+    "status": "pending"
+  },
+  {
+    "id": "134",
+    "topic": "Recognizing the Blessings of Allah · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 247,
+    "end_ayah": 247,
+    "status": "pending"
+  },
+  {
+    "id": "135",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 201,
+    "end_ayah": 201,
+    "status": "pending"
+  },
+  {
+    "id": "136",
+    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "category": "Justice",
+    "surah": 4,
+    "start_ayah": 33,
+    "end_ayah": 33,
+    "status": "pending"
+  },
+  {
+    "id": "137",
+    "topic": "Kindness to Family, Parents & Orphans · An-Nisaa",
+    "category": "Family",
+    "surah": 4,
+    "start_ayah": 10,
+    "end_ayah": 10,
+    "status": "pending"
+  },
+  {
+    "id": "138",
+    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "category": "Ethics",
+    "surah": 7,
+    "start_ayah": 40,
+    "end_ayah": 40,
+    "status": "pending"
+  },
+  {
+    "id": "139",
+    "topic": "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 151,
+    "end_ayah": 151,
+    "status": "pending"
+  },
+  {
+    "id": "140",
+    "topic": "Every Soul Meets the Good It Earned · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 25,
+    "end_ayah": 25,
+    "status": "pending"
+  },
+  {
+    "id": "141",
+    "topic": "Patience & Perseverance in Trial · Al-A'raaf",
+    "category": "Patience",
+    "surah": 7,
+    "start_ayah": 87,
+    "end_ayah": 87,
+    "status": "pending"
+  },
+  {
+    "id": "142",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 225,
+    "end_ayah": 225,
+    "status": "pending"
+  },
+  {
+    "id": "143",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 212,
+    "end_ayah": 212,
+    "status": "pending"
+  },
+  {
+    "id": "144",
+    "topic": "Generosity & Spending for Good · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 262,
+    "end_ayah": 262,
+    "status": "pending"
+  },
+  {
+    "id": "145",
+    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 202,
+    "end_ayah": 203,
+    "status": "pending"
+  },
+  {
+    "id": "146",
+    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "category": "Justice",
+    "surah": 4,
+    "start_ayah": 41,
+    "end_ayah": 41,
+    "status": "pending"
+  },
+  {
+    "id": "147",
+    "topic": "Kindness to Family, Parents & Orphans · An-Nisaa",
+    "category": "Family",
+    "surah": 4,
+    "start_ayah": 36,
+    "end_ayah": 36,
+    "status": "pending"
+  },
+  {
+    "id": "148",
+    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "category": "Ethics",
+    "surah": 7,
+    "start_ayah": 48,
+    "end_ayah": 48,
+    "status": "pending"
+  },
+  {
+    "id": "149",
+    "topic": "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 171,
+    "end_ayah": 171,
+    "status": "pending"
+  },
+  {
+    "id": "150",
+    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 45,
+    "end_ayah": 45,
+    "status": "pending"
+  },
+  {
+    "id": "151",
+    "topic": "Patience & Perseverance in Trial · Al-A'raaf",
+    "category": "Patience",
+    "surah": 7,
+    "start_ayah": 126,
+    "end_ayah": 126,
+    "status": "pending"
+  },
+  {
+    "id": "152",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 226,
+    "end_ayah": 226,
+    "status": "pending"
+  },
+  {
+    "id": "153",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 236,
+    "end_ayah": 236,
+    "status": "pending"
+  },
+  {
+    "id": "154",
+    "topic": "Generosity & Spending for Good · Al-Baqara",
+    "category": "Gratitude",
+    "surah": 2,
+    "start_ayah": 280,
+    "end_ayah": 280,
+    "status": "pending"
+  },
+  {
+    "id": "155",
+    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 238,
+    "end_ayah": 239,
+    "status": "pending"
+  },
+  {
+    "id": "156",
+    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "category": "Justice",
+    "surah": 4,
+    "start_ayah": 58,
+    "end_ayah": 58,
+    "status": "pending"
+  },
+  {
+    "id": "157",
+    "topic": "Tranquility, Affection & Mercy in Family · An-Nisaa",
+    "category": "Family",
+    "surah": 4,
+    "start_ayah": 57,
+    "end_ayah": 57,
+    "status": "pending"
+  },
+  {
+    "id": "158",
+    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "category": "Ethics",
+    "surah": 7,
+    "start_ayah": 75,
+    "end_ayah": 75,
+    "status": "pending"
+  },
+  {
+    "id": "159",
+    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 257,
+    "end_ayah": 257,
+    "status": "pending"
+  },
+  {
+    "id": "160",
+    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 55,
+    "end_ayah": 55,
+    "status": "pending"
+  },
+  {
+    "id": "161",
+    "topic": "Patience & Perseverance in Trial · Al-A'raaf",
+    "category": "Patience",
+    "surah": 7,
+    "start_ayah": 128,
+    "end_ayah": 128,
+    "status": "pending"
+  },
+  {
+    "id": "162",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 268,
+    "end_ayah": 268,
+    "status": "pending"
+  },
+  {
+    "id": "163",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 241,
+    "end_ayah": 242,
+    "status": "pending"
+  },
+  {
+    "id": "164",
+    "topic": "Generosity & Spending for Good · Aal-i-Imraan",
+    "category": "Gratitude",
+    "surah": 3,
+    "start_ayah": 92,
+    "end_ayah": 92,
+    "status": "pending"
+  },
+  {
+    "id": "165",
+    "topic": "Devotion, Prayer & Remembrance · Al-Baqara",
+    "category": "Prayer",
+    "surah": 2,
+    "start_ayah": 276,
+    "end_ayah": 277,
+    "status": "pending"
+  },
+  {
+    "id": "166",
+    "topic": "Upholding Justice & Fair Witness · An-Nisaa",
+    "category": "Justice",
+    "surah": 4,
+    "start_ayah": 158,
+    "end_ayah": 159,
+    "status": "pending"
+  },
+  {
+    "id": "167",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "category": "Family",
+    "surah": 5,
+    "start_ayah": 17,
+    "end_ayah": 17,
+    "status": "pending"
+  },
+  {
+    "id": "168",
+    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "category": "Ethics",
+    "surah": 7,
+    "start_ayah": 76,
+    "end_ayah": 77,
+    "status": "pending"
+  },
+  {
+    "id": "169",
+    "topic": "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 269,
+    "end_ayah": 269,
+    "status": "pending"
+  },
+  {
+    "id": "170",
+    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 56,
+    "end_ayah": 56,
+    "status": "pending"
+  },
+  {
+    "id": "171",
+    "topic": "Remaining Steadfast Upon Faith · Al-A'raaf",
+    "category": "Patience",
+    "surah": 7,
+    "start_ayah": 183,
+    "end_ayah": 184,
+    "status": "pending"
+  },
+  {
+    "id": "172",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 278,
+    "end_ayah": 279,
+    "status": "pending"
+  },
+  {
+    "id": "173",
+    "topic": "Allah's Provision from Unexpected Sources · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 254,
+    "end_ayah": 254,
+    "status": "pending"
+  },
+  {
+    "id": "174",
+    "topic": "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    "category": "Gratitude",
+    "surah": 3,
+    "start_ayah": 103,
+    "end_ayah": 103,
+    "status": "pending"
+  },
+  {
+    "id": "175",
+    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "category": "Prayer",
+    "surah": 3,
+    "start_ayah": 9,
+    "end_ayah": 9,
+    "status": "pending"
+  },
+  {
+    "id": "176",
+    "topic": "Upholding Justice & Fair Witness · Al-Maaida",
+    "category": "Justice",
+    "surah": 5,
+    "start_ayah": 42,
+    "end_ayah": 42,
+    "status": "pending"
+  },
+  {
+    "id": "177",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "category": "Family",
+    "surah": 5,
+    "start_ayah": 18,
+    "end_ayah": 18,
+    "status": "pending"
+  },
+  {
+    "id": "178",
+    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "category": "Ethics",
+    "surah": 7,
+    "start_ayah": 88,
+    "end_ayah": 88,
+    "status": "pending"
+  },
+  {
+    "id": "179",
+    "topic": "Walking in the Light of Guidance · Al-Baqara",
+    "category": "Wisdom",
+    "surah": 2,
+    "start_ayah": 272,
+    "end_ayah": 272,
+    "status": "pending"
+  },
+  {
+    "id": "180",
+    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 76,
+    "end_ayah": 77,
+    "status": "pending"
+  },
+  {
+    "id": "181",
+    "topic": "Remaining Steadfast Upon Faith · Al-Anfaal",
+    "category": "Patience",
+    "surah": 8,
+    "start_ayah": 11,
+    "end_ayah": 11,
+    "status": "pending"
+  },
+  {
+    "id": "182",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 284,
+    "end_ayah": 284,
+    "status": "pending"
+  },
+  {
+    "id": "183",
+    "topic": "Placing Complete Trust in Allah · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 265,
+    "end_ayah": 265,
+    "status": "pending"
+  },
+  {
+    "id": "184",
+    "topic": "Gratitude for Allah's Countless Favors · Aal-i-Imraan",
+    "category": "Gratitude",
+    "surah": 3,
+    "start_ayah": 144,
+    "end_ayah": 144,
+    "status": "pending"
+  },
+  {
+    "id": "185",
+    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "category": "Prayer",
+    "surah": 3,
+    "start_ayah": 38,
+    "end_ayah": 38,
+    "status": "pending"
+  },
+  {
+    "id": "186",
+    "topic": "Upholding Justice & Fair Witness · Al-Maaida",
+    "category": "Justice",
+    "surah": 5,
+    "start_ayah": 111,
+    "end_ayah": 111,
+    "status": "pending"
+  },
+  {
+    "id": "187",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "category": "Family",
+    "surah": 5,
+    "start_ayah": 32,
+    "end_ayah": 32,
+    "status": "pending"
+  },
+  {
+    "id": "188",
+    "topic": "Humility & Gentle Speech · Al-A'raaf",
+    "category": "Ethics",
+    "surah": 7,
+    "start_ayah": 94,
+    "end_ayah": 94,
+    "status": "pending"
+  },
+  {
+    "id": "189",
+    "topic": "Walking in the Light of Guidance · Aal-i-Imraan",
+    "category": "Wisdom",
+    "surah": 3,
+    "start_ayah": 4,
+    "end_ayah": 4,
+    "status": "pending"
+  },
+  {
+    "id": "190",
+    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 85,
+    "end_ayah": 85,
+    "status": "pending"
+  },
+  {
+    "id": "191",
+    "topic": "Remaining Steadfast Upon Faith · Al-Anfaal",
+    "category": "Patience",
+    "surah": 8,
+    "start_ayah": 45,
+    "end_ayah": 45,
+    "status": "pending"
+  },
+  {
+    "id": "192",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    "category": "Mercy",
+    "surah": 2,
+    "start_ayah": 285,
+    "end_ayah": 285,
+    "status": "pending"
+  },
+  {
+    "id": "193",
+    "topic": "Placing Complete Trust in Allah · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 273,
+    "end_ayah": 273,
+    "status": "pending"
+  },
+  {
+    "id": "194",
+    "topic": "Gratitude for Allah's Countless Favors · Aal-i-Imraan",
+    "category": "Gratitude",
+    "surah": 3,
+    "start_ayah": 145,
+    "end_ayah": 145,
+    "status": "pending"
+  },
+  {
+    "id": "195",
+    "topic": "Devotion, Prayer & Remembrance · Aal-i-Imraan",
+    "category": "Prayer",
+    "surah": 3,
+    "start_ayah": 43,
+    "end_ayah": 44,
+    "status": "pending"
+  },
+  {
+    "id": "196",
+    "topic": "Upholding Justice & Fair Witness · Al-Maaida",
+    "category": "Justice",
+    "surah": 5,
+    "start_ayah": 117,
+    "end_ayah": 117,
+    "status": "pending"
+  },
+  {
+    "id": "197",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "category": "Family",
+    "surah": 5,
+    "start_ayah": 70,
+    "end_ayah": 70,
+    "status": "pending"
+  },
+  {
+    "id": "198",
+    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "category": "Ethics",
+    "surah": 7,
+    "start_ayah": 132,
+    "end_ayah": 133,
+    "status": "pending"
+  },
+  {
+    "id": "199",
+    "topic": "Walking in the Light of Guidance · Aal-i-Imraan",
+    "category": "Wisdom",
+    "surah": 3,
+    "start_ayah": 51,
+    "end_ayah": 52,
+    "status": "pending"
+  },
+  {
+    "id": "200",
+    "topic": "Every Soul Meets the Good It Earned · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 87,
+    "end_ayah": 88,
+    "status": "pending"
+  },
+  {
+    "id": "201",
+    "topic": "Remaining Steadfast Upon Faith · Al-Anfaal",
+    "category": "Patience",
+    "surah": 8,
+    "start_ayah": 64,
+    "end_ayah": 65,
+    "status": "pending"
+  },
+  {
+    "id": "202",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 31,
+    "end_ayah": 31,
+    "status": "pending"
+  },
+  {
+    "id": "203",
+    "topic": "Placing Complete Trust in Allah · Al-Baqara",
+    "category": "Hope",
+    "surah": 2,
+    "start_ayah": 283,
+    "end_ayah": 283,
+    "status": "pending"
+  },
+  {
+    "id": "204",
+    "topic": "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    "category": "Gratitude",
+    "surah": 3,
+    "start_ayah": 163,
+    "end_ayah": 164,
+    "status": "pending"
+  },
+  {
+    "id": "205",
+    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "category": "Prayer",
+    "surah": 3,
+    "start_ayah": 53,
+    "end_ayah": 54,
+    "status": "pending"
+  },
+  {
+    "id": "206",
+    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "category": "Justice",
+    "surah": 6,
+    "start_ayah": 19,
+    "end_ayah": 19,
+    "status": "pending"
+  },
+  {
+    "id": "207",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "category": "Family",
+    "surah": 5,
+    "start_ayah": 72,
+    "end_ayah": 72,
+    "status": "pending"
+  },
+  {
+    "id": "208",
+    "topic": "Warning Against Arrogance & Pride · Al-A'raaf",
+    "category": "Ethics",
+    "surah": 7,
+    "start_ayah": 146,
+    "end_ayah": 146,
+    "status": "pending"
+  },
+  {
+    "id": "209",
+    "topic": "Reflecting Upon Quranic Wisdom · Aal-i-Imraan",
+    "category": "Wisdom",
+    "surah": 3,
+    "start_ayah": 65,
+    "end_ayah": 65,
+    "status": "pending"
+  },
+  {
+    "id": "210",
+    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 148,
+    "end_ayah": 149,
+    "status": "pending"
+  },
+  {
+    "id": "211",
+    "topic": "Remaining Steadfast Upon Faith · Al-Anfaal",
+    "category": "Patience",
+    "surah": 8,
+    "start_ayah": 66,
+    "end_ayah": 66,
+    "status": "pending"
+  },
+  {
+    "id": "212",
+    "topic": "The Vast Mercy of Your Lord · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 36,
+    "end_ayah": 36,
+    "status": "pending"
+  },
+  {
+    "id": "213",
+    "topic": "Allah's Provision from Unexpected Sources · Aal-i-Imraan",
+    "category": "Hope",
+    "surah": 3,
+    "start_ayah": 27,
+    "end_ayah": 27,
+    "status": "pending"
+  },
+  {
+    "id": "214",
+    "topic": "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    "category": "Gratitude",
+    "surah": 3,
+    "start_ayah": 170,
+    "end_ayah": 170,
+    "status": "pending"
+  },
+  {
+    "id": "215",
+    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "category": "Prayer",
+    "surah": 3,
+    "start_ayah": 60,
+    "end_ayah": 61,
+    "status": "pending"
+  },
+  {
+    "id": "216",
+    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "category": "Justice",
+    "surah": 6,
+    "start_ayah": 115,
+    "end_ayah": 115,
+    "status": "pending"
+  },
+  {
+    "id": "217",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Maaida",
+    "category": "Family",
+    "surah": 5,
+    "start_ayah": 78,
+    "end_ayah": 78,
+    "status": "pending"
+  },
+  {
+    "id": "218",
+    "topic": "Humility & Gentle Speech · At-Tawba",
+    "category": "Ethics",
+    "surah": 9,
+    "start_ayah": 29,
+    "end_ayah": 29,
+    "status": "pending"
+  },
+  {
+    "id": "219",
+    "topic": "Walking in the Light of Guidance · Aal-i-Imraan",
+    "category": "Wisdom",
+    "surah": 3,
+    "start_ayah": 95,
+    "end_ayah": 96,
+    "status": "pending"
+  },
+  {
+    "id": "220",
+    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 161,
+    "end_ayah": 161,
+    "status": "pending"
+  },
+  {
+    "id": "221",
+    "topic": "Patience & Perseverance in Trial · At-Tawba",
+    "category": "Patience",
+    "surah": 9,
+    "start_ayah": 114,
+    "end_ayah": 114,
+    "status": "pending"
+  },
+  {
+    "id": "222",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 90,
+    "end_ayah": 90,
+    "status": "pending"
+  },
+  {
+    "id": "223",
+    "topic": "Allah's Provision from Unexpected Sources · Aal-i-Imraan",
+    "category": "Hope",
+    "surah": 3,
+    "start_ayah": 37,
+    "end_ayah": 37,
+    "status": "pending"
+  },
+  {
+    "id": "224",
+    "topic": "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    "category": "Gratitude",
+    "surah": 3,
+    "start_ayah": 180,
+    "end_ayah": 180,
+    "status": "pending"
+  },
+  {
+    "id": "225",
+    "topic": "Devotion, Prayer & Remembrance · Aal-i-Imraan",
+    "category": "Prayer",
+    "surah": 3,
+    "start_ayah": 113,
+    "end_ayah": 113,
+    "status": "pending"
+  },
+  {
+    "id": "226",
+    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "category": "Justice",
+    "surah": 6,
+    "start_ayah": 129,
+    "end_ayah": 130,
+    "status": "pending"
+  },
+  {
+    "id": "227",
+    "topic": "Tranquility, Affection & Mercy in Family · Al-Maaida",
+    "category": "Family",
+    "surah": 5,
+    "start_ayah": 82,
+    "end_ayah": 82,
+    "status": "pending"
+  },
+  {
+    "id": "228",
+    "topic": "Pardoning Others & Making Peace · At-Tawba",
+    "category": "Ethics",
+    "surah": 9,
+    "start_ayah": 43,
+    "end_ayah": 43,
+    "status": "pending"
+  },
+  {
+    "id": "229",
+    "topic": "Walking in the Light of Guidance · Aal-i-Imraan",
+    "category": "Wisdom",
+    "surah": 3,
+    "start_ayah": 101,
+    "end_ayah": 101,
+    "status": "pending"
+  },
+  {
+    "id": "230",
+    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 175,
+    "end_ayah": 176,
+    "status": "pending"
+  },
+  {
+    "id": "231",
+    "topic": "Remaining Steadfast Upon Faith · Yunus",
+    "category": "Patience",
+    "surah": 10,
+    "start_ayah": 1,
+    "end_ayah": 2,
+    "status": "pending"
+  },
+  {
+    "id": "232",
+    "topic": "The Vast Mercy of Your Lord · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 107,
+    "end_ayah": 108,
+    "status": "pending"
+  },
+  {
+    "id": "233",
+    "topic": "Placing Complete Trust in Allah · Aal-i-Imraan",
+    "category": "Hope",
+    "surah": 3,
+    "start_ayah": 73,
+    "end_ayah": 73,
+    "status": "pending"
+  },
+  {
+    "id": "234",
+    "topic": "Recognizing the Blessings of Allah · An-Nisaa",
+    "category": "Gratitude",
+    "surah": 4,
+    "start_ayah": 32,
+    "end_ayah": 32,
+    "status": "pending"
+  },
+  {
+    "id": "235",
+    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "category": "Prayer",
+    "surah": 3,
+    "start_ayah": 191,
+    "end_ayah": 191,
+    "status": "pending"
+  },
+  {
+    "id": "236",
+    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "category": "Justice",
+    "surah": 6,
+    "start_ayah": 144,
+    "end_ayah": 144,
+    "status": "pending"
+  },
+  {
+    "id": "237",
+    "topic": "Kindness to Family, Parents & Orphans · Al-An'aam",
+    "category": "Family",
+    "surah": 6,
+    "start_ayah": 92,
+    "end_ayah": 92,
+    "status": "pending"
+  },
+  {
+    "id": "238",
+    "topic": "Pardoning Others & Making Peace · At-Tawba",
+    "category": "Ethics",
+    "surah": 9,
+    "start_ayah": 66,
+    "end_ayah": 66,
+    "status": "pending"
+  },
+  {
+    "id": "239",
+    "topic": "Reflecting Upon Quranic Wisdom · Aal-i-Imraan",
+    "category": "Wisdom",
+    "surah": 3,
+    "start_ayah": 118,
+    "end_ayah": 118,
+    "status": "pending"
+  },
+  {
+    "id": "240",
+    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 185,
+    "end_ayah": 185,
+    "status": "pending"
+  },
+  {
+    "id": "241",
+    "topic": "Patience & Perseverance in Trial · Yunus",
+    "category": "Patience",
+    "surah": 10,
+    "start_ayah": 109,
+    "end_ayah": 109,
+    "status": "pending"
+  },
+  {
+    "id": "242",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 127,
+    "end_ayah": 128,
+    "status": "pending"
+  },
+  {
+    "id": "243",
+    "topic": "Placing Complete Trust in Allah · Aal-i-Imraan",
+    "category": "Hope",
+    "surah": 3,
+    "start_ayah": 122,
+    "end_ayah": 123,
+    "status": "pending"
+  },
+  {
+    "id": "244",
+    "topic": "Recognizing the Blessings of Allah · An-Nisaa",
+    "category": "Gratitude",
+    "surah": 4,
+    "start_ayah": 73,
+    "end_ayah": 73,
+    "status": "pending"
+  },
+  {
+    "id": "245",
+    "topic": "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    "category": "Prayer",
+    "surah": 3,
+    "start_ayah": 194,
+    "end_ayah": 194,
+    "status": "pending"
+  },
+  {
+    "id": "246",
+    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "category": "Justice",
+    "surah": 6,
+    "start_ayah": 149,
+    "end_ayah": 150,
+    "status": "pending"
+  },
+  {
+    "id": "247",
+    "topic": "Kindness to Family, Parents & Orphans · Al-An'aam",
+    "category": "Family",
+    "surah": 6,
+    "start_ayah": 137,
+    "end_ayah": 137,
+    "status": "pending"
+  },
+  {
+    "id": "248",
+    "topic": "Humility & Gentle Speech · Hud",
+    "category": "Ethics",
+    "surah": 11,
+    "start_ayah": 23,
+    "end_ayah": 23,
+    "status": "pending"
+  },
+  {
+    "id": "249",
+    "topic": "Signs of Allah in Creation · Aal-i-Imraan",
+    "category": "Wisdom",
+    "surah": 3,
+    "start_ayah": 189,
+    "end_ayah": 190,
+    "status": "pending"
+  },
+  {
+    "id": "250",
+    "topic": "Preparing for the Eternal Home · Aal-i-Imraan",
+    "category": "Reflection",
+    "surah": 3,
+    "start_ayah": 197,
+    "end_ayah": 198,
+    "status": "pending"
+  },
+  {
+    "id": "251",
+    "topic": "Patience & Perseverance in Trial · Hud",
+    "category": "Patience",
+    "surah": 11,
+    "start_ayah": 49,
+    "end_ayah": 49,
+    "status": "pending"
+  },
+  {
+    "id": "252",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 129,
+    "end_ayah": 129,
+    "status": "pending"
+  },
+  {
+    "id": "253",
+    "topic": "Placing Complete Trust in Allah · Aal-i-Imraan",
+    "category": "Hope",
+    "surah": 3,
+    "start_ayah": 124,
+    "end_ayah": 124,
+    "status": "pending"
+  },
+  {
+    "id": "254",
+    "topic": "Recognizing the Blessings of Allah · An-Nisaa",
+    "category": "Gratitude",
+    "surah": 4,
+    "start_ayah": 94,
+    "end_ayah": 94,
+    "status": "pending"
+  },
+  {
+    "id": "255",
+    "topic": "Calling Upon Your Lord in Sincerity · An-Nisaa",
+    "category": "Prayer",
+    "surah": 4,
+    "start_ayah": 75,
+    "end_ayah": 75,
+    "status": "pending"
+  },
+  {
+    "id": "256",
+    "topic": "Upholding Justice & Fair Witness · Al-An'aam",
+    "category": "Justice",
+    "surah": 6,
+    "start_ayah": 152,
+    "end_ayah": 152,
+    "status": "pending"
+  },
+  {
+    "id": "257",
+    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "category": "Family",
+    "surah": 7,
+    "start_ayah": 26,
+    "end_ayah": 26,
+    "status": "pending"
+  },
+  {
+    "id": "258",
+    "topic": "Humility & Gentle Speech · Ibrahim",
+    "category": "Ethics",
+    "surah": 14,
+    "start_ayah": 24,
+    "end_ayah": 24,
+    "status": "pending"
+  },
+  {
+    "id": "259",
+    "topic": "Reflecting Upon Quranic Wisdom · An-Nisaa",
+    "category": "Wisdom",
+    "surah": 4,
+    "start_ayah": 46,
+    "end_ayah": 46,
+    "status": "pending"
+  },
+  {
+    "id": "260",
+    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "category": "Reflection",
+    "surah": 4,
+    "start_ayah": 13,
+    "end_ayah": 13,
+    "status": "pending"
+  },
+  {
+    "id": "261",
+    "topic": "Patience & Perseverance in Trial · Hud",
+    "category": "Patience",
+    "surah": 11,
+    "start_ayah": 106,
+    "end_ayah": 107,
+    "status": "pending"
+  },
+  {
+    "id": "262",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 135,
+    "end_ayah": 135,
+    "status": "pending"
+  },
+  {
+    "id": "263",
+    "topic": "Comfort, Courage & Freedom from Grief · Aal-i-Imraan",
+    "category": "Hope",
+    "surah": 3,
+    "start_ayah": 138,
+    "end_ayah": 139,
+    "status": "pending"
+  },
+  {
+    "id": "264",
+    "topic": "Generosity & Spending for Good · An-Nisaa",
+    "category": "Gratitude",
+    "surah": 4,
+    "start_ayah": 114,
+    "end_ayah": 114,
+    "status": "pending"
+  },
+  {
+    "id": "265",
+    "topic": "Devotion, Prayer & Remembrance · An-Nisaa",
+    "category": "Prayer",
+    "surah": 4,
+    "start_ayah": 103,
+    "end_ayah": 103,
+    "status": "pending"
+  },
+  {
+    "id": "266",
+    "topic": "Honesty in Trusts, Weights & Dealings · Al-A'raaf",
+    "category": "Justice",
+    "surah": 7,
+    "start_ayah": 85,
+    "end_ayah": 85,
+    "status": "pending"
+  },
+  {
+    "id": "267",
+    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "category": "Family",
+    "surah": 7,
+    "start_ayah": 27,
+    "end_ayah": 27,
+    "status": "pending"
+  },
+  {
+    "id": "268",
+    "topic": "Warning Against Arrogance & Pride · An-Nahl",
+    "category": "Ethics",
+    "surah": 16,
+    "start_ayah": 22,
+    "end_ayah": 23,
+    "status": "pending"
+  },
+  {
+    "id": "269",
+    "topic": "Reflecting Upon Quranic Wisdom · An-Nisaa",
+    "category": "Wisdom",
+    "surah": 4,
+    "start_ayah": 78,
+    "end_ayah": 78,
+    "status": "pending"
+  },
+  {
+    "id": "270",
+    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "category": "Reflection",
+    "surah": 4,
+    "start_ayah": 74,
+    "end_ayah": 74,
+    "status": "pending"
+  },
+  {
+    "id": "271",
+    "topic": "Patience & Perseverance in Trial · Hud",
+    "category": "Patience",
+    "surah": 11,
+    "start_ayah": 108,
+    "end_ayah": 108,
+    "status": "pending"
+  },
+  {
+    "id": "272",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 136,
+    "end_ayah": 136,
+    "status": "pending"
+  },
+  {
+    "id": "273",
+    "topic": "Placing Complete Trust in Allah · Aal-i-Imraan",
+    "category": "Hope",
+    "surah": 3,
+    "start_ayah": 160,
+    "end_ayah": 160,
+    "status": "pending"
+  },
+  {
+    "id": "274",
+    "topic": "Gratitude for Allah's Countless Favors · An-Nisaa",
+    "category": "Gratitude",
+    "surah": 4,
+    "start_ayah": 147,
+    "end_ayah": 148,
+    "status": "pending"
+  },
+  {
+    "id": "275",
+    "topic": "Calling Upon Your Lord in Sincerity · An-Nisaa",
+    "category": "Prayer",
+    "surah": 4,
+    "start_ayah": 117,
+    "end_ayah": 118,
+    "status": "pending"
+  },
+  {
+    "id": "276",
+    "topic": "Upholding Justice & Fair Witness · Al-A'raaf",
+    "category": "Justice",
+    "surah": 7,
+    "start_ayah": 181,
+    "end_ayah": 182,
+    "status": "pending"
+  },
+  {
+    "id": "277",
+    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "category": "Family",
+    "surah": 7,
+    "start_ayah": 31,
+    "end_ayah": 31,
+    "status": "pending"
+  },
+  {
+    "id": "278",
+    "topic": "Humility & Gentle Speech · Taa-Haa",
+    "category": "Ethics",
+    "surah": 20,
+    "start_ayah": 43,
+    "end_ayah": 44,
+    "status": "pending"
+  },
+  {
+    "id": "279",
+    "topic": "Walking in the Light of Guidance · An-Nisaa",
+    "category": "Wisdom",
+    "surah": 4,
+    "start_ayah": 88,
+    "end_ayah": 88,
+    "status": "pending"
+  },
+  {
+    "id": "280",
+    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "category": "Reflection",
+    "surah": 4,
+    "start_ayah": 87,
+    "end_ayah": 87,
+    "status": "pending"
+  },
+  {
+    "id": "281",
+    "topic": "Patience & Perseverance in Trial · Hud",
+    "category": "Patience",
+    "surah": 11,
+    "start_ayah": 115,
+    "end_ayah": 116,
+    "status": "pending"
+  },
+  {
+    "id": "282",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 147,
+    "end_ayah": 147,
+    "status": "pending"
+  },
+  {
+    "id": "283",
+    "topic": "Placing Complete Trust in Allah · Aal-i-Imraan",
+    "category": "Hope",
+    "surah": 3,
+    "start_ayah": 173,
+    "end_ayah": 173,
+    "status": "pending"
+  },
+  {
+    "id": "284",
+    "topic": "Recognizing the Blessings of Allah · An-Nisaa",
+    "category": "Gratitude",
+    "surah": 4,
+    "start_ayah": 173,
+    "end_ayah": 173,
+    "status": "pending"
+  },
+  {
+    "id": "285",
+    "topic": "Devotion, Prayer & Remembrance · Al-Maaida",
+    "category": "Prayer",
+    "surah": 5,
+    "start_ayah": 12,
+    "end_ayah": 12,
+    "status": "pending"
+  },
+  {
+    "id": "286",
+    "topic": "Honesty in Trusts, Weights & Dealings · Al-Anfaal",
+    "category": "Justice",
+    "surah": 8,
+    "start_ayah": 27,
+    "end_ayah": 28,
+    "status": "pending"
+  },
+  {
+    "id": "287",
+    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "category": "Family",
+    "surah": 7,
+    "start_ayah": 35,
+    "end_ayah": 35,
+    "status": "pending"
+  },
+  {
+    "id": "288",
+    "topic": "Humility & Gentle Speech · Taa-Haa",
+    "category": "Ethics",
+    "surah": 20,
+    "start_ayah": 111,
+    "end_ayah": 112,
+    "status": "pending"
+  },
+  {
+    "id": "289",
+    "topic": "Walking in the Light of Guidance · An-Nisaa",
+    "category": "Wisdom",
+    "surah": 4,
+    "start_ayah": 115,
+    "end_ayah": 115,
+    "status": "pending"
+  },
+  {
+    "id": "290",
+    "topic": "Every Soul Meets the Good It Earned · An-Nisaa",
+    "category": "Reflection",
+    "surah": 4,
+    "start_ayah": 93,
+    "end_ayah": 93,
+    "status": "pending"
+  },
+  {
+    "id": "291",
+    "topic": "Remaining Steadfast Upon Faith · Hud",
+    "category": "Patience",
+    "surah": 11,
+    "start_ayah": 120,
+    "end_ayah": 120,
+    "status": "pending"
+  },
+  {
+    "id": "292",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 155,
+    "end_ayah": 155,
+    "status": "pending"
+  },
+  {
+    "id": "293",
+    "topic": "Allah's Provision from Unexpected Sources · An-Nisaa",
+    "category": "Hope",
+    "surah": 4,
+    "start_ayah": 5,
+    "end_ayah": 5,
+    "status": "pending"
+  },
+  {
+    "id": "294",
+    "topic": "Recognizing the Blessings of Allah · Al-Maaida",
+    "category": "Gratitude",
+    "surah": 5,
+    "start_ayah": 7,
+    "end_ayah": 7,
+    "status": "pending"
+  },
+  {
+    "id": "295",
+    "topic": "Devotion, Prayer & Remembrance · Al-Maaida",
+    "category": "Prayer",
+    "surah": 5,
+    "start_ayah": 55,
+    "end_ayah": 55,
+    "status": "pending"
+  },
+  {
+    "id": "296",
+    "topic": "Upholding Justice & Fair Witness · Yunus",
+    "category": "Justice",
+    "surah": 10,
+    "start_ayah": 4,
+    "end_ayah": 4,
+    "status": "pending"
+  },
+  {
+    "id": "297",
+    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "category": "Family",
+    "surah": 7,
+    "start_ayah": 104,
+    "end_ayah": 105,
+    "status": "pending"
+  },
+  {
+    "id": "298",
+    "topic": "Humility & Gentle Speech · Al-Hajj",
+    "category": "Ethics",
+    "surah": 22,
+    "start_ayah": 54,
+    "end_ayah": 54,
+    "status": "pending"
+  },
+  {
+    "id": "299",
+    "topic": "Walking in the Light of Guidance · Al-Maaida",
+    "category": "Wisdom",
+    "surah": 5,
+    "start_ayah": 15,
+    "end_ayah": 15,
+    "status": "pending"
+  },
+  {
+    "id": "300",
+    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "category": "Reflection",
+    "surah": 4,
+    "start_ayah": 109,
+    "end_ayah": 109,
+    "status": "pending"
+  },
+  {
+    "id": "301",
+    "topic": "Patience & Perseverance in Trial · Yusuf",
+    "category": "Patience",
+    "surah": 12,
+    "start_ayah": 18,
+    "end_ayah": 18,
+    "status": "pending"
+  },
+  {
+    "id": "302",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 157,
+    "end_ayah": 157,
+    "status": "pending"
+  },
+  {
+    "id": "303",
+    "topic": "Allah's Provision from Unexpected Sources · An-Nisaa",
+    "category": "Hope",
+    "surah": 4,
+    "start_ayah": 8,
+    "end_ayah": 8,
+    "status": "pending"
+  },
+  {
+    "id": "304",
+    "topic": "Recognizing the Blessings of Allah · Al-Maaida",
+    "category": "Gratitude",
+    "surah": 5,
+    "start_ayah": 20,
+    "end_ayah": 20,
+    "status": "pending"
+  },
+  {
+    "id": "305",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-Maaida",
+    "category": "Prayer",
+    "surah": 5,
+    "start_ayah": 84,
+    "end_ayah": 84,
+    "status": "pending"
+  },
+  {
+    "id": "306",
+    "topic": "Upholding Justice & Fair Witness · Yunus",
+    "category": "Justice",
+    "surah": 10,
+    "start_ayah": 61,
+    "end_ayah": 61,
+    "status": "pending"
+  },
+  {
+    "id": "307",
+    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "category": "Family",
+    "surah": 7,
+    "start_ayah": 137,
+    "end_ayah": 137,
+    "status": "pending"
+  },
+  {
+    "id": "308",
+    "topic": "Warning Against Arrogance & Pride · Al-Muminoon",
+    "category": "Ethics",
+    "surah": 23,
+    "start_ayah": 46,
+    "end_ayah": 47,
+    "status": "pending"
+  },
+  {
+    "id": "309",
+    "topic": "Walking in the Light of Guidance · Al-Maaida",
+    "category": "Wisdom",
+    "surah": 5,
+    "start_ayah": 16,
+    "end_ayah": 16,
+    "status": "pending"
+  },
+  {
+    "id": "310",
+    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "category": "Reflection",
+    "surah": 4,
+    "start_ayah": 121,
+    "end_ayah": 122,
+    "status": "pending"
+  },
+  {
+    "id": "311",
+    "topic": "Patience & Perseverance in Trial · Yusuf",
+    "category": "Patience",
+    "surah": 12,
+    "start_ayah": 82,
+    "end_ayah": 83,
+    "status": "pending"
+  },
+  {
+    "id": "312",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 158,
+    "end_ayah": 159,
+    "status": "pending"
+  },
+  {
+    "id": "313",
+    "topic": "Allah's Provision from Unexpected Sources · An-Nisaa",
+    "category": "Hope",
+    "surah": 4,
+    "start_ayah": 39,
+    "end_ayah": 39,
+    "status": "pending"
+  },
+  {
+    "id": "314",
+    "topic": "Generosity & Spending for Good · Al-Maaida",
+    "category": "Gratitude",
+    "surah": 5,
+    "start_ayah": 45,
+    "end_ayah": 45,
+    "status": "pending"
+  },
+  {
+    "id": "315",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "category": "Prayer",
+    "surah": 6,
+    "start_ayah": 27,
+    "end_ayah": 27,
+    "status": "pending"
+  },
+  {
+    "id": "316",
+    "topic": "Upholding Justice & Fair Witness · Hud",
+    "category": "Justice",
+    "surah": 11,
+    "start_ayah": 18,
+    "end_ayah": 18,
+    "status": "pending"
+  },
+  {
+    "id": "317",
+    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "category": "Family",
+    "surah": 7,
+    "start_ayah": 138,
+    "end_ayah": 138,
+    "status": "pending"
+  },
+  {
+    "id": "318",
+    "topic": "Humility & Gentle Speech · Ash-Shu'araa",
+    "category": "Ethics",
+    "surah": 26,
+    "start_ayah": 2,
+    "end_ayah": 4,
+    "status": "pending"
+  },
+  {
+    "id": "319",
+    "topic": "Walking in the Light of Guidance · Al-Maaida",
+    "category": "Wisdom",
+    "surah": 5,
+    "start_ayah": 46,
+    "end_ayah": 46,
+    "status": "pending"
+  },
+  {
+    "id": "320",
+    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "category": "Reflection",
+    "surah": 4,
+    "start_ayah": 134,
+    "end_ayah": 134,
+    "status": "pending"
+  },
+  {
+    "id": "321",
+    "topic": "Patience & Perseverance in Trial · Ibrahim",
+    "category": "Patience",
+    "surah": 14,
+    "start_ayah": 5,
+    "end_ayah": 5,
+    "status": "pending"
+  },
+  {
+    "id": "322",
+    "topic": "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    "category": "Mercy",
+    "surah": 3,
+    "start_ayah": 192,
+    "end_ayah": 193,
+    "status": "pending"
+  },
+  {
+    "id": "323",
+    "topic": "Placing Complete Trust in Allah · An-Nisaa",
+    "category": "Hope",
+    "surah": 4,
+    "start_ayah": 50,
+    "end_ayah": 51,
+    "status": "pending"
+  },
+  {
+    "id": "324",
+    "topic": "Recognizing the Blessings of Allah · Al-Maaida",
+    "category": "Gratitude",
+    "surah": 5,
+    "start_ayah": 54,
+    "end_ayah": 54,
+    "status": "pending"
+  },
+  {
+    "id": "325",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "category": "Prayer",
+    "surah": 6,
+    "start_ayah": 29,
+    "end_ayah": 30,
+    "status": "pending"
+  },
+  {
+    "id": "326",
+    "topic": "Honesty in Trusts, Weights & Dealings · Hud",
+    "category": "Justice",
+    "surah": 11,
+    "start_ayah": 83,
+    "end_ayah": 84,
+    "status": "pending"
+  },
+  {
+    "id": "327",
+    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "category": "Family",
+    "surah": 7,
+    "start_ayah": 141,
+    "end_ayah": 141,
+    "status": "pending"
+  },
+  {
+    "id": "328",
+    "topic": "Humility & Gentle Speech · An-Naml",
+    "category": "Ethics",
+    "surah": 27,
+    "start_ayah": 87,
+    "end_ayah": 87,
+    "status": "pending"
+  },
+  {
+    "id": "329",
+    "topic": "Reflecting Upon Quranic Wisdom · Al-Maaida",
+    "category": "Wisdom",
+    "surah": 5,
+    "start_ayah": 58,
+    "end_ayah": 58,
+    "status": "pending"
+  },
+  {
+    "id": "330",
+    "topic": "Preparing for the Eternal Home · An-Nisaa",
+    "category": "Reflection",
+    "surah": 4,
+    "start_ayah": 141,
+    "end_ayah": 141,
+    "status": "pending"
+  },
+  {
+    "id": "331",
+    "topic": "Patience & Perseverance in Trial · Ibrahim",
+    "category": "Patience",
+    "surah": 14,
+    "start_ayah": 12,
+    "end_ayah": 12,
+    "status": "pending"
+  },
+  {
+    "id": "332",
+    "topic": "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    "category": "Mercy",
+    "surah": 4,
+    "start_ayah": 16,
+    "end_ayah": 16,
+    "status": "pending"
+  },
+  {
+    "id": "333",
+    "topic": "Placing Complete Trust in Allah · An-Nisaa",
+    "category": "Hope",
+    "surah": 4,
+    "start_ayah": 55,
+    "end_ayah": 56,
+    "status": "pending"
+  },
+  {
+    "id": "334",
+    "topic": "Gratitude for Allah's Countless Favors · Al-An'aam",
+    "category": "Gratitude",
+    "surah": 6,
+    "start_ayah": 53,
+    "end_ayah": 53,
+    "status": "pending"
+  },
+  {
+    "id": "335",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "category": "Prayer",
+    "surah": 6,
+    "start_ayah": 40,
+    "end_ayah": 40,
+    "status": "pending"
+  },
+  {
+    "id": "336",
+    "topic": "Upholding Justice & Fair Witness · Hud",
+    "category": "Justice",
+    "surah": 11,
+    "start_ayah": 85,
+    "end_ayah": 85,
+    "status": "pending"
+  },
+  {
+    "id": "337",
+    "topic": "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    "category": "Family",
+    "surah": 7,
+    "start_ayah": 172,
+    "end_ayah": 172,
+    "status": "pending"
+  },
+  {
+    "id": "338",
+    "topic": "Warning Against Arrogance & Pride · Al-Qasas",
+    "category": "Ethics",
+    "surah": 28,
+    "start_ayah": 39,
+    "end_ayah": 39,
+    "status": "pending"
+  },
+  {
+    "id": "339",
+    "topic": "Reflecting Upon Quranic Wisdom · Al-Maaida",
+    "category": "Wisdom",
+    "surah": 5,
+    "start_ayah": 102,
+    "end_ayah": 103,
+    "status": "pending"
+  },
+  {
+    "id": "340",
+    "topic": "Preparing for the Eternal Home · Al-Maaida",
+    "category": "Reflection",
+    "surah": 5,
+    "start_ayah": 14,
+    "end_ayah": 14,
+    "status": "pending"
+  },
+  {
+    "id": "341",
+    "topic": "Patience & Perseverance in Trial · Ibrahim",
+    "category": "Patience",
+    "surah": 14,
+    "start_ayah": 20,
+    "end_ayah": 21,
+    "status": "pending"
+  },
+  {
+    "id": "342",
+    "topic": "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    "category": "Mercy",
+    "surah": 4,
+    "start_ayah": 17,
+    "end_ayah": 17,
+    "status": "pending"
+  },
+  {
+    "id": "343",
+    "topic": "Placing Complete Trust in Allah · An-Nisaa",
+    "category": "Hope",
+    "surah": 4,
+    "start_ayah": 70,
+    "end_ayah": 71,
+    "status": "pending"
+  },
+  {
+    "id": "344",
+    "topic": "Gratitude for Allah's Countless Favors · Al-An'aam",
+    "category": "Gratitude",
+    "surah": 6,
+    "start_ayah": 63,
+    "end_ayah": 63,
+    "status": "pending"
+  },
+  {
+    "id": "345",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "category": "Prayer",
+    "surah": 6,
+    "start_ayah": 41,
+    "end_ayah": 41,
+    "status": "pending"
+  },
+  {
+    "id": "346",
+    "topic": "Upholding Justice & Fair Witness · Yusuf",
+    "category": "Justice",
+    "surah": 12,
+    "start_ayah": 26,
+    "end_ayah": 26,
+    "status": "pending"
+  },
+  {
+    "id": "347",
+    "topic": "Kindness to Family, Parents & Orphans · Al-Anfaal",
+    "category": "Family",
+    "surah": 8,
+    "start_ayah": 41,
+    "end_ayah": 41,
+    "status": "pending"
+  },
+  {
+    "id": "348",
+    "topic": "Warning Against Arrogance & Pride · Al-Ankaboot",
+    "category": "Ethics",
+    "surah": 29,
+    "start_ayah": 39,
+    "end_ayah": 39,
+    "status": "pending"
+  },
+  {
+    "id": "349",
+    "topic": "Signs of Allah in Creation · Al-Maaida",
+    "category": "Wisdom",
+    "surah": 5,
+    "start_ayah": 120,
+    "end_ayah": 120,
+    "status": "pending"
+  },
+  {
+    "id": "350",
+    "topic": "Every Soul Meets the Good It Earned · Al-Maaida",
+    "category": "Reflection",
+    "surah": 5,
+    "start_ayah": 29,
+    "end_ayah": 29,
+    "status": "pending"
+  },
+  {
+    "id": "351",
+    "topic": "Remaining Steadfast Upon Faith · Ibrahim",
+    "category": "Patience",
+    "surah": 14,
+    "start_ayah": 26,
+    "end_ayah": 27,
+    "status": "pending"
+  },
+  {
+    "id": "352",
+    "topic": "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    "category": "Mercy",
+    "surah": 4,
+    "start_ayah": 18,
+    "end_ayah": 18,
+    "status": "pending"
+  },
+  {
+    "id": "353",
+    "topic": "Placing Complete Trust in Allah · An-Nisaa",
+    "category": "Hope",
+    "surah": 4,
+    "start_ayah": 79,
+    "end_ayah": 79,
+    "status": "pending"
+  },
+  {
+    "id": "354",
+    "topic": "Gratitude for Allah's Countless Favors · Al-A'raaf",
+    "category": "Gratitude",
+    "surah": 7,
+    "start_ayah": 10,
+    "end_ayah": 11,
+    "status": "pending"
+  },
+  {
+    "id": "355",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "category": "Prayer",
+    "surah": 6,
+    "start_ayah": 52,
+    "end_ayah": 52,
+    "status": "pending"
+  },
+  {
+    "id": "356",
+    "topic": "Honesty in Trusts, Weights & Dealings · Yusuf",
+    "category": "Justice",
+    "surah": 12,
+    "start_ayah": 59,
+    "end_ayah": 59,
+    "status": "pending"
+  },
+  {
+    "id": "357",
+    "topic": "Kindness to Family, Parents & Orphans · At-Tawba",
+    "category": "Family",
+    "surah": 9,
+    "start_ayah": 24,
+    "end_ayah": 24,
+    "status": "pending"
+  },
+  {
+    "id": "358",
+    "topic": "Warning Against Arrogance & Pride · Luqman",
+    "category": "Ethics",
+    "surah": 31,
+    "start_ayah": 18,
+    "end_ayah": 18,
+    "status": "pending"
+  },
+  {
+    "id": "359",
+    "topic": "Signs of Allah in Creation · Al-An'aam",
+    "category": "Wisdom",
+    "surah": 6,
+    "start_ayah": 1,
+    "end_ayah": 1,
+    "status": "pending"
+  },
+  {
+    "id": "360",
+    "topic": "Every Soul Meets the Good It Earned · Al-Maaida",
+    "category": "Reflection",
+    "surah": 5,
+    "start_ayah": 37,
+    "end_ayah": 38,
+    "status": "pending"
+  },
+  {
+    "id": "361",
+    "topic": "Remaining Steadfast Upon Faith · An-Nahl",
+    "category": "Patience",
+    "surah": 16,
+    "start_ayah": 94,
+    "end_ayah": 94,
+    "status": "pending"
+  },
+  {
+    "id": "362",
+    "topic": "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    "category": "Mercy",
+    "surah": 4,
+    "start_ayah": 26,
+    "end_ayah": 26,
+    "status": "pending"
+  },
+  {
+    "id": "363",
+    "topic": "Placing Complete Trust in Allah · An-Nisaa",
+    "category": "Hope",
+    "surah": 4,
+    "start_ayah": 81,
+    "end_ayah": 81,
+    "status": "pending"
+  },
+  {
+    "id": "364",
+    "topic": "Recognizing the Blessings of Allah · Al-A'raaf",
+    "category": "Gratitude",
+    "surah": 7,
+    "start_ayah": 39,
+    "end_ayah": 39,
+    "status": "pending"
+  },
+  {
+    "id": "365",
+    "topic": "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    "category": "Prayer",
+    "surah": 6,
+    "start_ayah": 55,
+    "end_ayah": 56,
+    "status": "pending"
+  }
+]

@@ -1,0 +1,4835 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Ayah Studio · Topic-to-Short Engine</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @font-face {
+      font-family: 'AmiriQuranWeb';
+      src: url('./AmiriQuran-Regular.ttf') format('truetype'), url('https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/amiriquran/AmiriQuran-Regular.ttf') format('truetype');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      color-scheme: dark;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #13233a 0%, #09121f 55%, #060c15 100%);
+      color: #f1f5f9;
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .arabic-preview {
+      font-family: 'AmiriQuranWeb', 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+      direction: rtl;
+      line-height: 2.05;
+    }
+    .glass-panel {
+      background: rgba(15, 28, 46, 0.82);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      backdrop-filter: blur(12px);
+    }
+    .phone-frame {
+      box-shadow: 0 22px 55px -12px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(148, 163, 184, 0.22);
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: rgba(9, 18, 31, 0.5); }
+    ::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.4); border-radius: 999px; }
+  </style>
+</head>
+<body class="pb-24 lg:pb-10">
+
+  <!-- Top App Bar -->
+  <header class="sticky top-0 z-30 border-b border-slate-800/80 bg-[#09121f]/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-300 text-lg shrink-0 select-none">
+          ۞
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <h1 class="text-base sm:text-lg font-semibold tracking-tight text-white truncate">Ayah Studio</h1>
+            <span id="envBadge" class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/25">English · $0 Pipeline</span>
+          </div>
+          <p class="text-xs text-slate-400 truncate hidden sm:block">Topic-by-topic Quran Shorts Studio &amp; Daily Queue for Divine Guidance</p>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation Pills -->
+      <nav class="hidden md:flex items-center gap-1.5 bg-slate-900/90 p-1 rounded-xl border border-slate-800" aria-label="Primary sections">
+        <button type="button" data-nav="queue" class="nav-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition flex items-center gap-1.5">
+          <i data-lucide="list-checks" class="w-3.5 h-3.5"></i>
+          <span>Topic Queue</span>
+          <span id="queueReadyCountDesktop" class="ml-0.5 px-1.5 py-0.2 rounded-full text-[10px] bg-sky-500/20 text-sky-300">365</span>
+        </button>
+        <button type="button" data-nav="studio" class="nav-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition flex items-center gap-1.5">
+          <i data-lucide="clapperboard" class="w-3.5 h-3.5"></i>
+          <span>9:16 Studio</span>
+        </button>
+        <button type="button" data-nav="sync" class="nav-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition flex items-center gap-1.5">
+          <i data-lucide="smartphone" class="w-3.5 h-3.5"></i>
+          <span>Cloud &amp; Android</span>
+        </button>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button type="button" id="btnOpenAddTopic" class="px-3 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-xs transition flex items-center gap-1.5">
+          <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+          <span>Add Topic</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace Container -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 pt-5">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- Left / Center Dynamic Column (Cols 1-7 on Desktop) -->
+      <div class="lg:col-span-7 space-y-5">
+
+        <!-- VIEW 1: TOPIC QUEUE -->
+        <section id="view-queue" class="space-y-4">
+          <div class="glass-panel rounded-2xl p-4 sm:p-5">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+              <div>
+                <h2 class="text-base font-semibold text-white">Automated Topic Curriculum</h2>
+                <p class="text-xs text-slate-400 mt-0.5">Tap any topic passage to load verified Arabic &amp; Saheeh International text into the 9:16 previewer.</p>
+              </div>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 border border-slate-700/70">
+                  Posted: <strong id="statPosted" class="text-emerald-400">0</strong>/<span id="statTotal">365</span>
+                </span>
+                <button type="button" id="btnLoadNextUnposted" class="px-2.5 py-1 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-400/30 transition">
+                  Next Unposted
+                </button>
+                <button type="button" id="btnExportQueueJson" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700 transition">
+                  Export JSON
+                </button>
+              </div>
+            </div>
+
+            <!-- Search & Category Filter Bar -->
+            <div class="space-y-3">
+              <div class="relative">
+                <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                <input id="topicSearchInput" type="text" placeholder="Search topics, Surah names, or verse numbers..." class="w-full bg-slate-950/70 border border-slate-800 focus:border-sky-400/60 focus:outline-none rounded-xl pl-10 pr-4 py-2.5 text-sm text-white placeholder-slate-500" />
+              </div>
+              <div id="categoryPills" class="flex items-center gap-1.5 overflow-x-auto pb-1"></div>
+            </div>
+          </div>
+
+          <!-- Topic Cards List -->
+          <div id="topicCardsContainer" class="space-y-2.5"></div>
+          <div id="loadMoreWrap" class="hidden pt-2 text-center">
+            <button type="button" id="btnLoadMoreTopics" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium border border-slate-700 transition">
+              Show More Topics
+            </button>
+          </div>
+        </section>
+
+        <!-- VIEW 2: STUDIO CONTROLS -->
+        <section id="view-studio" class="hidden space-y-4">
+          <!-- Custom Passage Loader -->
+          <div class="glass-panel rounded-2xl p-4 sm:p-5 space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h2 class="text-base font-semibold text-white">Passage &amp; Scripture Controls</h2>
+                <p class="text-xs text-slate-400">Fetch verbatim verses from Al Quran Cloud with automatic verse-1 Bismillah alignment.</p>
+              </div>
+              <span id="activeTopicBadge" class="text-[11px] px-2.5 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-400/25 font-medium">Topic #001</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+              <div class="sm:col-span-2">
+                <label for="selectSurah" class="block text-xs font-medium text-slate-300 mb-1">Surah (1–114)</label>
+                <select id="selectSurah" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none"></select>
+              </div>
+              <div>
+                <label for="inputStartAyah" class="block text-xs font-medium text-slate-300 mb-1">From Ayah</label>
+                <input id="inputStartAyah" type="number" min="1" max="286" value="1" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none" />
+              </div>
+              <div>
+                <label for="selectVerseCount" class="block text-xs font-medium text-slate-300 mb-1">Verses</label>
+                <select id="selectVerseCount" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none">
+                  <option value="1">1 verse</option>
+                  <option value="2">2 verses</option>
+                  <option value="3" selected>3 verses</option>
+                  <option value="4">4 verses</option>
+                  <option value="5">5 verses</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+              <label class="inline-flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+                <input id="toggleStripBismillah" type="checkbox" checked class="rounded border-slate-700 bg-slate-900 text-sky-500 focus:ring-0" />
+                <span>Auto-strip prepended Bismillah on verse 1 (fixes 1:1 audio match)</span>
+              </label>
+              <button type="button" id="btnFetchCustomPassage" class="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-xs transition flex items-center gap-1.5">
+                <i data-lucide="download-cloud" class="w-3.5 h-3.5"></i>
+                <span>Load Selected Verses</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Visual & Audio Configuration -->
+          <div class="glass-panel rounded-2xl p-4 sm:p-5 space-y-4">
+            <h3 class="text-sm font-semibold text-white">Content-ID-Safe Audio &amp; Atmosphere</h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="selectReciter" class="block text-xs font-medium text-slate-300 mb-1">Institutional Reciter (Unclaimed Sets)</label>
+                <select id="selectReciter" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none">
+                  <option value="Hudhaify_128kbps" selected>Sheikh Ali Al-Hudhaify (King Fahd Complex)</option>
+                  <option value="Muhammad_Ayyoub_128kbps">Sheikh Muhammad Ayyoub (Madinah)</option>
+                  <option value="Ayman_Sowaid_64kbps">Dr. Ayman Sowaid (Educational Tajweed)</option>
+                </select>
+              </div>
+              <div>
+                <label for="selectTheme" class="block text-xs font-medium text-slate-300 mb-1">Geometric Card Atmosphere</label>
+                <select id="selectTheme" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none">
+                  <option value="navy" selected>Midnight Navy (Original Ayah Studio)</option>
+                  <option value="emerald">Emerald Masjid</option>
+                  <option value="slate">Royal Slate</option>
+                  <option value="obsidian">Deep Obsidian</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label for="selectTransEdition" class="block text-xs font-medium text-slate-300 mb-1">Translation Track</label>
+                <select id="selectTransEdition" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none">
+                  <option value="en.sahih" selected>English · Saheeh International</option>
+                  <option value="en.asad">English · Muhammad Asad</option>
+                  <option value="ur.jalandhry">Urdu · Fateh Muhammad Jalandhry</option>
+                </select>
+              </div>
+              <div>
+                <label for="selectFontScale" class="block text-xs font-medium text-slate-300 mb-1">Typography Scale</label>
+                <select id="selectFontScale" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none">
+                  <option value="0.9">Compact (Longer Ayahs)</option>
+                  <option value="1.0" selected>Balanced (Default)</option>
+                  <option value="1.12">Large Display</option>
+                </select>
+              </div>
+              <div>
+                <label for="inputChannelName" class="block text-xs font-medium text-slate-300 mb-1">Channel Signature (Optional)</label>
+                <input id="inputChannelName" type="text" value="Divine Guidance" placeholder="e.g. Divine Guidance" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none" />
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-5 pt-1">
+              <label class="inline-flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+                <input id="toggleSpokenEnglish" type="checkbox" checked class="rounded border-slate-700 bg-slate-900 text-sky-500 focus:ring-0" />
+                <span>Speak English translation after each Arabic ayah (Neural TTS)</span>
+              </label>
+              <label class="inline-flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+                <input id="toggleSafeZones" type="checkbox" class="rounded border-slate-700 bg-slate-900 text-sky-500 focus:ring-0" />
+                <span>Show YouTube Shorts UI safe-area guides</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Active Verse Text Review Editor -->
+          <div class="glass-panel rounded-2xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-white">Review Active Slide Text (<span id="editorSlideLabel">1 / 3</span>)</h3>
+              <button type="button" id="btnRestoreVerseText" class="text-xs text-sky-300 hover:text-sky-200 transition">Restore API Source</button>
+            </div>
+            <div>
+              <label for="textareaArabic" class="block text-xs text-slate-400 mb-1">Arabic Verse</label>
+              <textarea id="textareaArabic" rows="2" dir="rtl" class="arabic-preview w-full bg-slate-950/80 border border-slate-800 rounded-xl px-3.5 py-2 text-lg text-white focus:border-sky-400 focus:outline-none"></textarea>
+            </div>
+            <div>
+              <label for="textareaEnglish" class="block text-xs text-slate-400 mb-1">English Translation (Saheeh International)</label>
+              <textarea id="textareaEnglish" rows="2" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-3.5 py-2 text-sm text-slate-200 focus:border-sky-400 focus:outline-none"></textarea>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 3: CLOUD & ANDROID SYNC -->
+        <section id="view-sync" class="hidden space-y-4">
+          <div class="glass-panel rounded-2xl p-4 sm:p-5 space-y-4">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h2 class="text-base font-semibold text-white">GitHub Daily MP4 Feed &amp; Android App Sync</h2>
+                <p class="text-xs text-slate-400 mt-0.5">Connect your free GitHub repository so rendered daily FFmpeg MP4 Shorts stream straight to this Android app or browser.</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-400/25">$0.00 / mo</span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <input id="inputGithubRepo" type="text" placeholder="owner/repo (e.g. usman/ayah-studio-en)" class="flex-1 bg-slate-950/80 border border-slate-800 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-sky-400 focus:outline-none" />
+              <button type="button" id="btnSyncGithubFeed" class="px-4 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-xs transition flex items-center justify-center gap-1.5 shrink-0">
+                <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+                <span>Sync Cloud MP4s</span>
+              </button>
+            </div>
+
+            <div id="cloudFeedResults" class="rounded-xl bg-slate-950/60 border border-slate-800/90 p-3.5 text-xs text-slate-300">
+              Enter your GitHub repository slug above after pushing the automated workflow to fetch daily pre-rendered H.264 MP4 releases directly onto your phone.
+            </div>
+          </div>
+
+          <!-- Free Quota & Pre-Flight Checklist -->
+          <div class="glass-panel rounded-2xl p-4 sm:p-5 space-y-4">
+            <h3 class="text-sm font-semibold text-white">$0 Pipeline Resource Meter &amp; Launch Checklist</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="rounded-xl bg-slate-950/60 border border-slate-800 p-3">
+                <div class="text-[11px] text-slate-400">GitHub Actions Compute</div>
+                <div class="text-lg font-semibold text-white mt-0.5">~15 min <span class="text-xs font-normal text-slate-400">/ 2,000 free</span></div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full mt-2 overflow-hidden">
+                  <div class="h-full bg-emerald-400 rounded-full" style="width: 2%"></div>
+                </div>
+              </div>
+              <div class="rounded-xl bg-slate-950/60 border border-slate-800 p-3">
+                <div class="text-[11px] text-slate-400">Translation Voiceover</div>
+                <div class="text-lg font-semibold text-white mt-0.5">edge-tts <span class="text-xs font-normal text-emerald-400">$0 API</span></div>
+                <div class="text-[11px] text-slate-400 mt-1.5">Unique neural English audio</div>
+              </div>
+              <div class="rounded-xl bg-slate-950/60 border border-slate-800 p-3">
+                <div class="text-[11px] text-slate-400">Android Package</div>
+                <div class="text-lg font-semibold text-white mt-0.5">APK + AAB <span class="text-xs font-normal text-sky-300">API 34</span></div>
+                <div class="text-[11px] text-slate-400 mt-1.5">Direct install &amp; Play Store ready</div>
+              </div>
+            </div>
+
+            <div id="checklistContainer" class="space-y-2 pt-1"></div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right Sticky Column: Live 9:16 Shorts Phone Preview (Cols 8-12 on Desktop) -->
+      <aside class="lg:col-span-5 lg:sticky lg:top-20">
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-sky-300">Live 9:16 Shorts Preview</span>
+              <h3 id="previewTopicTitle" class="text-sm font-medium text-slate-200 truncate max-w-[240px]">Victory, Gratitude &amp; Repentance</h3>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button type="button" id="btnPrevSlide" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition" aria-label="Previous verse">
+                <i data-lucide="chevron-left" class="w-4 h-4"></i>
+              </button>
+              <span id="slideCounterBadge" class="text-xs font-mono px-2 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-200">1 / 3</span>
+              <button type="button" id="btnNextSlide" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition" aria-label="Next verse">
+                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Scaled 1080x1920 Canvas Frame -->
+          <div class="mx-auto w-full max-w-[300px] sm:max-w-[320px]">
+            <div class="phone-frame relative rounded-[26px] overflow-hidden bg-[#08101b] aspect-[9/16]">
+              <canvas id="shortCanvas" width="1080" height="1920" class="w-full h-full block"></canvas>
+              <!-- Playback Progress Bar -->
+              <div class="absolute bottom-0 inset-x-0 h-1 bg-slate-800/80">
+                <div id="playbackProgressBar" class="h-full bg-sky-400 transition-all duration-300" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Audio & Export Action Bar -->
+          <div class="space-y-2.5">
+            <div class="grid grid-cols-2 gap-2.5">
+              <button type="button" id="btnPlayPassage" class="px-3.5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-xs transition flex items-center justify-center gap-1.5">
+                <i data-lucide="play" class="w-4 h-4"></i>
+                <span id="playBtnLabel">Preview Passage</span>
+              </button>
+              <button type="button" id="btnCopyCaptionMain" class="px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-medium text-xs border border-slate-700 transition flex items-center justify-center gap-1.5">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>Copy YT Caption</span>
+              </button>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5">
+              <button type="button" id="btnSavePng" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 text-xs border border-slate-800 transition flex items-center justify-center gap-1.5">
+                <i data-lucide="image-down" class="w-3.5 h-3.5 text-sky-300"></i>
+                <span>Save 1080p PNG</span>
+              </button>
+              <button type="button" id="btnRecordVideo" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 text-xs border border-slate-800 transition flex items-center justify-center gap-1.5">
+                <i data-lucide="video" class="w-3.5 h-3.5 text-emerald-400"></i>
+                <span id="recordBtnLabel">Export Short Clip</span>
+              </button>
+            </div>
+            <p id="playbackStatusLine" class="text-[11px] text-center text-slate-400">Ready · Reciter: Sheikh Ali Al-Hudhaify (King Fahd Complex)</p>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Mobile Bottom Navigation Bar (Android App & Narrow Screens) -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-[#09121f]/95 backdrop-blur-md border-t border-slate-800 px-3 py-2 flex items-center justify-around" aria-label="Mobile navigation">
+    <button type="button" data-nav="queue" class="nav-btn flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[11px] font-medium">
+      <i data-lucide="list-checks" class="w-4 h-4"></i>
+      <span>Topics</span>
+    </button>
+    <button type="button" data-nav="studio" class="nav-btn flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[11px] font-medium">
+      <i data-lucide="clapperboard" class="w-4 h-4"></i>
+      <span>9:16 Studio</span>
+    </button>
+    <button type="button" data-nav="sync" class="nav-btn flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[11px] font-medium">
+      <i data-lucide="smartphone" class="w-4 h-4"></i>
+      <span>Android Sync</span>
+    </button>
+  </nav>
+
+  <!-- Modal: Add Custom Topic Passage -->
+  <div id="modalAddTopic" class="hidden fixed inset-0 z-40 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-panel rounded-2xl w-full max-w-md p-5 space-y-4 border border-slate-700">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-semibold text-white">Add Topic Passage to Queue</h3>
+        <button type="button" id="btnCloseAddModal" class="p-1 rounded-lg text-slate-400 hover:text-white">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="space-y-3">
+        <div>
+          <label for="newTopicTitle" class="block text-xs text-slate-300 mb-1">Topic Title</label>
+          <input id="newTopicTitle" type="text" placeholder="e.g. Kindness & Humility in Speech" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="newTopicCategory" class="block text-xs text-slate-300 mb-1">Category</label>
+            <select id="newTopicCategory" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none">
+              <option value="Patience">Patience</option>
+              <option value="Hope">Hope</option>
+              <option value="Gratitude">Gratitude</option>
+              <option value="Mercy">Mercy</option>
+              <option value="Wisdom">Wisdom</option>
+              <option value="Ethics">Ethics</option>
+              <option value="Prayer">Prayer</option>
+              <option value="Family">Family</option>
+              <option value="Justice">Justice</option>
+              <option value="Reflection">Reflection</option>
+            </select>
+          </div>
+          <div>
+            <label for="newTopicSurah" class="block text-xs text-slate-300 mb-1">Surah</label>
+            <select id="newTopicSurah" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none"></select>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="newTopicStart" class="block text-xs text-slate-300 mb-1">Start Ayah</label>
+            <input id="newTopicStart" type="number" min="1" value="1" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none" />
+          </div>
+          <div>
+            <label for="newTopicEnd" class="block text-xs text-slate-300 mb-1">End Ayah (max +4)</label>
+            <input id="newTopicEnd" type="number" min="1" value="3" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none" />
+          </div>
+        </div>
+      </div>
+      <div class="flex items-center justify-end gap-2 pt-2">
+        <button type="button" id="btnCancelAddModal" class="px-3.5 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-medium">Cancel</button>
+        <button type="button" id="btnSaveNewTopic" class="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-semibold">Add &amp; Preview</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBox" class="pointer-events-none opacity-0 transition-opacity duration-200 fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-slate-900/95 border border-sky-400/40 text-xs font-medium text-white shadow-xl">
+    Ready
+  </div>
+
+  <script>
+    // Complete 114 Surah metadata [number, englishName, verseCount]
+    const SURAHS = [
+      [1,"Al-Fatihah",7],[2,"Al-Baqarah",286],[3,"Ali 'Imran",200],[4,"An-Nisa",176],[5,"Al-Ma'idah",120],[6,"Al-An'am",165],
+      [7,"Al-A'raf",206],[8,"Al-Anfal",75],[9,"At-Tawbah",129],[10,"Yunus",109],[11,"Hud",123],[12,"Yusuf",111],
+      [13,"Ar-Ra'd",43],[14,"Ibrahim",52],[15,"Al-Hijr",99],[16,"An-Nahl",128],[17,"Al-Isra",111],[18,"Al-Kahf",110],
+      [19,"Maryam",98],[20,"Taha",135],[21,"Al-Anbya",112],[22,"Al-Hajj",78],[23,"Al-Mu'minun",118],[24,"An-Nur",64],
+      [25,"Al-Furqan",77],[26,"Ash-Shu'ara",227],[27,"An-Naml",93],[28,"Al-Qasas",88],[29,"Al-'Ankabut",69],[30,"Ar-Rum",60],
+      [31,"Luqman",34],[32,"As-Sajdah",30],[33,"Al-Ahzab",73],[34,"Saba",54],[35,"Fatir",45],[36,"Ya-Sin",83],
+      [37,"As-Saffat",182],[38,"Sad",88],[39,"Az-Zumar",75],[40,"Ghafir",85],[41,"Fussilat",54],[42,"Ash-Shuraa",53],
+      [43,"Az-Zukhruf",89],[44,"Ad-Dukhan",59],[45,"Al-Jathiyah",37],[46,"Al-Ahqaf",35],[47,"Muhammad",38],[48,"Al-Fath",29],
+      [49,"Al-Hujurat",18],[50,"Qaf",45],[51,"Adh-Dhariyat",60],[52,"At-Tur",49],[53,"An-Najm",62],[54,"Al-Qamar",55],
+      [55,"Ar-Rahman",78],[56,"Al-Waqi'ah",96],[57,"Al-Hadid",29],[58,"Al-Mujadila",22],[59,"Al-Hashr",24],[60,"Al-Mumtahanah",13],
+      [61,"As-Saf",14],[62,"Al-Jumu'ah",11],[63,"Al-Munafiqun",11],[64,"At-Taghabun",18],[65,"At-Talaq",12],[66,"At-Tahrim",12],
+      [67,"Al-Mulk",30],[68,"Al-Qalam",52],[69,"Al-Haqqah",52],[70,"Al-Ma'arij",44],[71,"Nuh",28],[72,"Al-Jinn",28],
+      [73,"Al-Muzzammil",20],[74,"Al-Muddaththir",56],[75,"Al-Qiyamah",40],[76,"Al-Insan",31],[77,"Al-Mursalat",50],[78,"An-Naba",40],
+      [79,"An-Nazi'at",46],[80,"'Abasa",42],[81,"At-Takwir",29],[82,"Al-Infitar",19],[83,"Al-Mutaffifin",36],[84,"Al-Inshiqaq",25],
+      [85,"Al-Buruj",22],[86,"At-Tariq",17],[87,"Al-A'la",19],[88,"Al-Ghashiyah",26],[89,"Al-Fajr",30],[90,"Al-Balad",20],
+      [91,"Ash-Shams",15],[92,"Al-Layl",21],[93,"Ad-Duhaa",11],[94,"Ash-Sharh",8],[95,"At-Tin",8],[96,"Al-'Alaq",19],
+      [97,"Al-Qadr",5],[98,"Al-Bayyinah",8],[99,"Az-Zalzalah",8],[100,"Al-'Adiyat",11],[101,"Al-Qari'ah",11],[102,"At-Takathur",8],
+      [103,"Al-'Asr",3],[104,"Al-Humazah",9],[105,"Al-Fil",5],[106,"Quraysh",4],[107,"Al-Ma'un",7],[108,"Al-Kawthar",3],
+      [109,"Al-Kafirun",6],[110,"An-Nasr",3],[111,"Al-Masad",5],[112,"Al-Ikhlas",4],[113,"Al-Falaq",5],[114,"An-Nas",6]
+    ];
+
+    // API-verified pre-cached passages from api.alquran.cloud (quran-simple-enhanced + en.sahih)
+    const PRELOADED_VERSES = {
+      "110:1-3": [
+        { ayah: 1, ar: "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ", en: "When the victory of Allah has come and the conquest," },
+        { ayah: 2, ar: "وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا", en: "And you see the people entering into the religion of Allah in multitudes," },
+        { ayah: 3, ar: "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ ۚ إِنَّهُ كَانَ تَوَّابًا", en: "Then exalt Him with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance." }
+      ],
+      "94:5-8": [
+        { ayah: 5, ar: "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا", en: "For indeed, with hardship will be ease." },
+        { ayah: 6, ar: "إِنَّ مَعَ الْعُسْرِ يُسْرًا", en: "Indeed, with hardship will be ease." },
+        { ayah: 7, ar: "فَإِذَا فَرَغْتَ فَانصَبْ", en: "So when you have finished your duties, then stand up for worship." },
+        { ayah: 8, ar: "وَإِلَىٰ رَبِّكَ فَارْغَب", en: "And to your Lord direct your longing." }
+      ],
+      "2:153-153": [
+        { ayah: 153, ar: "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ", en: "O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient." }
+      ],
+      "2:155-157": [
+        { ayah: 155, ar: "وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ", en: "And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient," },
+        { ayah: 156, ar: "الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ", en: "Who, when disaster strikes them, say, \"Indeed we belong to Allah, and indeed to Him we will return.\"" },
+        { ayah: 157, ar: "أُولَٰئِكَ عَلَيْهِمْ صَلَوَاتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ ۖ وَأُولَٰئِكَ هُمُ الْمُهْتَدُونَ", en: "Those are the ones upon whom are blessings from their Lord and mercy. And it is those who are the rightly guided." }
+      ],
+      "103:1-3": [
+        { ayah: 1, ar: "وَالْعَصْرِ", en: "By time," },
+        { ayah: 2, ar: "إِنَّ الْإِنسَانَ لَفِي خُسْرٍ", en: "Indeed, mankind is in loss," },
+        { ayah: 3, ar: "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ", en: "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience." }
+      ],
+      "39:53-53": [
+        { ayah: 53, ar: "۞ قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ", en: "Say, \"O My servants who have transgressed against themselves by sinning, do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.\"" }
+      ]
+    };
+
+    const INITIAL_TOPICS = [
+  {
+    id: "001",
+    topic: "Victory, Gratitude & Repentance",
+    category: "Gratitude",
+    surah: 110,
+    start: 1,
+    end: 3,
+    status: "ready"
+  },
+  {
+    id: "002",
+    topic: "Ease After Every Hardship",
+    category: "Hope",
+    surah: 94,
+    start: 5,
+    end: 8,
+    status: "ready"
+  },
+  {
+    id: "003",
+    topic: "Strength Through Patience & Prayer",
+    category: "Patience",
+    surah: 2,
+    start: 153,
+    end: 153,
+    status: "ready"
+  },
+  {
+    id: "004",
+    topic: "Good Tidings for the Patient",
+    category: "Patience",
+    surah: 2,
+    start: 155,
+    end: 157,
+    status: "ready"
+  },
+  {
+    id: "005",
+    topic: "The Value of Time, Faith & Truth",
+    category: "Wisdom",
+    surah: 103,
+    start: 1,
+    end: 3,
+    status: "ready"
+  },
+  {
+    id: "006",
+    topic: "Never Despair of Allah's Mercy",
+    category: "Mercy",
+    surah: 39,
+    start: 53,
+    end: 53,
+    status: "ready"
+  },
+  {
+    id: "007",
+    topic: "Allah Does Not Burden a Soul Beyond Capacity",
+    category: "Hope",
+    surah: 2,
+    start: 286,
+    end: 286,
+    status: "queued"
+  },
+  {
+    id: "008",
+    topic: "Allah Is Near & Answers the Caller",
+    category: "Prayer",
+    surah: 2,
+    start: 186,
+    end: 186,
+    status: "queued"
+  },
+  {
+    id: "009",
+    topic: "Peace of Heart in Remembrance of Allah",
+    category: "Prayer",
+    surah: 13,
+    start: 28,
+    end: 29,
+    status: "queued"
+  },
+  {
+    id: "010",
+    topic: "Gratitude Multiplies Blessings",
+    category: "Gratitude",
+    surah: 14,
+    start: 7,
+    end: 7,
+    status: "queued"
+  },
+  {
+    id: "011",
+    topic: "Trust in Allah Opens Every Way Out",
+    category: "Hope",
+    surah: 65,
+    start: 2,
+    end: 3,
+    status: "queued"
+  },
+  {
+    id: "012",
+    topic: "Your Lord Has Not Forsaken You",
+    category: "Hope",
+    surah: 93,
+    start: 1,
+    end: 5,
+    status: "queued"
+  },
+  {
+    id: "013",
+    topic: "Mercy & Humility Toward Parents",
+    category: "Family",
+    surah: 17,
+    start: 23,
+    end: 24,
+    status: "queued"
+  },
+  {
+    id: "014",
+    topic: "Repelling Evil with What Is Better",
+    category: "Ethics",
+    surah: 41,
+    start: 34,
+    end: 35,
+    status: "queued"
+  },
+  {
+    id: "015",
+    topic: "Walking Humbly & Speaking Peace",
+    category: "Ethics",
+    surah: 25,
+    start: 63,
+    end: 63,
+    status: "queued"
+  },
+  {
+    id: "016",
+    topic: "Forgiveness & Overlooking Faults",
+    category: "Mercy",
+    surah: 24,
+    start: 22,
+    end: 22,
+    status: "queued"
+  },
+  {
+    id: "017",
+    topic: "Standing Firm for Justice",
+    category: "Justice",
+    surah: 4,
+    start: 135,
+    end: 135,
+    status: "queued"
+  },
+  {
+    id: "018",
+    topic: "Avoiding Suspicion & Backbiting",
+    category: "Ethics",
+    surah: 49,
+    start: 12,
+    end: 12,
+    status: "queued"
+  },
+  {
+    id: "019",
+    topic: "Humanity Created to Know One Another",
+    category: "Wisdom",
+    surah: 49,
+    start: 13,
+    end: 13,
+    status: "queued"
+  },
+  {
+    id: "020",
+    topic: "Sincere Repentance & Good Deeds",
+    category: "Mercy",
+    surah: 25,
+    start: 70,
+    end: 71,
+    status: "queued"
+  },
+  {
+    id: "021",
+    topic: "Light Upon Light — Divine Guidance",
+    category: "Wisdom",
+    surah: 24,
+    start: 35,
+    end: 35,
+    status: "queued"
+  },
+  {
+    id: "022",
+    topic: "Pure Monotheism — Surah Al-Ikhlas",
+    category: "Wisdom",
+    surah: 112,
+    start: 1,
+    end: 4,
+    status: "queued"
+  },
+  {
+    id: "023",
+    topic: "Refuge in the Lord of Daybreak",
+    category: "Prayer",
+    surah: 113,
+    start: 1,
+    end: 5,
+    status: "queued"
+  },
+  {
+    id: "024",
+    topic: "Refuge in the Lord of Mankind",
+    category: "Prayer",
+    surah: 114,
+    start: 1,
+    end: 6,
+    status: "queued"
+  },
+  {
+    id: "025",
+    topic: "Multiplier of Charity & Generosity",
+    category: "Gratitude",
+    surah: 2,
+    start: 261,
+    end: 261,
+    status: "queued"
+  },
+  {
+    id: "026",
+    topic: "Kind Words & Forgiveness",
+    category: "Ethics",
+    surah: 2,
+    start: 263,
+    end: 263,
+    status: "queued"
+  },
+  {
+    id: "027",
+    topic: "Prayer Restrains Wrongdoing",
+    category: "Prayer",
+    surah: 29,
+    start: 45,
+    end: 45,
+    status: "queued"
+  },
+  {
+    id: "028",
+    topic: "Steadfastness & Patience",
+    category: "Patience",
+    surah: 8,
+    start: 46,
+    end: 46,
+    status: "queued"
+  },
+  {
+    id: "029",
+    topic: "Is the Reward for Good Anything but Good?",
+    category: "Gratitude",
+    surah: 55,
+    start: 60,
+    end: 61,
+    status: "queued"
+  },
+  {
+    id: "030",
+    topic: "Supplication for Steadfast Hearts",
+    category: "Prayer",
+    surah: 3,
+    start: 8,
+    end: 8,
+    status: "queued"
+  },
+  {
+    id: "031",
+    topic: "Patience & Perseverance in Trial · Al-Baqara",
+    category: "Patience",
+    surah: 2,
+    start: 45,
+    end: 46,
+    status: "queued"
+  },
+  {
+    id: "032",
+    topic: "The Vast Mercy of Your Lord · Al-Faatiha",
+    category: "Mercy",
+    surah: 1,
+    start: 2,
+    end: 4,
+    status: "queued"
+  },
+  {
+    id: "033",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 3,
+    end: 4,
+    status: "queued"
+  },
+  {
+    id: "034",
+    topic: "Recognizing the Blessings of Allah · Al-Faatiha",
+    category: "Gratitude",
+    surah: 1,
+    start: 5,
+    end: 7,
+    status: "queued"
+  },
+  {
+    id: "035",
+    topic: "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 23,
+    end: 23,
+    status: "queued"
+  },
+  {
+    id: "036",
+    topic: "Upholding Justice & Fair Witness · Al-Baqara",
+    category: "Justice",
+    surah: 2,
+    start: 204,
+    end: 204,
+    status: "queued"
+  },
+  {
+    id: "037",
+    topic: "Kindness to Family, Parents & Orphans · Al-Baqara",
+    category: "Family",
+    surah: 2,
+    start: 63,
+    end: 63,
+    status: "queued"
+  },
+  {
+    id: "038",
+    topic: "Pardoning Others & Making Peace · Al-Baqara",
+    category: "Ethics",
+    surah: 2,
+    start: 109,
+    end: 109,
+    status: "queued"
+  },
+  {
+    id: "039",
+    topic: "Walking in the Light of Guidance · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 5,
+    end: 6,
+    status: "queued"
+  },
+  {
+    id: "040",
+    topic: "Preparing for the Eternal Home · Al-Baqara",
+    category: "Reflection",
+    surah: 2,
+    start: 86,
+    end: 86,
+    status: "queued"
+  },
+  {
+    id: "041",
+    topic: "Patience & Perseverance in Trial · Al-Baqara",
+    category: "Patience",
+    surah: 2,
+    start: 175,
+    end: 176,
+    status: "queued"
+  },
+  {
+    id: "042",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 53,
+    end: 54,
+    status: "queued"
+  },
+  {
+    id: "043",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 21,
+    end: 22,
+    status: "queued"
+  },
+  {
+    id: "044",
+    topic: "Recognizing the Blessings of Allah · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 39,
+    end: 40,
+    status: "queued"
+  },
+  {
+    id: "045",
+    topic: "Devotion, Prayer & Remembrance · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 34,
+    end: 34,
+    status: "queued"
+  },
+  {
+    id: "046",
+    topic: "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    category: "Justice",
+    surah: 3,
+    start: 18,
+    end: 18,
+    status: "queued"
+  },
+  {
+    id: "047",
+    topic: "Kindness to Family, Parents & Orphans · Al-Baqara",
+    category: "Family",
+    surah: 2,
+    start: 87,
+    end: 87,
+    status: "queued"
+  },
+  {
+    id: "048",
+    topic: "Humility & Gentle Speech · Aal-i-Imraan",
+    category: "Ethics",
+    surah: 3,
+    start: 26,
+    end: 26,
+    status: "queued"
+  },
+  {
+    id: "049",
+    topic: "Walking in the Light of Guidance · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 15,
+    end: 16,
+    status: "queued"
+  },
+  {
+    id: "050",
+    topic: "Preparing for the Eternal Home · Al-Baqara",
+    category: "Reflection",
+    surah: 2,
+    start: 94,
+    end: 94,
+    status: "queued"
+  },
+  {
+    id: "051",
+    topic: "Patience & Perseverance in Trial · Aal-i-Imraan",
+    category: "Patience",
+    surah: 3,
+    start: 16,
+    end: 17,
+    status: "queued"
+  },
+  {
+    id: "052",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 58,
+    end: 58,
+    status: "queued"
+  },
+  {
+    id: "053",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 25,
+    end: 25,
+    status: "queued"
+  },
+  {
+    id: "054",
+    topic: "Recognizing the Blessings of Allah · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 47,
+    end: 48,
+    status: "queued"
+  },
+  {
+    id: "055",
+    topic: "Devotion, Prayer & Remembrance · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 42,
+    end: 43,
+    status: "queued"
+  },
+  {
+    id: "056",
+    topic: "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    category: "Justice",
+    surah: 3,
+    start: 21,
+    end: 21,
+    status: "queued"
+  },
+  {
+    id: "057",
+    topic: "Kindness to Family, Parents & Orphans · Al-Baqara",
+    category: "Family",
+    surah: 2,
+    start: 179,
+    end: 180,
+    status: "queued"
+  },
+  {
+    id: "058",
+    topic: "Humility & Gentle Speech · Aal-i-Imraan",
+    category: "Ethics",
+    surah: 3,
+    start: 199,
+    end: 199,
+    status: "queued"
+  },
+  {
+    id: "059",
+    topic: "Walking in the Light of Guidance · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 17,
+    end: 17,
+    status: "queued"
+  },
+  {
+    id: "060",
+    topic: "Preparing for the Eternal Home · Al-Baqara",
+    category: "Reflection",
+    surah: 2,
+    start: 113,
+    end: 113,
+    status: "queued"
+  },
+  {
+    id: "061",
+    topic: "Patience & Perseverance in Trial · Aal-i-Imraan",
+    category: "Patience",
+    surah: 3,
+    start: 120,
+    end: 120,
+    status: "queued"
+  },
+  {
+    id: "062",
+    topic: "The Vast Mercy of Your Lord · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 105,
+    end: 105,
+    status: "queued"
+  },
+  {
+    id: "063",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 36,
+    end: 36,
+    status: "queued"
+  },
+  {
+    id: "064",
+    topic: "Recognizing the Blessings of Allah · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 90,
+    end: 90,
+    status: "queued"
+  },
+  {
+    id: "065",
+    topic: "Devotion, Prayer & Remembrance · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 83,
+    end: 83,
+    status: "queued"
+  },
+  {
+    id: "066",
+    topic: "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    category: "Justice",
+    surah: 3,
+    start: 63,
+    end: 64,
+    status: "queued"
+  },
+  {
+    id: "067",
+    topic: "Kindness to Family, Parents & Orphans · Al-Baqara",
+    category: "Family",
+    surah: 2,
+    start: 215,
+    end: 215,
+    status: "queued"
+  },
+  {
+    id: "068",
+    topic: "Pardoning Others & Making Peace · An-Nisaa",
+    category: "Ethics",
+    surah: 4,
+    start: 35,
+    end: 35,
+    status: "queued"
+  },
+  {
+    id: "069",
+    topic: "Walking in the Light of Guidance · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 38,
+    end: 38,
+    status: "queued"
+  },
+  {
+    id: "070",
+    topic: "Preparing for the Eternal Home · Al-Baqara",
+    category: "Reflection",
+    surah: 2,
+    start: 114,
+    end: 114,
+    status: "queued"
+  },
+  {
+    id: "071",
+    topic: "Remaining Steadfast Upon Faith · Aal-i-Imraan",
+    category: "Patience",
+    surah: 3,
+    start: 141,
+    end: 142,
+    status: "queued"
+  },
+  {
+    id: "072",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 128,
+    end: 128,
+    status: "queued"
+  },
+  {
+    id: "073",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 57,
+    end: 57,
+    status: "queued"
+  },
+  {
+    id: "074",
+    topic: "Recognizing the Blessings of Allah · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 122,
+    end: 123,
+    status: "queued"
+  },
+  {
+    id: "075",
+    topic: "Devotion, Prayer & Remembrance · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 110,
+    end: 110,
+    status: "queued"
+  },
+  {
+    id: "076",
+    topic: "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    category: "Justice",
+    surah: 3,
+    start: 70,
+    end: 71,
+    status: "queued"
+  },
+  {
+    id: "077",
+    topic: "Kindness to Family, Parents & Orphans · Al-Baqara",
+    category: "Family",
+    surah: 2,
+    start: 220,
+    end: 220,
+    status: "queued"
+  },
+  {
+    id: "078",
+    topic: "Humility & Gentle Speech · An-Nisaa",
+    category: "Ethics",
+    surah: 4,
+    start: 154,
+    end: 154,
+    status: "queued"
+  },
+  {
+    id: "079",
+    topic: "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 72,
+    end: 73,
+    status: "queued"
+  },
+  {
+    id: "080",
+    topic: "Preparing for the Eternal Home · Al-Baqara",
+    category: "Reflection",
+    surah: 2,
+    start: 130,
+    end: 130,
+    status: "queued"
+  },
+  {
+    id: "081",
+    topic: "Remaining Steadfast Upon Faith · Aal-i-Imraan",
+    category: "Patience",
+    surah: 3,
+    start: 146,
+    end: 146,
+    status: "queued"
+  },
+  {
+    id: "082",
+    topic: "The Vast Mercy of Your Lord · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 162,
+    end: 163,
+    status: "queued"
+  },
+  {
+    id: "083",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 60,
+    end: 60,
+    status: "queued"
+  },
+  {
+    id: "084",
+    topic: "Recognizing the Blessings of Allah · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 150,
+    end: 150,
+    status: "queued"
+  },
+  {
+    id: "085",
+    topic: "Devotion, Prayer & Remembrance · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 125,
+    end: 125,
+    status: "queued"
+  },
+  {
+    id: "086",
+    topic: "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    category: "Justice",
+    surah: 3,
+    start: 81,
+    end: 81,
+    status: "queued"
+  },
+  {
+    id: "087",
+    topic: "Kindness to Family, Parents & Orphans · Aal-i-Imraan",
+    category: "Family",
+    surah: 3,
+    start: 10,
+    end: 10,
+    status: "queued"
+  },
+  {
+    id: "088",
+    topic: "Warning Against Arrogance & Pride · An-Nisaa",
+    category: "Ethics",
+    surah: 4,
+    start: 172,
+    end: 172,
+    status: "queued"
+  },
+  {
+    id: "089",
+    topic: "Walking in the Light of Guidance · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 97,
+    end: 97,
+    status: "queued"
+  },
+  {
+    id: "090",
+    topic: "Preparing for the Eternal Home · Al-Baqara",
+    category: "Reflection",
+    surah: 2,
+    start: 174,
+    end: 174,
+    status: "queued"
+  },
+  {
+    id: "091",
+    topic: "Patience & Perseverance in Trial · Aal-i-Imraan",
+    category: "Patience",
+    surah: 3,
+    start: 186,
+    end: 186,
+    status: "queued"
+  },
+  {
+    id: "092",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 173,
+    end: 173,
+    status: "queued"
+  },
+  {
+    id: "093",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 126,
+    end: 126,
+    status: "queued"
+  },
+  {
+    id: "094",
+    topic: "Generosity & Spending for Good · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 195,
+    end: 195,
+    status: "queued"
+  },
+  {
+    id: "095",
+    topic: "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 127,
+    end: 127,
+    status: "queued"
+  },
+  {
+    id: "096",
+    topic: "Upholding Justice & Fair Witness · Aal-i-Imraan",
+    category: "Justice",
+    surah: 3,
+    start: 98,
+    end: 99,
+    status: "queued"
+  },
+  {
+    id: "097",
+    topic: "Kindness to Family, Parents & Orphans · Aal-i-Imraan",
+    category: "Family",
+    surah: 3,
+    start: 93,
+    end: 93,
+    status: "queued"
+  },
+  {
+    id: "098",
+    topic: "Pardoning Others & Making Peace · Al-Maaida",
+    category: "Ethics",
+    surah: 5,
+    start: 13,
+    end: 13,
+    status: "queued"
+  },
+  {
+    id: "099",
+    topic: "Signs of Allah in Creation · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 107,
+    end: 107,
+    status: "queued"
+  },
+  {
+    id: "100",
+    topic: "Every Soul Meets the Good It Earned · Al-Baqara",
+    category: "Reflection",
+    surah: 2,
+    start: 190,
+    end: 191,
+    status: "queued"
+  },
+  {
+    id: "101",
+    topic: "Remaining Steadfast Upon Faith · An-Nisaa",
+    category: "Patience",
+    surah: 4,
+    start: 67,
+    end: 69,
+    status: "queued"
+  },
+  {
+    id: "102",
+    topic: "The Vast Mercy of Your Lord · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 178,
+    end: 178,
+    status: "queued"
+  },
+  {
+    id: "103",
+    topic: "Placing Complete Trust in Allah · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 137,
+    end: 137,
+    status: "queued"
+  },
+  {
+    id: "104",
+    topic: "Recognizing the Blessings of Allah · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 198,
+    end: 198,
+    status: "queued"
+  },
+  {
+    id: "105",
+    topic: "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 129,
+    end: 129,
+    status: "queued"
+  },
+  {
+    id: "106",
+    topic: "Upholding Justice & Fair Witness · An-Nisaa",
+    category: "Justice",
+    surah: 4,
+    start: 3,
+    end: 3,
+    status: "queued"
+  },
+  {
+    id: "107",
+    topic: "Kindness to Family, Parents & Orphans · Aal-i-Imraan",
+    category: "Family",
+    surah: 3,
+    start: 115,
+    end: 116,
+    status: "queued"
+  },
+  {
+    id: "108",
+    topic: "Humility & Gentle Speech · Al-An'aam",
+    category: "Ethics",
+    surah: 6,
+    start: 42,
+    end: 42,
+    status: "queued"
+  },
+  {
+    id: "109",
+    topic: "Signs of Allah in Creation · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 117,
+    end: 118,
+    status: "queued"
+  },
+  {
+    id: "110",
+    topic: "Preparing for the Eternal Home · Al-Baqara",
+    category: "Reflection",
+    surah: 2,
+    start: 266,
+    end: 266,
+    status: "queued"
+  },
+  {
+    id: "111",
+    topic: "Remaining Steadfast Upon Faith · An-Nisaa",
+    category: "Patience",
+    surah: 4,
+    start: 162,
+    end: 162,
+    status: "queued"
+  },
+  {
+    id: "112",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 182,
+    end: 182,
+    status: "queued"
+  },
+  {
+    id: "113",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 172,
+    end: 172,
+    status: "queued"
+  },
+  {
+    id: "114",
+    topic: "Recognizing the Blessings of Allah · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 211,
+    end: 211,
+    status: "queued"
+  },
+  {
+    id: "115",
+    topic: "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 138,
+    end: 139,
+    status: "queued"
+  },
+  {
+    id: "116",
+    topic: "Upholding Justice & Fair Witness · An-Nisaa",
+    category: "Justice",
+    surah: 4,
+    start: 9,
+    end: 9,
+    status: "queued"
+  },
+  {
+    id: "117",
+    topic: "Kindness to Family, Parents & Orphans · An-Nisaa",
+    category: "Family",
+    surah: 4,
+    start: 2,
+    end: 2,
+    status: "queued"
+  },
+  {
+    id: "118",
+    topic: "Warning Against Arrogance & Pride · Al-A'raaf",
+    category: "Ethics",
+    surah: 7,
+    start: 13,
+    end: 13,
+    status: "queued"
+  },
+  {
+    id: "119",
+    topic: "Walking in the Light of Guidance · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 120,
+    end: 120,
+    status: "queued"
+  },
+  {
+    id: "120",
+    topic: "Every Soul Meets the Good It Earned · Al-Baqara",
+    category: "Reflection",
+    surah: 2,
+    start: 281,
+    end: 281,
+    status: "queued"
+  },
+  {
+    id: "121",
+    topic: "Remaining Steadfast Upon Faith · Al-Maaida",
+    category: "Patience",
+    surah: 5,
+    start: 8,
+    end: 8,
+    status: "queued"
+  },
+  {
+    id: "122",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 192,
+    end: 193,
+    status: "queued"
+  },
+  {
+    id: "123",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 197,
+    end: 197,
+    status: "queued"
+  },
+  {
+    id: "124",
+    topic: "Recognizing the Blessings of Allah · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 243,
+    end: 243,
+    status: "queued"
+  },
+  {
+    id: "125",
+    topic: "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 200,
+    end: 200,
+    status: "queued"
+  },
+  {
+    id: "126",
+    topic: "Upholding Justice & Fair Witness · An-Nisaa",
+    category: "Justice",
+    surah: 4,
+    start: 15,
+    end: 15,
+    status: "queued"
+  },
+  {
+    id: "127",
+    topic: "Kindness to Family, Parents & Orphans · An-Nisaa",
+    category: "Family",
+    surah: 4,
+    start: 7,
+    end: 7,
+    status: "queued"
+  },
+  {
+    id: "128",
+    topic: "Warning Against Arrogance & Pride · Al-A'raaf",
+    category: "Ethics",
+    surah: 7,
+    start: 36,
+    end: 36,
+    status: "queued"
+  },
+  {
+    id: "129",
+    topic: "Walking in the Light of Guidance · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 142,
+    end: 142,
+    status: "queued"
+  },
+  {
+    id: "130",
+    topic: "Preparing for the Eternal Home · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 22,
+    end: 23,
+    status: "queued"
+  },
+  {
+    id: "131",
+    topic: "Patience & Perseverance in Trial · Al-An'aam",
+    category: "Patience",
+    surah: 6,
+    start: 34,
+    end: 34,
+    status: "queued"
+  },
+  {
+    id: "132",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 218,
+    end: 218,
+    status: "queued"
+  },
+  {
+    id: "133",
+    topic: "Placing Complete Trust in Allah · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 206,
+    end: 206,
+    status: "queued"
+  },
+  {
+    id: "134",
+    topic: "Recognizing the Blessings of Allah · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 247,
+    end: 247,
+    status: "queued"
+  },
+  {
+    id: "135",
+    topic: "Calling Upon Your Lord in Sincerity · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 201,
+    end: 201,
+    status: "queued"
+  },
+  {
+    id: "136",
+    topic: "Upholding Justice & Fair Witness · An-Nisaa",
+    category: "Justice",
+    surah: 4,
+    start: 33,
+    end: 33,
+    status: "queued"
+  },
+  {
+    id: "137",
+    topic: "Kindness to Family, Parents & Orphans · An-Nisaa",
+    category: "Family",
+    surah: 4,
+    start: 10,
+    end: 10,
+    status: "queued"
+  },
+  {
+    id: "138",
+    topic: "Warning Against Arrogance & Pride · Al-A'raaf",
+    category: "Ethics",
+    surah: 7,
+    start: 40,
+    end: 40,
+    status: "queued"
+  },
+  {
+    id: "139",
+    topic: "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 151,
+    end: 151,
+    status: "queued"
+  },
+  {
+    id: "140",
+    topic: "Every Soul Meets the Good It Earned · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 25,
+    end: 25,
+    status: "queued"
+  },
+  {
+    id: "141",
+    topic: "Patience & Perseverance in Trial · Al-A'raaf",
+    category: "Patience",
+    surah: 7,
+    start: 87,
+    end: 87,
+    status: "queued"
+  },
+  {
+    id: "142",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 225,
+    end: 225,
+    status: "queued"
+  },
+  {
+    id: "143",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 212,
+    end: 212,
+    status: "queued"
+  },
+  {
+    id: "144",
+    topic: "Generosity & Spending for Good · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 262,
+    end: 262,
+    status: "queued"
+  },
+  {
+    id: "145",
+    topic: "Devotion, Prayer & Remembrance · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 202,
+    end: 203,
+    status: "queued"
+  },
+  {
+    id: "146",
+    topic: "Upholding Justice & Fair Witness · An-Nisaa",
+    category: "Justice",
+    surah: 4,
+    start: 41,
+    end: 41,
+    status: "queued"
+  },
+  {
+    id: "147",
+    topic: "Kindness to Family, Parents & Orphans · An-Nisaa",
+    category: "Family",
+    surah: 4,
+    start: 36,
+    end: 36,
+    status: "queued"
+  },
+  {
+    id: "148",
+    topic: "Warning Against Arrogance & Pride · Al-A'raaf",
+    category: "Ethics",
+    surah: 7,
+    start: 48,
+    end: 48,
+    status: "queued"
+  },
+  {
+    id: "149",
+    topic: "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 171,
+    end: 171,
+    status: "queued"
+  },
+  {
+    id: "150",
+    topic: "Preparing for the Eternal Home · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 45,
+    end: 45,
+    status: "queued"
+  },
+  {
+    id: "151",
+    topic: "Patience & Perseverance in Trial · Al-A'raaf",
+    category: "Patience",
+    surah: 7,
+    start: 126,
+    end: 126,
+    status: "queued"
+  },
+  {
+    id: "152",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 226,
+    end: 226,
+    status: "queued"
+  },
+  {
+    id: "153",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 236,
+    end: 236,
+    status: "queued"
+  },
+  {
+    id: "154",
+    topic: "Generosity & Spending for Good · Al-Baqara",
+    category: "Gratitude",
+    surah: 2,
+    start: 280,
+    end: 280,
+    status: "queued"
+  },
+  {
+    id: "155",
+    topic: "Devotion, Prayer & Remembrance · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 238,
+    end: 239,
+    status: "queued"
+  },
+  {
+    id: "156",
+    topic: "Upholding Justice & Fair Witness · An-Nisaa",
+    category: "Justice",
+    surah: 4,
+    start: 58,
+    end: 58,
+    status: "queued"
+  },
+  {
+    id: "157",
+    topic: "Tranquility, Affection & Mercy in Family · An-Nisaa",
+    category: "Family",
+    surah: 4,
+    start: 57,
+    end: 57,
+    status: "queued"
+  },
+  {
+    id: "158",
+    topic: "Warning Against Arrogance & Pride · Al-A'raaf",
+    category: "Ethics",
+    surah: 7,
+    start: 75,
+    end: 75,
+    status: "queued"
+  },
+  {
+    id: "159",
+    topic: "Walking in the Light of Guidance · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 257,
+    end: 257,
+    status: "queued"
+  },
+  {
+    id: "160",
+    topic: "Preparing for the Eternal Home · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 55,
+    end: 55,
+    status: "queued"
+  },
+  {
+    id: "161",
+    topic: "Patience & Perseverance in Trial · Al-A'raaf",
+    category: "Patience",
+    surah: 7,
+    start: 128,
+    end: 128,
+    status: "queued"
+  },
+  {
+    id: "162",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 268,
+    end: 268,
+    status: "queued"
+  },
+  {
+    id: "163",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 241,
+    end: 242,
+    status: "queued"
+  },
+  {
+    id: "164",
+    topic: "Generosity & Spending for Good · Aal-i-Imraan",
+    category: "Gratitude",
+    surah: 3,
+    start: 92,
+    end: 92,
+    status: "queued"
+  },
+  {
+    id: "165",
+    topic: "Devotion, Prayer & Remembrance · Al-Baqara",
+    category: "Prayer",
+    surah: 2,
+    start: 276,
+    end: 277,
+    status: "queued"
+  },
+  {
+    id: "166",
+    topic: "Upholding Justice & Fair Witness · An-Nisaa",
+    category: "Justice",
+    surah: 4,
+    start: 158,
+    end: 159,
+    status: "queued"
+  },
+  {
+    id: "167",
+    topic: "Kindness to Family, Parents & Orphans · Al-Maaida",
+    category: "Family",
+    surah: 5,
+    start: 17,
+    end: 17,
+    status: "queued"
+  },
+  {
+    id: "168",
+    topic: "Warning Against Arrogance & Pride · Al-A'raaf",
+    category: "Ethics",
+    surah: 7,
+    start: 76,
+    end: 77,
+    status: "queued"
+  },
+  {
+    id: "169",
+    topic: "Reflecting Upon Quranic Wisdom · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 269,
+    end: 269,
+    status: "queued"
+  },
+  {
+    id: "170",
+    topic: "Preparing for the Eternal Home · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 56,
+    end: 56,
+    status: "queued"
+  },
+  {
+    id: "171",
+    topic: "Remaining Steadfast Upon Faith · Al-A'raaf",
+    category: "Patience",
+    surah: 7,
+    start: 183,
+    end: 184,
+    status: "queued"
+  },
+  {
+    id: "172",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 278,
+    end: 279,
+    status: "queued"
+  },
+  {
+    id: "173",
+    topic: "Allah's Provision from Unexpected Sources · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 254,
+    end: 254,
+    status: "queued"
+  },
+  {
+    id: "174",
+    topic: "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    category: "Gratitude",
+    surah: 3,
+    start: 103,
+    end: 103,
+    status: "queued"
+  },
+  {
+    id: "175",
+    topic: "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    category: "Prayer",
+    surah: 3,
+    start: 9,
+    end: 9,
+    status: "queued"
+  },
+  {
+    id: "176",
+    topic: "Upholding Justice & Fair Witness · Al-Maaida",
+    category: "Justice",
+    surah: 5,
+    start: 42,
+    end: 42,
+    status: "queued"
+  },
+  {
+    id: "177",
+    topic: "Kindness to Family, Parents & Orphans · Al-Maaida",
+    category: "Family",
+    surah: 5,
+    start: 18,
+    end: 18,
+    status: "queued"
+  },
+  {
+    id: "178",
+    topic: "Warning Against Arrogance & Pride · Al-A'raaf",
+    category: "Ethics",
+    surah: 7,
+    start: 88,
+    end: 88,
+    status: "queued"
+  },
+  {
+    id: "179",
+    topic: "Walking in the Light of Guidance · Al-Baqara",
+    category: "Wisdom",
+    surah: 2,
+    start: 272,
+    end: 272,
+    status: "queued"
+  },
+  {
+    id: "180",
+    topic: "Preparing for the Eternal Home · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 76,
+    end: 77,
+    status: "queued"
+  },
+  {
+    id: "181",
+    topic: "Remaining Steadfast Upon Faith · Al-Anfaal",
+    category: "Patience",
+    surah: 8,
+    start: 11,
+    end: 11,
+    status: "queued"
+  },
+  {
+    id: "182",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 284,
+    end: 284,
+    status: "queued"
+  },
+  {
+    id: "183",
+    topic: "Placing Complete Trust in Allah · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 265,
+    end: 265,
+    status: "queued"
+  },
+  {
+    id: "184",
+    topic: "Gratitude for Allah's Countless Favors · Aal-i-Imraan",
+    category: "Gratitude",
+    surah: 3,
+    start: 144,
+    end: 144,
+    status: "queued"
+  },
+  {
+    id: "185",
+    topic: "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    category: "Prayer",
+    surah: 3,
+    start: 38,
+    end: 38,
+    status: "queued"
+  },
+  {
+    id: "186",
+    topic: "Upholding Justice & Fair Witness · Al-Maaida",
+    category: "Justice",
+    surah: 5,
+    start: 111,
+    end: 111,
+    status: "queued"
+  },
+  {
+    id: "187",
+    topic: "Kindness to Family, Parents & Orphans · Al-Maaida",
+    category: "Family",
+    surah: 5,
+    start: 32,
+    end: 32,
+    status: "queued"
+  },
+  {
+    id: "188",
+    topic: "Humility & Gentle Speech · Al-A'raaf",
+    category: "Ethics",
+    surah: 7,
+    start: 94,
+    end: 94,
+    status: "queued"
+  },
+  {
+    id: "189",
+    topic: "Walking in the Light of Guidance · Aal-i-Imraan",
+    category: "Wisdom",
+    surah: 3,
+    start: 4,
+    end: 4,
+    status: "queued"
+  },
+  {
+    id: "190",
+    topic: "Preparing for the Eternal Home · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 85,
+    end: 85,
+    status: "queued"
+  },
+  {
+    id: "191",
+    topic: "Remaining Steadfast Upon Faith · Al-Anfaal",
+    category: "Patience",
+    surah: 8,
+    start: 45,
+    end: 45,
+    status: "queued"
+  },
+  {
+    id: "192",
+    topic: "Divine Forgiveness & Turning Back to Allah · Al-Baqara",
+    category: "Mercy",
+    surah: 2,
+    start: 285,
+    end: 285,
+    status: "queued"
+  },
+  {
+    id: "193",
+    topic: "Placing Complete Trust in Allah · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 273,
+    end: 273,
+    status: "queued"
+  },
+  {
+    id: "194",
+    topic: "Gratitude for Allah's Countless Favors · Aal-i-Imraan",
+    category: "Gratitude",
+    surah: 3,
+    start: 145,
+    end: 145,
+    status: "queued"
+  },
+  {
+    id: "195",
+    topic: "Devotion, Prayer & Remembrance · Aal-i-Imraan",
+    category: "Prayer",
+    surah: 3,
+    start: 43,
+    end: 44,
+    status: "queued"
+  },
+  {
+    id: "196",
+    topic: "Upholding Justice & Fair Witness · Al-Maaida",
+    category: "Justice",
+    surah: 5,
+    start: 117,
+    end: 117,
+    status: "queued"
+  },
+  {
+    id: "197",
+    topic: "Kindness to Family, Parents & Orphans · Al-Maaida",
+    category: "Family",
+    surah: 5,
+    start: 70,
+    end: 70,
+    status: "queued"
+  },
+  {
+    id: "198",
+    topic: "Warning Against Arrogance & Pride · Al-A'raaf",
+    category: "Ethics",
+    surah: 7,
+    start: 132,
+    end: 133,
+    status: "queued"
+  },
+  {
+    id: "199",
+    topic: "Walking in the Light of Guidance · Aal-i-Imraan",
+    category: "Wisdom",
+    surah: 3,
+    start: 51,
+    end: 52,
+    status: "queued"
+  },
+  {
+    id: "200",
+    topic: "Every Soul Meets the Good It Earned · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 87,
+    end: 88,
+    status: "queued"
+  },
+  {
+    id: "201",
+    topic: "Remaining Steadfast Upon Faith · Al-Anfaal",
+    category: "Patience",
+    surah: 8,
+    start: 64,
+    end: 65,
+    status: "queued"
+  },
+  {
+    id: "202",
+    topic: "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 31,
+    end: 31,
+    status: "queued"
+  },
+  {
+    id: "203",
+    topic: "Placing Complete Trust in Allah · Al-Baqara",
+    category: "Hope",
+    surah: 2,
+    start: 283,
+    end: 283,
+    status: "queued"
+  },
+  {
+    id: "204",
+    topic: "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    category: "Gratitude",
+    surah: 3,
+    start: 163,
+    end: 164,
+    status: "queued"
+  },
+  {
+    id: "205",
+    topic: "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    category: "Prayer",
+    surah: 3,
+    start: 53,
+    end: 54,
+    status: "queued"
+  },
+  {
+    id: "206",
+    topic: "Upholding Justice & Fair Witness · Al-An'aam",
+    category: "Justice",
+    surah: 6,
+    start: 19,
+    end: 19,
+    status: "queued"
+  },
+  {
+    id: "207",
+    topic: "Kindness to Family, Parents & Orphans · Al-Maaida",
+    category: "Family",
+    surah: 5,
+    start: 72,
+    end: 72,
+    status: "queued"
+  },
+  {
+    id: "208",
+    topic: "Warning Against Arrogance & Pride · Al-A'raaf",
+    category: "Ethics",
+    surah: 7,
+    start: 146,
+    end: 146,
+    status: "queued"
+  },
+  {
+    id: "209",
+    topic: "Reflecting Upon Quranic Wisdom · Aal-i-Imraan",
+    category: "Wisdom",
+    surah: 3,
+    start: 65,
+    end: 65,
+    status: "queued"
+  },
+  {
+    id: "210",
+    topic: "Preparing for the Eternal Home · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 148,
+    end: 149,
+    status: "queued"
+  },
+  {
+    id: "211",
+    topic: "Remaining Steadfast Upon Faith · Al-Anfaal",
+    category: "Patience",
+    surah: 8,
+    start: 66,
+    end: 66,
+    status: "queued"
+  },
+  {
+    id: "212",
+    topic: "The Vast Mercy of Your Lord · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 36,
+    end: 36,
+    status: "queued"
+  },
+  {
+    id: "213",
+    topic: "Allah's Provision from Unexpected Sources · Aal-i-Imraan",
+    category: "Hope",
+    surah: 3,
+    start: 27,
+    end: 27,
+    status: "queued"
+  },
+  {
+    id: "214",
+    topic: "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    category: "Gratitude",
+    surah: 3,
+    start: 170,
+    end: 170,
+    status: "queued"
+  },
+  {
+    id: "215",
+    topic: "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    category: "Prayer",
+    surah: 3,
+    start: 60,
+    end: 61,
+    status: "queued"
+  },
+  {
+    id: "216",
+    topic: "Upholding Justice & Fair Witness · Al-An'aam",
+    category: "Justice",
+    surah: 6,
+    start: 115,
+    end: 115,
+    status: "queued"
+  },
+  {
+    id: "217",
+    topic: "Kindness to Family, Parents & Orphans · Al-Maaida",
+    category: "Family",
+    surah: 5,
+    start: 78,
+    end: 78,
+    status: "queued"
+  },
+  {
+    id: "218",
+    topic: "Humility & Gentle Speech · At-Tawba",
+    category: "Ethics",
+    surah: 9,
+    start: 29,
+    end: 29,
+    status: "queued"
+  },
+  {
+    id: "219",
+    topic: "Walking in the Light of Guidance · Aal-i-Imraan",
+    category: "Wisdom",
+    surah: 3,
+    start: 95,
+    end: 96,
+    status: "queued"
+  },
+  {
+    id: "220",
+    topic: "Preparing for the Eternal Home · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 161,
+    end: 161,
+    status: "queued"
+  },
+  {
+    id: "221",
+    topic: "Patience & Perseverance in Trial · At-Tawba",
+    category: "Patience",
+    surah: 9,
+    start: 114,
+    end: 114,
+    status: "queued"
+  },
+  {
+    id: "222",
+    topic: "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 90,
+    end: 90,
+    status: "queued"
+  },
+  {
+    id: "223",
+    topic: "Allah's Provision from Unexpected Sources · Aal-i-Imraan",
+    category: "Hope",
+    surah: 3,
+    start: 37,
+    end: 37,
+    status: "queued"
+  },
+  {
+    id: "224",
+    topic: "Recognizing the Blessings of Allah · Aal-i-Imraan",
+    category: "Gratitude",
+    surah: 3,
+    start: 180,
+    end: 180,
+    status: "queued"
+  },
+  {
+    id: "225",
+    topic: "Devotion, Prayer & Remembrance · Aal-i-Imraan",
+    category: "Prayer",
+    surah: 3,
+    start: 113,
+    end: 113,
+    status: "queued"
+  },
+  {
+    id: "226",
+    topic: "Upholding Justice & Fair Witness · Al-An'aam",
+    category: "Justice",
+    surah: 6,
+    start: 129,
+    end: 130,
+    status: "queued"
+  },
+  {
+    id: "227",
+    topic: "Tranquility, Affection & Mercy in Family · Al-Maaida",
+    category: "Family",
+    surah: 5,
+    start: 82,
+    end: 82,
+    status: "queued"
+  },
+  {
+    id: "228",
+    topic: "Pardoning Others & Making Peace · At-Tawba",
+    category: "Ethics",
+    surah: 9,
+    start: 43,
+    end: 43,
+    status: "queued"
+  },
+  {
+    id: "229",
+    topic: "Walking in the Light of Guidance · Aal-i-Imraan",
+    category: "Wisdom",
+    surah: 3,
+    start: 101,
+    end: 101,
+    status: "queued"
+  },
+  {
+    id: "230",
+    topic: "Preparing for the Eternal Home · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 175,
+    end: 176,
+    status: "queued"
+  },
+  {
+    id: "231",
+    topic: "Remaining Steadfast Upon Faith · Yunus",
+    category: "Patience",
+    surah: 10,
+    start: 1,
+    end: 2,
+    status: "queued"
+  },
+  {
+    id: "232",
+    topic: "The Vast Mercy of Your Lord · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 107,
+    end: 108,
+    status: "queued"
+  },
+  {
+    id: "233",
+    topic: "Placing Complete Trust in Allah · Aal-i-Imraan",
+    category: "Hope",
+    surah: 3,
+    start: 73,
+    end: 73,
+    status: "queued"
+  },
+  {
+    id: "234",
+    topic: "Recognizing the Blessings of Allah · An-Nisaa",
+    category: "Gratitude",
+    surah: 4,
+    start: 32,
+    end: 32,
+    status: "queued"
+  },
+  {
+    id: "235",
+    topic: "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    category: "Prayer",
+    surah: 3,
+    start: 191,
+    end: 191,
+    status: "queued"
+  },
+  {
+    id: "236",
+    topic: "Upholding Justice & Fair Witness · Al-An'aam",
+    category: "Justice",
+    surah: 6,
+    start: 144,
+    end: 144,
+    status: "queued"
+  },
+  {
+    id: "237",
+    topic: "Kindness to Family, Parents & Orphans · Al-An'aam",
+    category: "Family",
+    surah: 6,
+    start: 92,
+    end: 92,
+    status: "queued"
+  },
+  {
+    id: "238",
+    topic: "Pardoning Others & Making Peace · At-Tawba",
+    category: "Ethics",
+    surah: 9,
+    start: 66,
+    end: 66,
+    status: "queued"
+  },
+  {
+    id: "239",
+    topic: "Reflecting Upon Quranic Wisdom · Aal-i-Imraan",
+    category: "Wisdom",
+    surah: 3,
+    start: 118,
+    end: 118,
+    status: "queued"
+  },
+  {
+    id: "240",
+    topic: "Preparing for the Eternal Home · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 185,
+    end: 185,
+    status: "queued"
+  },
+  {
+    id: "241",
+    topic: "Patience & Perseverance in Trial · Yunus",
+    category: "Patience",
+    surah: 10,
+    start: 109,
+    end: 109,
+    status: "queued"
+  },
+  {
+    id: "242",
+    topic: "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 127,
+    end: 128,
+    status: "queued"
+  },
+  {
+    id: "243",
+    topic: "Placing Complete Trust in Allah · Aal-i-Imraan",
+    category: "Hope",
+    surah: 3,
+    start: 122,
+    end: 123,
+    status: "queued"
+  },
+  {
+    id: "244",
+    topic: "Recognizing the Blessings of Allah · An-Nisaa",
+    category: "Gratitude",
+    surah: 4,
+    start: 73,
+    end: 73,
+    status: "queued"
+  },
+  {
+    id: "245",
+    topic: "Calling Upon Your Lord in Sincerity · Aal-i-Imraan",
+    category: "Prayer",
+    surah: 3,
+    start: 194,
+    end: 194,
+    status: "queued"
+  },
+  {
+    id: "246",
+    topic: "Upholding Justice & Fair Witness · Al-An'aam",
+    category: "Justice",
+    surah: 6,
+    start: 149,
+    end: 150,
+    status: "queued"
+  },
+  {
+    id: "247",
+    topic: "Kindness to Family, Parents & Orphans · Al-An'aam",
+    category: "Family",
+    surah: 6,
+    start: 137,
+    end: 137,
+    status: "queued"
+  },
+  {
+    id: "248",
+    topic: "Humility & Gentle Speech · Hud",
+    category: "Ethics",
+    surah: 11,
+    start: 23,
+    end: 23,
+    status: "queued"
+  },
+  {
+    id: "249",
+    topic: "Signs of Allah in Creation · Aal-i-Imraan",
+    category: "Wisdom",
+    surah: 3,
+    start: 189,
+    end: 190,
+    status: "queued"
+  },
+  {
+    id: "250",
+    topic: "Preparing for the Eternal Home · Aal-i-Imraan",
+    category: "Reflection",
+    surah: 3,
+    start: 197,
+    end: 198,
+    status: "queued"
+  },
+  {
+    id: "251",
+    topic: "Patience & Perseverance in Trial · Hud",
+    category: "Patience",
+    surah: 11,
+    start: 49,
+    end: 49,
+    status: "queued"
+  },
+  {
+    id: "252",
+    topic: "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 129,
+    end: 129,
+    status: "queued"
+  },
+  {
+    id: "253",
+    topic: "Placing Complete Trust in Allah · Aal-i-Imraan",
+    category: "Hope",
+    surah: 3,
+    start: 124,
+    end: 124,
+    status: "queued"
+  },
+  {
+    id: "254",
+    topic: "Recognizing the Blessings of Allah · An-Nisaa",
+    category: "Gratitude",
+    surah: 4,
+    start: 94,
+    end: 94,
+    status: "queued"
+  },
+  {
+    id: "255",
+    topic: "Calling Upon Your Lord in Sincerity · An-Nisaa",
+    category: "Prayer",
+    surah: 4,
+    start: 75,
+    end: 75,
+    status: "queued"
+  },
+  {
+    id: "256",
+    topic: "Upholding Justice & Fair Witness · Al-An'aam",
+    category: "Justice",
+    surah: 6,
+    start: 152,
+    end: 152,
+    status: "queued"
+  },
+  {
+    id: "257",
+    topic: "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    category: "Family",
+    surah: 7,
+    start: 26,
+    end: 26,
+    status: "queued"
+  },
+  {
+    id: "258",
+    topic: "Humility & Gentle Speech · Ibrahim",
+    category: "Ethics",
+    surah: 14,
+    start: 24,
+    end: 24,
+    status: "queued"
+  },
+  {
+    id: "259",
+    topic: "Reflecting Upon Quranic Wisdom · An-Nisaa",
+    category: "Wisdom",
+    surah: 4,
+    start: 46,
+    end: 46,
+    status: "queued"
+  },
+  {
+    id: "260",
+    topic: "Preparing for the Eternal Home · An-Nisaa",
+    category: "Reflection",
+    surah: 4,
+    start: 13,
+    end: 13,
+    status: "queued"
+  },
+  {
+    id: "261",
+    topic: "Patience & Perseverance in Trial · Hud",
+    category: "Patience",
+    surah: 11,
+    start: 106,
+    end: 107,
+    status: "queued"
+  },
+  {
+    id: "262",
+    topic: "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 135,
+    end: 135,
+    status: "queued"
+  },
+  {
+    id: "263",
+    topic: "Comfort, Courage & Freedom from Grief · Aal-i-Imraan",
+    category: "Hope",
+    surah: 3,
+    start: 138,
+    end: 139,
+    status: "queued"
+  },
+  {
+    id: "264",
+    topic: "Generosity & Spending for Good · An-Nisaa",
+    category: "Gratitude",
+    surah: 4,
+    start: 114,
+    end: 114,
+    status: "queued"
+  },
+  {
+    id: "265",
+    topic: "Devotion, Prayer & Remembrance · An-Nisaa",
+    category: "Prayer",
+    surah: 4,
+    start: 103,
+    end: 103,
+    status: "queued"
+  },
+  {
+    id: "266",
+    topic: "Honesty in Trusts, Weights & Dealings · Al-A'raaf",
+    category: "Justice",
+    surah: 7,
+    start: 85,
+    end: 85,
+    status: "queued"
+  },
+  {
+    id: "267",
+    topic: "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    category: "Family",
+    surah: 7,
+    start: 27,
+    end: 27,
+    status: "queued"
+  },
+  {
+    id: "268",
+    topic: "Warning Against Arrogance & Pride · An-Nahl",
+    category: "Ethics",
+    surah: 16,
+    start: 22,
+    end: 23,
+    status: "queued"
+  },
+  {
+    id: "269",
+    topic: "Reflecting Upon Quranic Wisdom · An-Nisaa",
+    category: "Wisdom",
+    surah: 4,
+    start: 78,
+    end: 78,
+    status: "queued"
+  },
+  {
+    id: "270",
+    topic: "Preparing for the Eternal Home · An-Nisaa",
+    category: "Reflection",
+    surah: 4,
+    start: 74,
+    end: 74,
+    status: "queued"
+  },
+  {
+    id: "271",
+    topic: "Patience & Perseverance in Trial · Hud",
+    category: "Patience",
+    surah: 11,
+    start: 108,
+    end: 108,
+    status: "queued"
+  },
+  {
+    id: "272",
+    topic: "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 136,
+    end: 136,
+    status: "queued"
+  },
+  {
+    id: "273",
+    topic: "Placing Complete Trust in Allah · Aal-i-Imraan",
+    category: "Hope",
+    surah: 3,
+    start: 160,
+    end: 160,
+    status: "queued"
+  },
+  {
+    id: "274",
+    topic: "Gratitude for Allah's Countless Favors · An-Nisaa",
+    category: "Gratitude",
+    surah: 4,
+    start: 147,
+    end: 148,
+    status: "queued"
+  },
+  {
+    id: "275",
+    topic: "Calling Upon Your Lord in Sincerity · An-Nisaa",
+    category: "Prayer",
+    surah: 4,
+    start: 117,
+    end: 118,
+    status: "queued"
+  },
+  {
+    id: "276",
+    topic: "Upholding Justice & Fair Witness · Al-A'raaf",
+    category: "Justice",
+    surah: 7,
+    start: 181,
+    end: 182,
+    status: "queued"
+  },
+  {
+    id: "277",
+    topic: "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    category: "Family",
+    surah: 7,
+    start: 31,
+    end: 31,
+    status: "queued"
+  },
+  {
+    id: "278",
+    topic: "Humility & Gentle Speech · Taa-Haa",
+    category: "Ethics",
+    surah: 20,
+    start: 43,
+    end: 44,
+    status: "queued"
+  },
+  {
+    id: "279",
+    topic: "Walking in the Light of Guidance · An-Nisaa",
+    category: "Wisdom",
+    surah: 4,
+    start: 88,
+    end: 88,
+    status: "queued"
+  },
+  {
+    id: "280",
+    topic: "Preparing for the Eternal Home · An-Nisaa",
+    category: "Reflection",
+    surah: 4,
+    start: 87,
+    end: 87,
+    status: "queued"
+  },
+  {
+    id: "281",
+    topic: "Patience & Perseverance in Trial · Hud",
+    category: "Patience",
+    surah: 11,
+    start: 115,
+    end: 116,
+    status: "queued"
+  },
+  {
+    id: "282",
+    topic: "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 147,
+    end: 147,
+    status: "queued"
+  },
+  {
+    id: "283",
+    topic: "Placing Complete Trust in Allah · Aal-i-Imraan",
+    category: "Hope",
+    surah: 3,
+    start: 173,
+    end: 173,
+    status: "queued"
+  },
+  {
+    id: "284",
+    topic: "Recognizing the Blessings of Allah · An-Nisaa",
+    category: "Gratitude",
+    surah: 4,
+    start: 173,
+    end: 173,
+    status: "queued"
+  },
+  {
+    id: "285",
+    topic: "Devotion, Prayer & Remembrance · Al-Maaida",
+    category: "Prayer",
+    surah: 5,
+    start: 12,
+    end: 12,
+    status: "queued"
+  },
+  {
+    id: "286",
+    topic: "Honesty in Trusts, Weights & Dealings · Al-Anfaal",
+    category: "Justice",
+    surah: 8,
+    start: 27,
+    end: 28,
+    status: "queued"
+  },
+  {
+    id: "287",
+    topic: "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    category: "Family",
+    surah: 7,
+    start: 35,
+    end: 35,
+    status: "queued"
+  },
+  {
+    id: "288",
+    topic: "Humility & Gentle Speech · Taa-Haa",
+    category: "Ethics",
+    surah: 20,
+    start: 111,
+    end: 112,
+    status: "queued"
+  },
+  {
+    id: "289",
+    topic: "Walking in the Light of Guidance · An-Nisaa",
+    category: "Wisdom",
+    surah: 4,
+    start: 115,
+    end: 115,
+    status: "queued"
+  },
+  {
+    id: "290",
+    topic: "Every Soul Meets the Good It Earned · An-Nisaa",
+    category: "Reflection",
+    surah: 4,
+    start: 93,
+    end: 93,
+    status: "queued"
+  },
+  {
+    id: "291",
+    topic: "Remaining Steadfast Upon Faith · Hud",
+    category: "Patience",
+    surah: 11,
+    start: 120,
+    end: 120,
+    status: "queued"
+  },
+  {
+    id: "292",
+    topic: "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 155,
+    end: 155,
+    status: "queued"
+  },
+  {
+    id: "293",
+    topic: "Allah's Provision from Unexpected Sources · An-Nisaa",
+    category: "Hope",
+    surah: 4,
+    start: 5,
+    end: 5,
+    status: "queued"
+  },
+  {
+    id: "294",
+    topic: "Recognizing the Blessings of Allah · Al-Maaida",
+    category: "Gratitude",
+    surah: 5,
+    start: 7,
+    end: 7,
+    status: "queued"
+  },
+  {
+    id: "295",
+    topic: "Devotion, Prayer & Remembrance · Al-Maaida",
+    category: "Prayer",
+    surah: 5,
+    start: 55,
+    end: 55,
+    status: "queued"
+  },
+  {
+    id: "296",
+    topic: "Upholding Justice & Fair Witness · Yunus",
+    category: "Justice",
+    surah: 10,
+    start: 4,
+    end: 4,
+    status: "queued"
+  },
+  {
+    id: "297",
+    topic: "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    category: "Family",
+    surah: 7,
+    start: 104,
+    end: 105,
+    status: "queued"
+  },
+  {
+    id: "298",
+    topic: "Humility & Gentle Speech · Al-Hajj",
+    category: "Ethics",
+    surah: 22,
+    start: 54,
+    end: 54,
+    status: "queued"
+  },
+  {
+    id: "299",
+    topic: "Walking in the Light of Guidance · Al-Maaida",
+    category: "Wisdom",
+    surah: 5,
+    start: 15,
+    end: 15,
+    status: "queued"
+  },
+  {
+    id: "300",
+    topic: "Preparing for the Eternal Home · An-Nisaa",
+    category: "Reflection",
+    surah: 4,
+    start: 109,
+    end: 109,
+    status: "queued"
+  },
+  {
+    id: "301",
+    topic: "Patience & Perseverance in Trial · Yusuf",
+    category: "Patience",
+    surah: 12,
+    start: 18,
+    end: 18,
+    status: "queued"
+  },
+  {
+    id: "302",
+    topic: "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 157,
+    end: 157,
+    status: "queued"
+  },
+  {
+    id: "303",
+    topic: "Allah's Provision from Unexpected Sources · An-Nisaa",
+    category: "Hope",
+    surah: 4,
+    start: 8,
+    end: 8,
+    status: "queued"
+  },
+  {
+    id: "304",
+    topic: "Recognizing the Blessings of Allah · Al-Maaida",
+    category: "Gratitude",
+    surah: 5,
+    start: 20,
+    end: 20,
+    status: "queued"
+  },
+  {
+    id: "305",
+    topic: "Calling Upon Your Lord in Sincerity · Al-Maaida",
+    category: "Prayer",
+    surah: 5,
+    start: 84,
+    end: 84,
+    status: "queued"
+  },
+  {
+    id: "306",
+    topic: "Upholding Justice & Fair Witness · Yunus",
+    category: "Justice",
+    surah: 10,
+    start: 61,
+    end: 61,
+    status: "queued"
+  },
+  {
+    id: "307",
+    topic: "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    category: "Family",
+    surah: 7,
+    start: 137,
+    end: 137,
+    status: "queued"
+  },
+  {
+    id: "308",
+    topic: "Warning Against Arrogance & Pride · Al-Muminoon",
+    category: "Ethics",
+    surah: 23,
+    start: 46,
+    end: 47,
+    status: "queued"
+  },
+  {
+    id: "309",
+    topic: "Walking in the Light of Guidance · Al-Maaida",
+    category: "Wisdom",
+    surah: 5,
+    start: 16,
+    end: 16,
+    status: "queued"
+  },
+  {
+    id: "310",
+    topic: "Preparing for the Eternal Home · An-Nisaa",
+    category: "Reflection",
+    surah: 4,
+    start: 121,
+    end: 122,
+    status: "queued"
+  },
+  {
+    id: "311",
+    topic: "Patience & Perseverance in Trial · Yusuf",
+    category: "Patience",
+    surah: 12,
+    start: 82,
+    end: 83,
+    status: "queued"
+  },
+  {
+    id: "312",
+    topic: "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 158,
+    end: 159,
+    status: "queued"
+  },
+  {
+    id: "313",
+    topic: "Allah's Provision from Unexpected Sources · An-Nisaa",
+    category: "Hope",
+    surah: 4,
+    start: 39,
+    end: 39,
+    status: "queued"
+  },
+  {
+    id: "314",
+    topic: "Generosity & Spending for Good · Al-Maaida",
+    category: "Gratitude",
+    surah: 5,
+    start: 45,
+    end: 45,
+    status: "queued"
+  },
+  {
+    id: "315",
+    topic: "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    category: "Prayer",
+    surah: 6,
+    start: 27,
+    end: 27,
+    status: "queued"
+  },
+  {
+    id: "316",
+    topic: "Upholding Justice & Fair Witness · Hud",
+    category: "Justice",
+    surah: 11,
+    start: 18,
+    end: 18,
+    status: "queued"
+  },
+  {
+    id: "317",
+    topic: "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    category: "Family",
+    surah: 7,
+    start: 138,
+    end: 138,
+    status: "queued"
+  },
+  {
+    id: "318",
+    topic: "Humility & Gentle Speech · Ash-Shu'araa",
+    category: "Ethics",
+    surah: 26,
+    start: 2,
+    end: 4,
+    status: "queued"
+  },
+  {
+    id: "319",
+    topic: "Walking in the Light of Guidance · Al-Maaida",
+    category: "Wisdom",
+    surah: 5,
+    start: 46,
+    end: 46,
+    status: "queued"
+  },
+  {
+    id: "320",
+    topic: "Preparing for the Eternal Home · An-Nisaa",
+    category: "Reflection",
+    surah: 4,
+    start: 134,
+    end: 134,
+    status: "queued"
+  },
+  {
+    id: "321",
+    topic: "Patience & Perseverance in Trial · Ibrahim",
+    category: "Patience",
+    surah: 14,
+    start: 5,
+    end: 5,
+    status: "queued"
+  },
+  {
+    id: "322",
+    topic: "Divine Forgiveness & Turning Back to Allah · Aal-i-Imraan",
+    category: "Mercy",
+    surah: 3,
+    start: 192,
+    end: 193,
+    status: "queued"
+  },
+  {
+    id: "323",
+    topic: "Placing Complete Trust in Allah · An-Nisaa",
+    category: "Hope",
+    surah: 4,
+    start: 50,
+    end: 51,
+    status: "queued"
+  },
+  {
+    id: "324",
+    topic: "Recognizing the Blessings of Allah · Al-Maaida",
+    category: "Gratitude",
+    surah: 5,
+    start: 54,
+    end: 54,
+    status: "queued"
+  },
+  {
+    id: "325",
+    topic: "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    category: "Prayer",
+    surah: 6,
+    start: 29,
+    end: 30,
+    status: "queued"
+  },
+  {
+    id: "326",
+    topic: "Honesty in Trusts, Weights & Dealings · Hud",
+    category: "Justice",
+    surah: 11,
+    start: 83,
+    end: 84,
+    status: "queued"
+  },
+  {
+    id: "327",
+    topic: "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    category: "Family",
+    surah: 7,
+    start: 141,
+    end: 141,
+    status: "queued"
+  },
+  {
+    id: "328",
+    topic: "Humility & Gentle Speech · An-Naml",
+    category: "Ethics",
+    surah: 27,
+    start: 87,
+    end: 87,
+    status: "queued"
+  },
+  {
+    id: "329",
+    topic: "Reflecting Upon Quranic Wisdom · Al-Maaida",
+    category: "Wisdom",
+    surah: 5,
+    start: 58,
+    end: 58,
+    status: "queued"
+  },
+  {
+    id: "330",
+    topic: "Preparing for the Eternal Home · An-Nisaa",
+    category: "Reflection",
+    surah: 4,
+    start: 141,
+    end: 141,
+    status: "queued"
+  },
+  {
+    id: "331",
+    topic: "Patience & Perseverance in Trial · Ibrahim",
+    category: "Patience",
+    surah: 14,
+    start: 12,
+    end: 12,
+    status: "queued"
+  },
+  {
+    id: "332",
+    topic: "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    category: "Mercy",
+    surah: 4,
+    start: 16,
+    end: 16,
+    status: "queued"
+  },
+  {
+    id: "333",
+    topic: "Placing Complete Trust in Allah · An-Nisaa",
+    category: "Hope",
+    surah: 4,
+    start: 55,
+    end: 56,
+    status: "queued"
+  },
+  {
+    id: "334",
+    topic: "Gratitude for Allah's Countless Favors · Al-An'aam",
+    category: "Gratitude",
+    surah: 6,
+    start: 53,
+    end: 53,
+    status: "queued"
+  },
+  {
+    id: "335",
+    topic: "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    category: "Prayer",
+    surah: 6,
+    start: 40,
+    end: 40,
+    status: "queued"
+  },
+  {
+    id: "336",
+    topic: "Upholding Justice & Fair Witness · Hud",
+    category: "Justice",
+    surah: 11,
+    start: 85,
+    end: 85,
+    status: "queued"
+  },
+  {
+    id: "337",
+    topic: "Kindness to Family, Parents & Orphans · Al-A'raaf",
+    category: "Family",
+    surah: 7,
+    start: 172,
+    end: 172,
+    status: "queued"
+  },
+  {
+    id: "338",
+    topic: "Warning Against Arrogance & Pride · Al-Qasas",
+    category: "Ethics",
+    surah: 28,
+    start: 39,
+    end: 39,
+    status: "queued"
+  },
+  {
+    id: "339",
+    topic: "Reflecting Upon Quranic Wisdom · Al-Maaida",
+    category: "Wisdom",
+    surah: 5,
+    start: 102,
+    end: 103,
+    status: "queued"
+  },
+  {
+    id: "340",
+    topic: "Preparing for the Eternal Home · Al-Maaida",
+    category: "Reflection",
+    surah: 5,
+    start: 14,
+    end: 14,
+    status: "queued"
+  },
+  {
+    id: "341",
+    topic: "Patience & Perseverance in Trial · Ibrahim",
+    category: "Patience",
+    surah: 14,
+    start: 20,
+    end: 21,
+    status: "queued"
+  },
+  {
+    id: "342",
+    topic: "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    category: "Mercy",
+    surah: 4,
+    start: 17,
+    end: 17,
+    status: "queued"
+  },
+  {
+    id: "343",
+    topic: "Placing Complete Trust in Allah · An-Nisaa",
+    category: "Hope",
+    surah: 4,
+    start: 70,
+    end: 71,
+    status: "queued"
+  },
+  {
+    id: "344",
+    topic: "Gratitude for Allah's Countless Favors · Al-An'aam",
+    category: "Gratitude",
+    surah: 6,
+    start: 63,
+    end: 63,
+    status: "queued"
+  },
+  {
+    id: "345",
+    topic: "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    category: "Prayer",
+    surah: 6,
+    start: 41,
+    end: 41,
+    status: "queued"
+  },
+  {
+    id: "346",
+    topic: "Upholding Justice & Fair Witness · Yusuf",
+    category: "Justice",
+    surah: 12,
+    start: 26,
+    end: 26,
+    status: "queued"
+  },
+  {
+    id: "347",
+    topic: "Kindness to Family, Parents & Orphans · Al-Anfaal",
+    category: "Family",
+    surah: 8,
+    start: 41,
+    end: 41,
+    status: "queued"
+  },
+  {
+    id: "348",
+    topic: "Warning Against Arrogance & Pride · Al-Ankaboot",
+    category: "Ethics",
+    surah: 29,
+    start: 39,
+    end: 39,
+    status: "queued"
+  },
+  {
+    id: "349",
+    topic: "Signs of Allah in Creation · Al-Maaida",
+    category: "Wisdom",
+    surah: 5,
+    start: 120,
+    end: 120,
+    status: "queued"
+  },
+  {
+    id: "350",
+    topic: "Every Soul Meets the Good It Earned · Al-Maaida",
+    category: "Reflection",
+    surah: 5,
+    start: 29,
+    end: 29,
+    status: "queued"
+  },
+  {
+    id: "351",
+    topic: "Remaining Steadfast Upon Faith · Ibrahim",
+    category: "Patience",
+    surah: 14,
+    start: 26,
+    end: 27,
+    status: "queued"
+  },
+  {
+    id: "352",
+    topic: "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    category: "Mercy",
+    surah: 4,
+    start: 18,
+    end: 18,
+    status: "queued"
+  },
+  {
+    id: "353",
+    topic: "Placing Complete Trust in Allah · An-Nisaa",
+    category: "Hope",
+    surah: 4,
+    start: 79,
+    end: 79,
+    status: "queued"
+  },
+  {
+    id: "354",
+    topic: "Gratitude for Allah's Countless Favors · Al-A'raaf",
+    category: "Gratitude",
+    surah: 7,
+    start: 10,
+    end: 11,
+    status: "queued"
+  },
+  {
+    id: "355",
+    topic: "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    category: "Prayer",
+    surah: 6,
+    start: 52,
+    end: 52,
+    status: "queued"
+  },
+  {
+    id: "356",
+    topic: "Honesty in Trusts, Weights & Dealings · Yusuf",
+    category: "Justice",
+    surah: 12,
+    start: 59,
+    end: 59,
+    status: "queued"
+  },
+  {
+    id: "357",
+    topic: "Kindness to Family, Parents & Orphans · At-Tawba",
+    category: "Family",
+    surah: 9,
+    start: 24,
+    end: 24,
+    status: "queued"
+  },
+  {
+    id: "358",
+    topic: "Warning Against Arrogance & Pride · Luqman",
+    category: "Ethics",
+    surah: 31,
+    start: 18,
+    end: 18,
+    status: "queued"
+  },
+  {
+    id: "359",
+    topic: "Signs of Allah in Creation · Al-An'aam",
+    category: "Wisdom",
+    surah: 6,
+    start: 1,
+    end: 1,
+    status: "queued"
+  },
+  {
+    id: "360",
+    topic: "Every Soul Meets the Good It Earned · Al-Maaida",
+    category: "Reflection",
+    surah: 5,
+    start: 37,
+    end: 38,
+    status: "queued"
+  },
+  {
+    id: "361",
+    topic: "Remaining Steadfast Upon Faith · An-Nahl",
+    category: "Patience",
+    surah: 16,
+    start: 94,
+    end: 94,
+    status: "queued"
+  },
+  {
+    id: "362",
+    topic: "Divine Forgiveness & Turning Back to Allah · An-Nisaa",
+    category: "Mercy",
+    surah: 4,
+    start: 26,
+    end: 26,
+    status: "queued"
+  },
+  {
+    id: "363",
+    topic: "Placing Complete Trust in Allah · An-Nisaa",
+    category: "Hope",
+    surah: 4,
+    start: 81,
+    end: 81,
+    status: "queued"
+  },
+  {
+    id: "364",
+    topic: "Recognizing the Blessings of Allah · Al-A'raaf",
+    category: "Gratitude",
+    surah: 7,
+    start: 39,
+    end: 39,
+    status: "queued"
+  },
+  {
+    id: "365",
+    topic: "Calling Upon Your Lord in Sincerity · Al-An'aam",
+    category: "Prayer",
+    surah: 6,
+    start: 55,
+    end: 56,
+    status: "queued"
+  }
+];
+
+    const THEMES = {
+      navy:     { top: "#111e30", mid: "#0c1727", bot: "#070e19", glow: "rgba(56, 189, 248, 0.14)" },
+      emerald:  { top: "#0c2620", mid: "#081b17", bot: "#05110e", glow: "rgba(52, 211, 153, 0.14)" },
+      slate:    { top: "#192036", mid: "#111626", bot: "#090c16", glow: "rgba(129, 140, 248, 0.14)" },
+      obsidian: { top: "#16181f", mid: "#0f1117", bot: "#08090d", glow: "rgba(226, 232, 240, 0.10)" }
+    };
+
+    const CHECKLIST_ITEMS = [
+      { id: "chk1", text: "Upload Milestone 1 An-Nasr Short as Unlisted to confirm 0 Content ID claims on Sheikh Al-Hudhaify", done: true },
+      { id: "chk2", text: "Verify verse-1 Bismillah auto-strip keeps screen Arabic aligned 1:1 with audio", done: true },
+      { id: "chk3", text: "Push automated repository to GitHub and enable GitHub Pages on /docs", done: false },
+      { id: "chk4", text: "Install Ayah Studio Android APK on phone and connect owner/repo feed", done: false }
+    ];
+
+    // Safe localStorage wrapper
+    function loadStore(key, fallback) {
+      try {
+        const raw = window.localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+    function saveStore(key, val) {
+      try {
+        window.localStorage.setItem(key, JSON.stringify(val));
+      } catch (e) {}
+    }
+
+    // Application State
+    const state = {
+      activeTab: "queue",
+      category: "All",
+      search: "",
+      topics: loadStore("ayah_topics_365_v2", INITIAL_TOPICS),
+      visibleLimit: 30,
+      transEdition: "en.sahih",
+      transLabel: "Saheeh International",
+      checklist: loadStore("ayah_chk_v1", CHECKLIST_ITEMS),
+      githubRepo: loadStore("ayah_repo_v1", ""),
+      activeTopicId: "001",
+      activeTitle: "Victory, Gratitude & Repentance",
+      surah: 110,
+      surahName: "An-Nasr",
+      verses: JSON.parse(JSON.stringify(PRELOADED_VERSES["110:1-3"])),
+      sourceVerses: JSON.parse(JSON.stringify(PRELOADED_VERSES["110:1-3"])),
+      slideIdx: 0,
+      stripBismillah: true,
+      reciter: "Hudhaify_128kbps",
+      theme: "navy",
+      fontScale: 1.0,
+      channelName: "Divine Guidance",
+      spokenEnglish: true,
+      showSafeZones: false,
+      isPlaying: false,
+      isRecording: false
+    };
+
+    let activeAudio = null;
+    let playbackAborted = false;
+    let toastTimer = null;
+
+    function showToast(msg) {
+      const box = document.getElementById("toastBox");
+      box.textContent = msg;
+      box.classList.remove("opacity-0");
+      box.classList.add("opacity-100");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.remove("opacity-100");
+        box.classList.add("opacity-0");
+      }, 2400);
+    }
+
+    function getSurahName(num) {
+      const found = SURAHS.find(s => s[0] === Number(num));
+      return found ? found[1] : "Surah " + num;
+    }
+
+    function getSurahMax(num) {
+      const found = SURAHS.find(s => s[0] === Number(num));
+      return found ? found[2] : 286;
+    }
+
+    function stripBismillahText(arText, surahNum, ayahNum) {
+      const clean = (arText || "").trim();
+      if (!state.stripBismillah || Number(surahNum) === 1 || Number(surahNum) === 9 || Number(ayahNum) !== 1) {
+        return clean;
+      }
+      const norm = clean.replace(/[\u064B-\u065F\u0670]/g, "").replace(/\u0671/g, "\u0627");
+      const normWords = norm.split(/\s+/);
+      const rawWords = clean.split(/\s+/);
+      if (rawWords.length > 4 && normWords[0].startsWith("بسم") && normWords[1].includes("الله")) {
+        return rawWords.slice(4).join(" ").trim();
+      }
+      return clean;
+    }
+
+    function buildYoutubeCaption(topicObj) {
+      const sName = getSurahName(topicObj.surah);
+      const ref = topicObj.start === topicObj.end
+        ? `${topicObj.surah}:${topicObj.start}`
+        : `${topicObj.surah}:${topicObj.start}-${topicObj.end}`;
+      const tagSurah = sName.replace(/[^a-zA-Z]/g, "");
+      return `${topicObj.topic} | Surah ${sName} (${ref}) #Shorts\n\n` +
+             `${topicObj.topic} — Surah ${sName} (${ref})\n` +
+             `Translation: ${state.transLabel}\n\n` +
+             `Please reflect and keep sharing.\n` +
+             `#Quran #QuranTranslation #DivineGuidance #${tagSurah} #IslamicShorts #Shorts`;
+    }
+
+    async function copyToClipboard(text, label) {
+      if (window.AndroidBridge && typeof window.AndroidBridge.copyText === "function") {
+        window.AndroidBridge.copyText(text);
+        showToast(label || "Copied to Android clipboard");
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(label || "Copied YouTube Title & Caption");
+      } catch (err) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+        showToast(label || "Copied YouTube Title & Caption");
+      }
+    }
+
+    // 1080x1920 Geometric Canvas Renderer
+    function drawShortCanvas() {
+      const canvas = document.getElementById("shortCanvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      const W = 1080, H = 1920;
+      const pal = THEMES[state.theme] || THEMES.navy;
+
+      // 1. Background gradient
+      const grad = ctx.createLinearGradient(0, 0, 0, H);
+      grad.addColorStop(0, pal.top);
+      grad.addColorStop(0.52, pal.mid);
+      grad.addColorStop(1, pal.bot);
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, W, H);
+
+      // Soft radial glow
+      const rad = ctx.createRadialGradient(W / 2, H * 0.44, 40, W / 2, H * 0.44, 720);
+      rad.addColorStop(0, pal.glow);
+      rad.addColorStop(1, "rgba(0,0,0,0)");
+      ctx.fillStyle = rad;
+      ctx.fillRect(0, 0, W, H);
+
+      // 2. Tiled 8-pointed Islamic geometric star lattice
+      ctx.strokeStyle = "rgba(203, 213, 225, 0.036)";
+      ctx.lineWidth = 1.5;
+      const step = 216;
+      for (let row = 0, gy = -60; gy < H + step; gy += step, row++) {
+        const offset = (row % 2 === 1) ? step / 2 : 0;
+        for (let gx = -60 + offset; gx < W + step; gx += step) {
+          drawOctagram(ctx, gx, gy, 84);
+        }
+      }
+
+      // 3. Top Rub el Hizb ornament
+      drawTopOrnament(ctx, W, 275);
+
+      // 4. Current Verse Arabic & English
+      const current = state.verses[state.slideIdx] || { ayah: 1, ar: "", en: "" };
+      const scale = Number(state.fontScale) || 1.0;
+
+      const arText = current.ar || "";
+      const enText = current.en || "";
+
+      const baseArSize = arText.length < 85 ? 70 : (arText.length < 165 ? 58 : 46);
+      const arPx = Math.round(baseArSize * scale);
+      const baseEnSize = enText.length < 120 ? 39 : (enText.length < 225 ? 34 : 29);
+      const enPx = Math.round(baseEnSize * scale);
+
+      ctx.textAlign = "center";
+      ctx.textBaseline = "top";
+
+      ctx.direction = "rtl";
+      ctx.font = `400 ${arPx}px AmiriQuranWeb, Amiri, "Noto Naskh Arabic", serif`;
+      const arLines = wrapCanvasText(ctx, arText, W - 210);
+
+      ctx.direction = "ltr";
+      ctx.font = `400 ${enPx}px Inter, -apple-system, sans-serif`;
+      const enLines = wrapCanvasText(ctx, enText, W - 230);
+
+      const arLineH = Math.round(arPx * 2.02);
+      const enLineH = Math.round(enPx * 1.48);
+      const gap = 72;
+      const totalH = arLines.length * arLineH + gap + enLines.length * enLineH;
+
+      const zoneTop = 360, zoneBottom = 1350;
+      let y = zoneTop + Math.max(0, (zoneBottom - zoneTop - totalH) / 2);
+
+      // Draw Arabic lines
+      ctx.direction = "rtl";
+      ctx.font = `400 ${arPx}px AmiriQuranWeb, Amiri, "Noto Naskh Arabic", serif`;
+      ctx.fillStyle = "rgba(248, 250, 252, 0.98)";
+      for (const line of arLines) {
+        ctx.fillText(line, W / 2, y);
+        y += arLineH;
+      }
+
+      y += gap - Math.round(arPx * 0.22);
+
+      // Draw Translation lines (LTR English or RTL Urdu)
+      const isUrdu = state.transEdition.startsWith("ur.");
+      ctx.direction = isUrdu ? "rtl" : "ltr";
+      ctx.font = isUrdu
+        ? `400 ${Math.round(enPx * 1.12)}px AmiriQuranWeb, "Noto Nastaliq Urdu", serif`
+        : `400 ${enPx}px Inter, -apple-system, sans-serif`;
+      ctx.fillStyle = "rgba(226, 232, 240, 0.93)";
+      for (const line of enLines) {
+        ctx.fillText(line, W / 2, y);
+        y += isUrdu ? Math.round(enLineH * 1.25) : enLineH;
+      }
+
+      // 5. Footer Reference & Channel Signature
+      ctx.direction = "ltr";
+      ctx.font = `600 26px Inter, sans-serif`;
+      ctx.fillStyle = "rgba(203, 213, 225, 0.84)";
+      const refStr = `${(state.surahName || getSurahName(state.surah)).toUpperCase()}  ·  ${state.surah}:${current.ayah}`;
+      ctx.fillText(refStr, W / 2, 1435);
+
+      ctx.font = `400 22px Inter, sans-serif`;
+      ctx.fillStyle = "rgba(148, 163, 184, 0.78)";
+      ctx.fillText(state.transLabel || "Saheeh International", W / 2, 1482);
+
+      if ((state.channelName || "").trim()) {
+        ctx.font = `500 20px Inter, sans-serif`;
+        ctx.fillStyle = "rgba(125, 211, 252, 0.62)";
+        ctx.fillText(state.channelName.trim(), W / 2, 1538);
+      }
+
+      // 6. Optional YouTube Shorts UI Safe-Area Guides
+      if (state.showSafeZones) {
+        ctx.save();
+        ctx.fillStyle = "rgba(239, 68, 68, 0.14)";
+        ctx.strokeStyle = "rgba(248, 113, 113, 0.55)";
+        ctx.setLineDash([10, 8]);
+        ctx.lineWidth = 2;
+        // Top status bar zone
+        ctx.fillRect(0, 0, W, 190);
+        ctx.strokeRect(4, 4, W - 8, 186);
+        // Right action rail (Like/Comment/Share)
+        ctx.fillRect(W - 150, 880, 150, 680);
+        ctx.strokeRect(W - 150, 880, 146, 680);
+        // Bottom title & subscribe zone
+        ctx.fillRect(0, 1600, W, 320);
+        ctx.strokeRect(4, 1600, W - 8, 316);
+
+        ctx.setLineDash([]);
+        ctx.fillStyle = "rgba(254, 202, 202, 0.92)";
+        ctx.font = "600 22px Inter, sans-serif";
+        ctx.fillText("SHORTS TOP UI CLEAR ZONE", W / 2, 95);
+        ctx.fillText("SHORTS CAPTION & CHANNEL OVERLAY ZONE", W / 2, 1740);
+        ctx.restore();
+      }
+    }
+
+    function drawOctagram(ctx, cx, cy, r) {
+      for (const rot of [0, Math.PI / 4]) {
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(rot);
+        const s = r * 0.70;
+        ctx.strokeRect(-s, -s, s * 2, s * 2);
+        ctx.restore();
+      }
+      ctx.beginPath();
+      for (let i = 0; i < 16; i++) {
+        const ang = (i * Math.PI) / 8;
+        const rad = (i % 2 === 0) ? r : r * 0.54;
+        const px = cx + rad * Math.cos(ang);
+        const py = cy + rad * Math.sin(ang);
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      }
+      ctx.closePath();
+      ctx.stroke();
+    }
+
+    function drawTopOrnament(ctx, W, y) {
+      const cx = W / 2;
+      ctx.strokeStyle = "rgba(209, 221, 237, 0.28)";
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.moveTo(cx - 172, y);
+      ctx.lineTo(cx - 38, y);
+      ctx.moveTo(cx + 38, y);
+      ctx.lineTo(cx + 172, y);
+      ctx.stroke();
+
+      ctx.strokeStyle = "rgba(226, 236, 248, 0.78)";
+      ctx.lineWidth = 2.1;
+      for (const rot of [0, Math.PI / 4]) {
+        ctx.save();
+        ctx.translate(cx, y);
+        ctx.rotate(rot);
+        ctx.strokeRect(-13, -13, 26, 26);
+        ctx.restore();
+      }
+      ctx.beginPath();
+      ctx.arc(cx, y, 4.5, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+
+    function wrapCanvasText(ctx, text, maxW) {
+      const words = (text || "").trim().split(/\s+/).filter(Boolean);
+      if (!words.length) return [""];
+      const lines = [];
+      let cur = [];
+      for (const w of words) {
+        const test = cur.concat(w).join(" ");
+        if (ctx.measureText(test).width <= maxW || cur.length === 0) {
+          cur.push(w);
+        } else {
+          lines.push(cur.join(" "));
+          cur = [w];
+        }
+      }
+      if (cur.length) lines.push(cur.join(" "));
+      return lines;
+    }
+
+    // Fetch passage from Al Quran Cloud (or instant verified cache)
+    async function loadPassage(surahNum, startAyah, endAyah, topicTitle, topicId) {
+      stopPlayback();
+      const sNum = Number(surahNum);
+      const maxA = getSurahMax(sNum);
+      const sAyah = Math.max(1, Math.min(Number(startAyah) || 1, maxA));
+      const eAyah = Math.max(sAyah, Math.min(Number(endAyah) || sAyah, Math.min(maxA, sAyah + 4)));
+      const cacheKey = `${sNum}:${sAyah}-${eAyah}`;
+
+      document.getElementById("playbackStatusLine").textContent = `Loading Surah ${getSurahName(sNum)} (${sAyah}–${eAyah})...`;
+
+      let fetchedVerses = null;
+      if (PRELOADED_VERSES[cacheKey] && state.stripBismillah && state.transEdition === "en.sahih") {
+        fetchedVerses = JSON.parse(JSON.stringify(PRELOADED_VERSES[cacheKey]));
+      } else {
+        try {
+          const url = `https://api.alquran.cloud/v1/surah/${sNum}/editions/quran-simple-enhanced,${state.transEdition}`;
+          const res = await fetch(url);
+          if (!res.ok) throw new Error("API status " + res.status);
+          const payload = await res.json();
+          const arList = payload.data[0].ayahs;
+          const enList = payload.data[1].ayahs;
+          fetchedVerses = [];
+          for (let a = sAyah; a <= eAyah; a++) {
+            const rawAr = arList[a - 1].text;
+            const cleanAr = stripBismillahText(rawAr, sNum, a);
+            const cleanEn = (enList[a - 1].text || "").replace(/\[|\]/g, "").trim();
+            fetchedVerses.push({ ayah: a, ar: cleanAr, en: cleanEn });
+          }
+        } catch (err) {
+          if (PRELOADED_VERSES[cacheKey]) {
+            fetchedVerses = JSON.parse(JSON.stringify(PRELOADED_VERSES[cacheKey]));
+          } else {
+            showToast("Offline or API unreachable — showing cached passage");
+            document.getElementById("playbackStatusLine").textContent = "Could not reach api.alquran.cloud; using cached passage.";
+            return;
+          }
+        }
+      }
+
+      state.surah = sNum;
+      state.surahName = getSurahName(sNum);
+      state.verses = fetchedVerses;
+      state.sourceVerses = JSON.parse(JSON.stringify(fetchedVerses));
+      state.slideIdx = 0;
+      state.activeTitle = topicTitle || `Surah ${state.surahName} (${sAyah}-${eAyah})`;
+      state.activeTopicId = topicId || "Custom";
+
+      syncStudioInputs();
+      drawShortCanvas();
+      showToast(`Loaded ${state.surahName} ${sAyah}${eAyah > sAyah ? "–" + eAyah : ""}`);
+    }
+
+    // Sequential Audio Preview (Arabic Recitation -> Spoken English Translation -> Next Verse)
+    function stopPlayback() {
+      playbackAborted = true;
+      state.isPlaying = false;
+      if (activeAudio) {
+        try { activeAudio.pause(); activeAudio.src = ""; } catch (e) {}
+        activeAudio = null;
+      }
+      if ("speechSynthesis" in window) {
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+      }
+      document.getElementById("playBtnLabel").textContent = "Preview Passage";
+      document.getElementById("playbackProgressBar").style.width = "0%";
+    }
+
+    function playSingleAudioUrl(url) {
+      return new Promise((resolve) => {
+        if (playbackAborted) return resolve(false);
+        const audio = new Audio();
+        audio.crossOrigin = "anonymous";
+        activeAudio = audio;
+        audio.onended = () => resolve(true);
+        audio.onerror = () => resolve(false);
+        audio.src = url;
+        const p = audio.play();
+        if (p && typeof p.catch === "function") {
+          p.catch(() => resolve(false));
+        }
+      });
+    }
+
+    function speakEnglishLine(text) {
+      return new Promise((resolve) => {
+        if (playbackAborted || !state.spokenEnglish || !("speechSynthesis" in window)) {
+          return resolve();
+        }
+        try {
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(text);
+          u.lang = state.transEdition.startsWith("ur.") ? "ur-PK" : "en-US";
+          u.rate = 0.92;
+          u.onend = () => resolve();
+          u.onerror = () => resolve();
+          window.speechSynthesis.speak(u);
+        } catch (e) {
+          resolve();
+        }
+      });
+    }
+
+    function waitMs(ms) {
+      return new Promise(r => setTimeout(r, ms));
+    }
+
+    async function playFullPassage(recordStream) {
+      if (state.isPlaying) {
+        stopPlayback();
+        return;
+      }
+      playbackAborted = false;
+      state.isPlaying = true;
+      document.getElementById("playBtnLabel").textContent = "Stop Preview";
+
+      const total = state.verses.length;
+      for (let i = 0; i < total; i++) {
+        if (playbackAborted) break;
+        state.slideIdx = i;
+        syncSlideControls();
+        drawShortCanvas();
+        document.getElementById("playbackProgressBar").style.width = `${Math.round(((i + 0.4) / total) * 100)}%`;
+
+        const v = state.verses[i];
+        const padS = String(state.surah).padStart(3, "0");
+        const padA = String(v.ayah).padStart(3, "0");
+        const mp3Url = `https://everyayah.com/data/${state.reciter}/${padS}${padA}.mp3`;
+
+        document.getElementById("playbackStatusLine").textContent = `Reciting ${state.surahName} ${state.surah}:${v.ayah} (${i + 1}/${total})...`;
+        const ok = await playSingleAudioUrl(mp3Url);
+        if (playbackAborted) break;
+        if (!ok) {
+          document.getElementById("playbackStatusLine").textContent = `Previewing slide ${i + 1}/${total} (audio stream blocked or offline)`;
+          await waitMs(1800);
+        } else {
+          await waitMs(380);
+        }
+
+        if (playbackAborted) break;
+        if (state.spokenEnglish) {
+          document.getElementById("playbackStatusLine").textContent = `Speaking English translation (${i + 1}/${total})...`;
+          await speakEnglishLine(v.en);
+          await waitMs(520);
+        }
+        document.getElementById("playbackProgressBar").style.width = `${Math.round(((i + 1) / total) * 100)}%`;
+      }
+
+      state.isPlaying = false;
+      document.getElementById("playBtnLabel").textContent = "Preview Passage";
+      if (!playbackAborted && !recordStream) {
+        document.getElementById("playbackStatusLine").textContent = "Passage preview complete · Zero frame drift";
+      }
+    }
+
+    // Export 1080x1920 PNG (supports both Browser & Native Android APK bridge)
+    function exportCurrentPng() {
+      drawShortCanvas();
+      const canvas = document.getElementById("shortCanvas");
+      const v = state.verses[state.slideIdx] || { ayah: 1 };
+      const fname = `ayah_studio_${state.surah}_${v.ayah}.png`;
+      const dataUrl = canvas.toDataURL("image/png");
+
+      if (window.AndroidBridge && typeof window.AndroidBridge.saveBase64File === "function") {
+        window.AndroidBridge.saveBase64File(dataUrl, fname, "image/png");
+        showToast("Saved 1080×1920 PNG to Android Downloads");
+        return;
+      }
+      const a = document.createElement("a");
+      a.href = dataUrl;
+      a.download = fname;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      showToast("Downloaded 1080×1920 PNG");
+    }
+
+    // Export WebM/MP4 Video clip directly from canvas sequence
+    async function exportQuickVideoClip() {
+      if (state.isRecording) return;
+      const canvas = document.getElementById("shortCanvas");
+      if (typeof canvas.captureStream !== "function" || typeof MediaRecorder === "undefined") {
+        showToast("Use GitHub Actions Cloud Queue for full MP4 export on this device");
+        return;
+      }
+      stopPlayback();
+      state.isRecording = true;
+      const btnLbl = document.getElementById("recordBtnLabel");
+      btnLbl.textContent = "Recording...";
+
+      const mime = MediaRecorder.isTypeSupported("video/mp4")
+        ? "video/mp4"
+        : (MediaRecorder.isTypeSupported("video/webm;codecs=vp9") ? "video/webm;codecs=vp9" : "video/webm");
+      const ext = mime.includes("mp4") ? "mp4" : "webm";
+
+      const canvasStream = canvas.captureStream(30);
+      let audioCtx = null;
+      let destNode = null;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) {
+          audioCtx = new AC();
+          destNode = audioCtx.createMediaStreamDestination();
+          destNode.stream.getAudioTracks().forEach(t => canvasStream.addTrack(t));
+        }
+      } catch (e) {}
+
+      const chunks = [];
+      const rec = new MediaRecorder(canvasStream, { mimeType: mime });
+      rec.ondataavailable = (e) => { if (e.data && e.data.size > 0) chunks.push(e.data); };
+      const donePromise = new Promise(resolve => { rec.onstop = resolve; });
+      rec.start();
+
+      // Step through every verse, streaming & muxing recitation audio when reachable
+      for (let i = 0; i < state.verses.length; i++) {
+        state.slideIdx = i;
+        syncSlideControls();
+        drawShortCanvas();
+        const v = state.verses[i];
+        const padS = String(state.surah).padStart(3, "0");
+        const padA = String(v.ayah).padStart(3, "0");
+        const mp3Url = `https://everyayah.com/data/${state.reciter}/${padS}${padA}.mp3`;
+        document.getElementById("playbackStatusLine").textContent = `Recording verse ${i + 1}/${state.verses.length}...`;
+
+        let muxedOk = false;
+        if (audioCtx && destNode) {
+          muxedOk = await new Promise((resolve) => {
+            const el = new Audio();
+            el.crossOrigin = "anonymous";
+            el.src = mp3Url;
+            let settled = false;
+            const finish = (ok) => { if (!settled) { settled = true; resolve(ok); } };
+            el.onended = () => finish(true);
+            el.onerror = () => finish(false);
+            try {
+              const srcNode = audioCtx.createMediaElementSource(el);
+              srcNode.connect(destNode);
+              srcNode.connect(audioCtx.destination);
+              const pr = el.play();
+              if (pr && pr.catch) pr.catch(() => finish(false));
+            } catch (err) {
+              finish(false);
+            }
+          });
+        }
+        const holdIterations = muxedOk ? 6 : 16;
+        for (let f = 0; f < holdIterations; f++) {
+          drawShortCanvas();
+          await waitMs(200);
+        }
+      }
+      rec.stop();
+      await donePromise;
+      if (audioCtx) { try { audioCtx.close(); } catch (e) {} }
+
+      const blob = new Blob(chunks, { type: mime });
+      const fname = `ayah_short_${state.surah}_${state.verses[0].ayah}.${ext}`;
+
+      if (window.AndroidBridge && typeof window.AndroidBridge.saveBase64File === "function") {
+        const reader = new FileReader();
+        reader.onloadend = () => {
+          window.AndroidBridge.saveBase64File(reader.result, fname, mime);
+          showToast("Saved Short clip to Android Downloads");
+        };
+        reader.readAsDataURL(blob);
+      } else {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = fname;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 4000);
+        showToast(`Exported visual Short (${fname}) — use Cloud Queue for muxed FFmpeg MP4`);
+      }
+
+      state.isRecording = false;
+      btnLbl.textContent = "Export Short Clip";
+    }
+
+    // UI Rendering Functions
+    function renderTabs() {
+      const views = ["queue", "studio", "sync"];
+      views.forEach(v => {
+        const el = document.getElementById("view-" + v);
+        if (el) el.classList.toggle("hidden", state.activeTab !== v);
+      });
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        const active = btn.getAttribute("data-nav") === state.activeTab;
+        btn.className = btn.closest("header")
+          ? `nav-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition flex items-center gap-1.5 ${active ? "bg-sky-500 text-slate-950 font-semibold" : "text-slate-300 hover:text-white hover:bg-slate-800/70"}`
+          : `nav-btn flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[11px] font-medium ${active ? "text-sky-400 bg-sky-500/10" : "text-slate-400"}`;
+      });
+    }
+
+    function renderCategoryPills() {
+      const cats = ["All", "Patience", "Hope", "Gratitude", "Mercy", "Prayer", "Family", "Justice", "Ethics", "Wisdom", "Reflection"];
+      const box = document.getElementById("categoryPills");
+      box.innerHTML = cats.map(c => {
+        const active = state.category === c;
+        return `<button type="button" data-cat="${c}" class="px-3 py-1.5 rounded-xl text-xs font-medium shrink-0 transition ${
+          active
+            ? "bg-sky-500 text-slate-950 font-semibold"
+            : "bg-slate-900/80 text-slate-300 border border-slate-800 hover:border-slate-700"
+        }">${c}</button>`;
+      }).join("");
+    }
+
+    function renderTopicList() {
+      const q = state.search.trim().toLowerCase();
+      const filtered = state.topics.filter(t => {
+        if (state.category !== "All" && t.category !== state.category) return false;
+        if (!q) return true;
+        const sName = getSurahName(t.surah).toLowerCase();
+        const ref = `${t.surah}:${t.start}-${t.end}`;
+        return t.topic.toLowerCase().includes(q) || sName.includes(q) || ref.includes(q) || t.id.includes(q);
+      });
+
+      const postedCount = state.topics.filter(t => t.status === "posted").length;
+      document.getElementById("statPosted").textContent = String(postedCount);
+      document.getElementById("statTotal").textContent = String(state.topics.length);
+      document.getElementById("queueReadyCountDesktop").textContent = String(state.topics.length - postedCount);
+
+      const container = document.getElementById("topicCardsContainer");
+      if (!filtered.length) {
+        container.innerHTML = `<div class="glass-panel rounded-2xl p-8 text-center text-sm text-slate-400">No topics match "${state.search}". Try clearing the filter.</div>`;
+        return;
+      }
+
+      const visible = filtered.slice(0, state.visibleLimit);
+      const moreWrap = document.getElementById("loadMoreWrap");
+      if (moreWrap) {
+        moreWrap.classList.toggle("hidden", filtered.length <= state.visibleLimit);
+        const btnMore = document.getElementById("btnLoadMoreTopics");
+        if (btnMore) btnMore.textContent = `Show More Topics (${visible.length} of ${filtered.length} shown)`;
+      }
+      container.innerHTML = visible.map(t => {
+        const sName = getSurahName(t.surah);
+        const ref = t.start === t.end ? `${t.surah}:${t.start}` : `${t.surah}:${t.start}–${t.end}`;
+        const isCurrent = state.activeTopicId === t.id;
+        const statusStyles = {
+          ready: "bg-sky-500/15 text-sky-300 border-sky-400/30",
+          queued: "bg-slate-800 text-slate-300 border-slate-700",
+          posted: "bg-emerald-500/15 text-emerald-300 border-emerald-400/30"
+        };
+        const stLabel = t.status.charAt(0).toUpperCase() + t.status.slice(1);
+        return `
+          <div class="glass-panel rounded-2xl p-4 transition ${isCurrent ? "ring-1 ring-sky-400/60" : ""}">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="min-w-0">
+                <div class="flex items-center flex-wrap gap-2 mb-1">
+                  <span class="text-[11px] font-mono text-slate-400">#${t.id}</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-md bg-slate-800/90 text-slate-300">${t.category}</span>
+                  <span class="text-xs font-medium text-sky-300">Surah ${sName} (${ref})</span>
+                  <button type="button" data-action="cycle-status" data-id="${t.id}" class="text-[11px] px-2 py-0.5 rounded-full border ${statusStyles[t.status] || statusStyles.queued}" title="Tap to toggle Ready / Queued / Posted">
+                    ${stLabel}
+                  </button>
+                </div>
+                <h3 class="text-sm sm:text-base font-semibold text-white truncate">${t.topic}</h3>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" data-action="copy-topic" data-id="${t.id}" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium border border-slate-700 transition">
+                  Copy Caption
+                </button>
+                <button type="button" data-action="load-topic" data-id="${t.id}" class="px-3.5 py-1.5 rounded-xl ${isCurrent ? "bg-emerald-500/20 text-emerald-300 border border-emerald-400/30" : "bg-sky-500 hover:bg-sky-400 text-slate-950"} text-xs font-semibold transition">
+                  ${isCurrent ? "Loaded" : "Load in 9:16"}
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function syncSlideControls() {
+      const total = state.verses.length || 1;
+      state.slideIdx = Math.max(0, Math.min(state.slideIdx, total - 1));
+      const cur = state.verses[state.slideIdx] || { ayah: 1, ar: "", en: "" };
+
+      document.getElementById("slideCounterBadge").textContent = `${state.slideIdx + 1} / ${total}`;
+      document.getElementById("editorSlideLabel").textContent = `${state.slideIdx + 1} / ${total}`;
+      document.getElementById("textareaArabic").value = cur.ar;
+      document.getElementById("textareaEnglish").value = cur.en;
+      document.getElementById("previewTopicTitle").textContent = state.activeTitle;
+      document.getElementById("activeTopicBadge").textContent = state.activeTopicId === "Custom"
+        ? `Custom · ${state.surahName}`
+        : `Topic #${state.activeTopicId}`;
+    }
+
+    function syncStudioInputs() {
+      document.getElementById("selectSurah").value = String(state.surah);
+      document.getElementById("inputStartAyah").max = String(getSurahMax(state.surah));
+      document.getElementById("inputStartAyah").value = String(state.verses[0] ? state.verses[0].ayah : 1);
+      document.getElementById("selectVerseCount").value = String(Math.min(5, Math.max(1, state.verses.length)));
+      syncSlideControls();
+      renderTopicList();
+    }
+
+    function renderChecklist() {
+      const box = document.getElementById("checklistContainer");
+      box.innerHTML = state.checklist.map(item => `
+        <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-950/50 border border-slate-800/80 cursor-pointer">
+          <input type="checkbox" data-chk="${item.id}" ${item.done ? "checked" : ""} class="mt-0.5 rounded border-slate-700 bg-slate-900 text-emerald-500 focus:ring-0" />
+          <span class="text-xs ${item.done ? "line-through text-slate-500" : "text-slate-200"}">${item.text}</span>
+        </label>
+      `).join("");
+    }
+
+    async function syncGithubCloudQueue() {
+      const slug = (document.getElementById("inputGithubRepo").value || "").trim().replace(/^https?:\/\/github\.com\//, "").replace(/\/$/, "");
+      const out = document.getElementById("cloudFeedResults");
+      if (!slug || !slug.includes("/")) {
+        showToast("Enter a valid GitHub owner/repo slug");
+        return;
+      }
+      state.githubRepo = slug;
+      saveStore("ayah_repo_v1", slug);
+      out.innerHTML = `<span class="text-sky-300">Checking https://raw.githubusercontent.com/${slug}/main/docs/queue.json ...</span>`;
+
+      try {
+        const res = await fetch(`https://raw.githubusercontent.com/${slug}/main/docs/queue.json`);
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const items = await res.json();
+        if (!Array.isArray(items) || !items.length) {
+          out.innerHTML = `Connected to <strong>${slug}</strong>, queue is currently empty. Trigger "Daily Quran Topic Short" once in GitHub Actions to publish your first MP4.`;
+          return;
+        }
+        out.innerHTML = `<div class="space-y-2.5">` + items.slice(0, 10).map(it => `
+          <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="text-[11px] text-sky-300">Topic #${it.id} · Surah ${it.surah_name} (${it.reference}) · ${it.duration_s}s</div>
+              <div class="text-xs font-semibold text-white truncate">${it.topic}</div>
+            </div>
+            <a href="${it.download_url}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-sky-500 text-slate-950 font-semibold text-xs shrink-0">
+              Download MP4
+            </a>
+          </div>
+        `).join("") + `</div>`;
+        showToast(`Synced ${items.length} rendered MP4 Shorts`);
+      } catch (err) {
+        out.innerHTML = `Could not find a public <code>docs/queue.json</code> at <strong>${slug}</strong> yet. Once you push the repo zip to GitHub and run the workflow, daily MP4 download buttons will appear right here.`;
+      }
+    }
+
+    // Initialization & Event Wiring
+    function initApp() {
+      if (window.AndroidBridge) {
+        document.getElementById("envBadge").textContent = "Android App · $0 Pipeline";
+      }
+
+      // Populate Surah dropdowns
+      const surahOpts = SURAHS.map(s => `<option value="${s[0]}">${s[0]}. ${s[1]} (${s[2]} ayahs)</option>`).join("");
+      document.getElementById("selectSurah").innerHTML = surahOpts;
+      document.getElementById("newTopicSurah").innerHTML = surahOpts;
+      document.getElementById("inputGithubRepo").value = state.githubRepo;
+
+      // Navigation tabs
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.activeTab = btn.getAttribute("data-nav");
+          renderTabs();
+        });
+      });
+
+      // Category filter delegation
+      document.getElementById("categoryPills").addEventListener("click", (e) => {
+        const pill = e.target.closest("[data-cat]");
+        if (!pill) return;
+        state.category = pill.getAttribute("data-cat");
+        state.visibleLimit = 30;
+        renderCategoryPills();
+        renderTopicList();
+      });
+
+      // Search input
+      document.getElementById("topicSearchInput").addEventListener("input", (e) => {
+        state.search = e.target.value;
+        state.visibleLimit = 30;
+        renderTopicList();
+      });
+
+      // Topic cards actions delegation
+      document.getElementById("topicCardsContainer").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-action]");
+        if (!btn) return;
+        const action = btn.getAttribute("data-action");
+        const id = btn.getAttribute("data-id");
+        const topic = state.topics.find(t => t.id === id);
+        if (!topic) return;
+
+        if (action === "load-topic") {
+          loadPassage(topic.surah, topic.start, topic.end, topic.topic, topic.id);
+        } else if (action === "copy-topic") {
+          copyToClipboard(buildYoutubeCaption(topic));
+        } else if (action === "cycle-status") {
+          const order = ["queued", "ready", "posted"];
+          topic.status = order[(order.indexOf(topic.status) + 1) % order.length];
+          saveStore("ayah_topics_365_v2", state.topics);
+          renderTopicList();
+          showToast(`Marked #${topic.id} as ${topic.status}`);
+        }
+      });
+
+      // Pagination & Next Unposted & Translation Edition listeners
+      document.getElementById("btnLoadMoreTopics").addEventListener("click", () => {
+        state.visibleLimit += 40;
+        renderTopicList();
+      });
+
+      document.getElementById("btnLoadNextUnposted").addEventListener("click", () => {
+        const nextItem = state.topics.find(t => t.status !== "posted") || state.topics[0];
+        if (nextItem) {
+          loadPassage(nextItem.surah, nextItem.start, nextItem.end, nextItem.topic, nextItem.id);
+        }
+      });
+
+      document.getElementById("selectTransEdition").addEventListener("change", (e) => {
+        state.transEdition = e.target.value;
+        const labels = {
+          "en.sahih": "Saheeh International",
+          "en.asad": "Muhammad Asad",
+          "ur.jalandhry": "Fateh Muhammad Jalandhry"
+        };
+        state.transLabel = labels[state.transEdition] || "Saheeh International";
+        const firstA = state.verses[0] ? state.verses[0].ayah : 1;
+        const lastA = state.verses[state.verses.length - 1] ? state.verses[state.verses.length - 1].ayah : firstA;
+        loadPassage(state.surah, firstA, lastA, state.activeTitle, state.activeTopicId);
+      });
+
+      // Export topics_queue.json
+      document.getElementById("btnExportQueueJson").addEventListener("click", () => {
+        const formatted = state.topics.map(t => ({
+          id: t.id,
+          topic: t.topic,
+          category: t.category,
+          surah: t.surah,
+          start_ayah: t.start,
+          end_ayah: t.end,
+          status: t.status === "posted" ? "posted" : "pending"
+        }));
+        const jsonStr = JSON.stringify(formatted, null, 2);
+        const blob = new Blob([jsonStr], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "topics_queue.json";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 2000);
+        showToast("Exported topics_queue.json");
+      });
+
+      // Studio controls
+      document.getElementById("selectSurah").addEventListener("change", (e) => {
+        const max = getSurahMax(e.target.value);
+        const inp = document.getElementById("inputStartAyah");
+        inp.max = String(max);
+        if (Number(inp.value) > max) inp.value = "1";
+      });
+
+      document.getElementById("toggleStripBismillah").addEventListener("change", (e) => {
+        state.stripBismillah = e.target.checked;
+        loadPassage(state.surah, state.verses[0].ayah, state.verses[state.verses.length - 1].ayah, state.activeTitle, state.activeTopicId);
+      });
+
+      document.getElementById("btnFetchCustomPassage").addEventListener("click", () => {
+        const s = Number(document.getElementById("selectSurah").value);
+        const st = Number(document.getElementById("inputStartAyah").value) || 1;
+        const cnt = Number(document.getElementById("selectVerseCount").value) || 1;
+        loadPassage(s, st, st + cnt - 1, `Surah ${getSurahName(s)} Reflections`, "Custom");
+      });
+
+      document.getElementById("selectReciter").addEventListener("change", (e) => {
+        state.reciter = e.target.value;
+        const label = e.target.options[e.target.selectedIndex].text;
+        document.getElementById("playbackStatusLine").textContent = `Ready · Reciter: ${label}`;
+      });
+
+      document.getElementById("selectTheme").addEventListener("change", (e) => {
+        state.theme = e.target.value;
+        drawShortCanvas();
+      });
+
+      document.getElementById("selectFontScale").addEventListener("change", (e) => {
+        state.fontScale = Number(e.target.value);
+        drawShortCanvas();
+      });
+
+      document.getElementById("inputChannelName").addEventListener("input", (e) => {
+        state.channelName = e.target.value;
+        drawShortCanvas();
+      });
+
+      document.getElementById("toggleSpokenEnglish").addEventListener("change", (e) => {
+        state.spokenEnglish = e.target.checked;
+      });
+
+      document.getElementById("toggleSafeZones").addEventListener("change", (e) => {
+        state.showSafeZones = e.target.checked;
+        drawShortCanvas();
+      });
+
+      // Active verse inline editing
+      document.getElementById("textareaArabic").addEventListener("input", (e) => {
+        if (state.verses[state.slideIdx]) {
+          state.verses[state.slideIdx].ar = e.target.value;
+          drawShortCanvas();
+        }
+      });
+
+      document.getElementById("textareaEnglish").addEventListener("input", (e) => {
+        if (state.verses[state.slideIdx]) {
+          state.verses[state.slideIdx].en = e.target.value;
+          drawShortCanvas();
+        }
+      });
+
+      document.getElementById("btnRestoreVerseText").addEventListener("click", () => {
+        if (state.sourceVerses[state.slideIdx]) {
+          state.verses[state.slideIdx] = JSON.parse(JSON.stringify(state.sourceVerses[state.slideIdx]));
+          syncSlideControls();
+          drawShortCanvas();
+          showToast("Restored verbatim API text");
+        }
+      });
+
+      // Preview navigation & action bar
+      document.getElementById("btnPrevSlide").addEventListener("click", () => {
+        stopPlayback();
+        state.slideIdx = (state.slideIdx - 1 + state.verses.length) % state.verses.length;
+        syncSlideControls();
+        drawShortCanvas();
+      });
+
+      document.getElementById("btnNextSlide").addEventListener("click", () => {
+        stopPlayback();
+        state.slideIdx = (state.slideIdx + 1) % state.verses.length;
+        syncSlideControls();
+        drawShortCanvas();
+      });
+
+      document.getElementById("btnPlayPassage").addEventListener("click", () => playFullPassage(false));
+
+      document.getElementById("btnCopyCaptionMain").addEventListener("click", () => {
+        const firstA = state.verses[0] ? state.verses[0].ayah : 1;
+        const lastA = state.verses[state.verses.length - 1] ? state.verses[state.verses.length - 1].ayah : firstA;
+        copyToClipboard(buildYoutubeCaption({
+          topic: state.activeTitle,
+          surah: state.surah,
+          start: firstA,
+          end: lastA
+        }));
+      });
+
+      document.getElementById("btnSavePng").addEventListener("click", exportCurrentPng);
+      document.getElementById("btnRecordVideo").addEventListener("click", exportQuickVideoClip);
+
+      // Cloud Sync & Checklist
+      document.getElementById("btnSyncGithubFeed").addEventListener("click", syncGithubCloudQueue);
+
+      document.getElementById("checklistContainer").addEventListener("change", (e) => {
+        const id = e.target.getAttribute("data-chk");
+        if (!id) return;
+        const item = state.checklist.find(c => c.id === id);
+        if (item) {
+          item.done = e.target.checked;
+          saveStore("ayah_chk_v1", state.checklist);
+          renderChecklist();
+        }
+      });
+
+      // Add Topic Modal
+      const modal = document.getElementById("modalAddTopic");
+      const closeModal = () => modal.classList.add("hidden");
+      document.getElementById("btnOpenAddTopic").addEventListener("click", () => modal.classList.remove("hidden"));
+      document.getElementById("btnCloseAddModal").addEventListener("click", closeModal);
+      document.getElementById("btnCancelAddModal").addEventListener("click", closeModal);
+
+      document.getElementById("btnSaveNewTopic").addEventListener("click", () => {
+        const title = (document.getElementById("newTopicTitle").value || "").trim() || "Quranic Reflection";
+        const cat = document.getElementById("newTopicCategory").value;
+        const surah = Number(document.getElementById("newTopicSurah").value) || 1;
+        const max = getSurahMax(surah);
+        const start = Math.max(1, Math.min(Number(document.getElementById("newTopicStart").value) || 1, max));
+        const end = Math.max(start, Math.min(Number(document.getElementById("newTopicEnd").value) || start, Math.min(max, start + 4)));
+        const nextId = String(state.topics.length + 1).padStart(3, "0");
+
+        const entry = { id: nextId, topic: title, category: cat, surah, start, end, status: "ready" };
+        state.topics.unshift(entry);
+        saveStore("ayah_topics_365_v2", state.topics);
+        document.getElementById("newTopicTitle").value = "";
+        closeModal();
+        renderTopicList();
+        loadPassage(surah, start, end, title, nextId);
+      });
+
+      // Initial render
+      renderTabs();
+      renderCategoryPills();
+      syncStudioInputs();
+      renderChecklist();
+      drawShortCanvas();
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => drawShortCanvas());
+      }
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    window.addEventListener("DOMContentLoaded", initApp);
+  </script>
+</body>
+</html>
