@@ -86,7 +86,8 @@
     "surah": 13,
     "start_ayah": 28,
     "end_ayah": 29,
-    "status": "pending"
+    "status": "ready",
+    "rendered_at": "2026-12-31 07:42 UTC"
   },
   {
     "id": "010",
