@@ -106,7 +106,8 @@
     "surah": 65,
     "start_ayah": 2,
     "end_ayah": 3,
-    "status": "pending"
+    "status": "ready",
+    "rendered_at": "2027-01-02 07:31 UTC"
   },
   {
     "id": "012",
